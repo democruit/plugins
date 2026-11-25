@@ -19,6 +19,7 @@ Claude Code:
 | `jd-decoder` | Decodes a pasted job posting into must-haves, nice-to-haves, likely ATS keywords, unclear points and questions to ask. |
 | `linkedin-profile` | Writes or rewrites a LinkedIn headline, About section and experience entries from your facts. Nothing is posted. |
 | `resume-critique` | Gives an honest, quoted critique of a resume you paste, rating six categories and listing the fixes that matter most. |
+| `resume-tailor` | Tailors a resume you paste to one job posting, mapping each requirement to your real evidence and listing honest gaps. |
 | `resume-writer` | Writes a complete resume or CV from your facts, or rebuilds one you paste, with the right structure for your country and career stage. |
 
 ## No account needed

@@ -1,0 +1,78 @@
+[
+  {
+    "query": "here's my resume text, can you tailor it to this posting",
+    "should_trigger": true
+  },
+  {
+    "query": "i'll paste my resume and the job description, adjust my resume to fit",
+    "should_trigger": true
+  },
+  {
+    "query": "rewrite my resume summary and bullets to match this Northwind job ad, text below",
+    "should_trigger": true
+  },
+  {
+    "query": "how should i change my resume for this job? posting and resume pasted below",
+    "should_trigger": true
+  },
+  {
+    "query": "customize this resume text for the data analyst job described below",
+    "should_trigger": true
+  },
+  {
+    "query": "Target my CV at this Tailspin product manager posting, both pasted here",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm applying to Fabrikam tomorrow, make my resume fit their job ad without making anything up",
+    "should_trigger": true
+  },
+  {
+    "query": "Adapta mi currículum a esta oferta de trabajo, te pego los dos textos",
+    "should_trigger": true
+  },
+  {
+    "query": "Pass meinen Lebenslauf an diese Stellenanzeige an, beides unten eingefügt",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of my bullets should go first for this role? Resume and posting below, rework it for me",
+    "should_trigger": true
+  },
+  {
+    "query": "What does this job posting actually require? Pasting it below",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite these three resume bullets so they start with strong verbs",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique my resume and tell me what's weak, no specific job in mind",
+    "should_trigger": false
+  },
+  {
+    "query": "Write me a resume from scratch from my work history",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this Contoso job using my resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Check my resume for ATS parsing problems before I upload it",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my saved Democruit resume to this job and keep the original",
+    "should_trigger": false
+  },
+  {
+    "query": "Create an application kit in my Democruit account for this Northwind role",
+    "should_trigger": false
+  },
+  {
+    "query": "Run an ATS report on my saved Democruit resume for this posting",
+    "should_trigger": false
+  }
+]
