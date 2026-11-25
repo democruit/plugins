@@ -81,11 +81,9 @@ For a career changer, the honest alternative to "Aspiring" or an unheld title is
 
 - **strong**: concise, consistent tense (present for the current role, past for earlier ones), no first person, no typos, and a length that fits the experience.
 - **adequate**: occasional first person, mixed tense, filler words or one or two long bullets.
-
-Pasted text does not show how many pages the file has. Judge length from the amount of content and never state a page count the user did not give.
 - **weak**: dense paragraphs, frequent errors, heavy first person, or length clearly wrong for the career stage (several pages for an early-career resume, or a senior history squeezed into tiny type).
 
-Length is a judgment, not a rule. A second page is fine when it holds relevant, distinct evidence. Removing repetition comes before shrinking text. Country norms differ (a CV in some countries runs longer); when they matter, tell the user to check local expectations.
+Length is a judgment, not a rule. Pasted text does not show how many pages the file has, so judge length from the amount of content and never state a page count the user did not give. A second page is fine when it holds relevant, distinct evidence. Removing repetition comes before shrinking text. Country norms differ (a CV in some countries runs longer); when they matter, tell the user to check local expectations.
 
 ## What counts as a top fix
 
