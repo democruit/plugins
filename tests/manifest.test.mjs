@@ -152,8 +152,7 @@ for (const [name, p] of Object.entries(PLUGINS)) {
       assert.equal(e.source.path, `./${p.rel}`);
       assert.equal(e.category, 'Productivity');
       assert.equal(e.policy.installation, 'AVAILABLE');
-      if (p.mcp) assert.equal(e.policy.authentication, 'ON_INSTALL');
-      else assert.ok(!('authentication' in e.policy), 'no documented no-auth value; key must be omitted');
+      assert.deepEqual(e.policy, { installation: 'AVAILABLE', authentication: p.mcp ? 'ON_INSTALL' : 'ON_USE' });
       assert.ok(existsSync(join(REPO, e.source.path, 'plugin.json')));
     });
 
