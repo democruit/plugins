@@ -1,0 +1,82 @@
+[
+  {
+    "query": "will this resume pass ATS? here's the text",
+    "should_trigger": true
+  },
+  {
+    "query": "what keywords is my resume missing for this posting? both pasted below",
+    "should_trigger": true
+  },
+  {
+    "query": "is my resume ATS friendly? i'll paste it",
+    "should_trigger": true
+  },
+  {
+    "query": "compare my resume text to this job description and list missing keywords",
+    "should_trigger": true
+  },
+  {
+    "query": "what formatting makes a resume fail an applicant tracking system?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check my resume for ATS parsing problems before I upload it",
+    "should_trigger": true
+  },
+  {
+    "query": "Will an applicant tracking system be able to read my resume? Text below",
+    "should_trigger": true
+  },
+  {
+    "query": "Does my resume have any knockout risks for this claims job? Resume and posting pasted",
+    "should_trigger": true
+  },
+  {
+    "query": "How well would an ATS match my resume to this Northwind posting? Both are below",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Mi currículum pasará el filtro ATS para esta oferta? Te pego los dos textos",
+    "should_trigger": true
+  },
+  {
+    "query": "Ist mein Lebenslauf ATS-tauglich für diese Stelle? Beides unten eingefügt",
+    "should_trigger": true
+  },
+  {
+    "query": "Break this job ad down into must-haves and nice-to-haves for me",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite my resume so it fits this Contoso posting, both texts below",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me general feedback on my resume, I'm not targeting a specific job yet",
+    "should_trigger": false
+  },
+  {
+    "query": "Make these four resume bullets show more impact",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me write my first resume from my work history",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this Fabrikam claims role using my resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Show me the ATS report saved in my Democruit account",
+    "should_trigger": false
+  },
+  {
+    "query": "Run an ATS check on the resume saved in my Democruit workspace for the Tailspin job",
+    "should_trigger": false
+  },
+  {
+    "query": "Export my Democruit ATS report as a PDF",
+    "should_trigger": false
+  }
+]
