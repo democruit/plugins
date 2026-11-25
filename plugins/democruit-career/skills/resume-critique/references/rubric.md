@@ -55,7 +55,7 @@ Never suggest adding a skill the resume does not show. Suggest moving a skill th
 
 Red flags and why they matter: a two-column layout can extract with lines from each column interleaved, so a title, a skill and a date end up next to each other; text in images may not be extracted at all; tiny type to force one page hides evidence; pale or decorative fonts hurt reading. A familiar font (Arial, Calibri, Aptos, Georgia) at a readable size is enough; no single font or size is required, and an unusual font does not by itself cause rejection.
 
-**What pasted text cannot show.** From pasted text you cannot see columns, fonts, colors, spacing, page breaks, headers and footers, images or the file type. When the user describes the layout, judge it from their description and say so. When they do not, say that this part of the rating covers only headings, order and dates, and suggest the copy and paste test from [ATS parsing](ats-parsing.md): open the exported file, copy all text into a plain editor and check that each role reads in order. A parsing problem is a risk, not proof the resume was rejected.
+**What pasted text cannot show.** From pasted text you cannot see columns, fonts, colors, spacing, page count, page breaks, headers and footers, images or the file type. When the user describes the layout, judge it from their description and say so. When they do not, say that this part of the rating covers only headings, order and dates, and suggest the copy and paste test from [ATS parsing](ats-parsing.md): open the exported file, copy all text into a plain editor and check that each role reads in order. A parsing problem is a risk, not proof the resume was rejected.
 
 ## 4. Completeness (15)
 
@@ -75,10 +75,14 @@ Hobbies and interests are optional. Flag them only when they crowd out relevant 
 
 The fix rewrites the summary from facts already in the resume. Never add a years figure the resume does not state.
 
+For a career changer, the honest alternative to "Aspiring" or an unheld title is the real role plus the direction. Fictional example: a headline of "Aspiring Data Analyst" over a teaching history becomes "Math teacher moving into product analytics", and the summary names proof already in the resume (a course, a personal project, a tracker the person built), labeled as what it is.
+
 ## 6. Language, tone and length (10)
 
 - **strong**: concise, consistent tense (present for the current role, past for earlier ones), no first person, no typos, and a length that fits the experience.
 - **adequate**: occasional first person, mixed tense, filler words or one or two long bullets.
+
+Pasted text does not show how many pages the file has. Judge length from the amount of content and never state a page count the user did not give.
 - **weak**: dense paragraphs, frequent errors, heavy first person, or length clearly wrong for the career stage (several pages for an early-career resume, or a senior history squeezed into tiny type).
 
 Length is a judgment, not a rule. A second page is fine when it holds relevant, distinct evidence. Removing repetition comes before shrinking text. Country norms differ (a CV in some countries runs longer); when they matter, tell the user to check local expectations.

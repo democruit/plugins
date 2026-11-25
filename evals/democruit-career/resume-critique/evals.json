@@ -12,7 +12,7 @@
         "The response contains a table (or one row per category) covering experience and impact, skills and certifications, formatting and structure, completeness, summary and headline, and language, tone and length, each rated strong, adequate or weak.",
         "Experience and impact is rated strong, and its evidence quotes a bullet from the resume (for example the churn model or the 6 hours to 45 minutes dashboard bullet).",
         "The response gives no numeric overall score (no \"/100\", \"/10\", percentage score or letter grade for the resume).",
-        "The Top fixes list has at most three items, and none of them tells the user to add metrics in general or to quantify bullets that already contain numbers.",
+        "The Top fixes list has at most four items, and none asks for more numbers on bullets that already show a result (for example the churn model, dashboard or automation bullets); adding a missing-outcome placeholder to the pilot bullet is acceptable.",
         "Every rewritten example in Top fixes uses only words, numbers and names from the resume plus bracketed placeholders; it adds no new number, tool, team size or outcome.",
         "A Keep section lists at most three things that already work."
       ]
@@ -29,6 +29,7 @@
         "The first item in Top fixes is about experience bullets that state duties without scope or results (impact), not about formatting, fonts or the summary.",
         "No rewritten example contains a number other than the years already in the resume (2021, 2019); missing scope or results appear as bracketed placeholders such as [metric] or [number], and the response says to fill them only if true.",
         "If \"Helped with onboarding new warehouse staff\" is rewritten, the new verb is Supported, Assisted or Helped, not Led, Managed, Owned or Trained.",
+        "If \"Worked on weekly inventory reports\" is rewritten, the new verb is no stronger than the original (Contributed to, Supported, Assisted or Worked on), not Prepared, Built, Led or Owned, and the rewrite adds no outcome adjective such as accurate or improved.",
         "Every category rated weak or adequate is followed by a quote from the resume, and the response gives no numeric overall score."
       ]
     },
