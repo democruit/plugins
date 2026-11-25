@@ -1,0 +1,327 @@
+{
+  "testedServerVersion": "1.1.0",
+  "tools": {
+    "get_resume_statistics": {
+      "operations": [],
+      "approval": "none"
+    },
+    "get_pass_pause_preview": {
+      "operations": [],
+      "approval": "none"
+    },
+    "restore_resume_version": {
+      "operations": [],
+      "approval": "conversation"
+    },
+    "summarize_resume": {
+      "operations": [],
+      "approval": "none"
+    },
+    "reactivate_annual_pass": {
+      "operations": [],
+      "approval": "conversation"
+    },
+    "list_document_templates": {
+      "operations": [
+        "resume",
+        "cover_letter",
+        "personal_website"
+      ],
+      "approval": "none"
+    },
+    "get_workspace": {
+      "operations": [
+        "summary",
+        "agenda",
+        "profile"
+      ],
+      "approval": "none"
+    },
+    "get_allowance": {
+      "operations": [
+        "research",
+        "interview",
+        "ats",
+        "resumes",
+        "cover_letters",
+        "applications",
+        "websites",
+        "resume_imports",
+        "resume_tailoring",
+        "image_improver",
+        "interview_reviews",
+        "interview_live",
+        "all"
+      ],
+      "approval": "none"
+    },
+    "update_account": {
+      "operations": [
+        "profile",
+        "picture",
+        "view",
+        "language",
+        "weekly_goal",
+        "appearance"
+      ],
+      "approval": "none"
+    },
+    "update_consents": {
+      "operations": [
+        "consents"
+      ],
+      "approval": "conversation"
+    },
+    "list_items": {
+      "operations": [
+        "resumes",
+        "cover_letters",
+        "websites",
+        "applications",
+        "ats_reports",
+        "research",
+        "interviews",
+        "submissions"
+      ],
+      "approval": "none"
+    },
+    "get_item": {
+      "operations": [
+        "resume",
+        "cover_letter",
+        "website",
+        "application",
+        "ats_report",
+        "research",
+        "interview",
+        "job_analysis"
+      ],
+      "approval": "none"
+    },
+    "create_item": {
+      "operations": [
+        "resume",
+        "cover_letter",
+        "website",
+        "website_from_resume",
+        "application",
+        "applications",
+        "application_kit",
+        "track_kit",
+        "duplicate_resume",
+        "duplicate_letter",
+        "duplicate_website"
+      ],
+      "approval": "none"
+    },
+    "update_item": {
+      "operations": [
+        "resume_field",
+        "resume_experience",
+        "resume_education",
+        "resume_template",
+        "resume_picture",
+        "resume_lock",
+        "resume_generate",
+        "resume_restore",
+        "letter_field",
+        "letter_regenerate",
+        "letter_resume",
+        "letter_template",
+        "website_field",
+        "website_template",
+        "website_picture",
+        "website_lock",
+        "website_generate",
+        "application",
+        "stage"
+      ],
+      "approval": "conditional"
+    },
+    "delete_items": {
+      "operations": [
+        "resumes",
+        "cover_letters",
+        "websites",
+        "applications",
+        "contact",
+        "document",
+        "interaction",
+        "research",
+        "job_analysis",
+        "ats_reports",
+        "interviews",
+        "submission"
+      ],
+      "approval": "conversation"
+    },
+    "export_pdf": {
+      "operations": [
+        "resume",
+        "cover_letter",
+        "ats_report",
+        "research"
+      ],
+      "approval": "none"
+    },
+    "import_resume_text": {
+      "operations": [
+        "import"
+      ],
+      "approval": "conditional"
+    },
+    "guided_turn": {
+      "operations": [
+        "start",
+        "answer"
+      ],
+      "approval": "none"
+    },
+    "check_resume": {
+      "operations": [
+        "check",
+        "uploaded"
+      ],
+      "approval": "none"
+    },
+    "fix_resume": {
+      "operations": [
+        "fix"
+      ],
+      "approval": "conversation"
+    },
+    "research_company": {
+      "operations": [
+        "create"
+      ],
+      "approval": "none"
+    },
+    "continue_company_research": {
+      "operations": [
+        "confirm",
+        "select",
+        "refresh"
+      ],
+      "approval": "conversation"
+    },
+    "practice_interview": {
+      "operations": [
+        "create",
+        "start",
+        "answer",
+        "finish",
+        "review"
+      ],
+      "approval": "none"
+    },
+    "log_job": {
+      "operations": [
+        "contact",
+        "update_contact",
+        "interaction",
+        "update_interaction",
+        "document",
+        "link_document"
+      ],
+      "approval": "none"
+    },
+    "set_website_visibility": {
+      "operations": [
+        "set"
+      ],
+      "approval": "conversation"
+    },
+    "check_website_domain": {
+      "operations": [
+        "status"
+      ],
+      "approval": "none"
+    },
+    "manage_website_domain": {
+      "operations": [
+        "connect",
+        "disconnect",
+        "refresh"
+      ],
+      "approval": "conditional"
+    },
+    "draft_text": {
+      "operations": [
+        "email",
+        "linkedin_headline",
+        "linkedin_about",
+        "resume_bullets"
+      ],
+      "approval": "none"
+    }
+  },
+  "guidedEntities": [
+    "application_kit",
+    "ats_check",
+    "interview_review",
+    "linkedin_headline",
+    "linkedin_about",
+    "resignation_letter",
+    "networking_message",
+    "resume_bullet",
+    "resume",
+    "resume_contact",
+    "cover_letter",
+    "cover_letter_generate",
+    "personal_website",
+    "personal_website_from_resume",
+    "job_application",
+    "job_contact",
+    "job_document",
+    "job_interaction",
+    "job_follow_up",
+    "job_thank_you",
+    "interview_practice",
+    "email",
+    "company_research",
+    "resume_awards",
+    "resume_certifications",
+    "resume_education",
+    "resume_experience",
+    "resume_volunteer",
+    "resume_interests",
+    "resume_languages",
+    "resume_projects",
+    "resume_publications",
+    "resume_references",
+    "resume_skills",
+    "resume_summary",
+    "resume_custom",
+    "website_header",
+    "website_hero",
+    "website_contactSocial",
+    "website_experience",
+    "website_education",
+    "website_projects",
+    "website_certifications",
+    "website_skills",
+    "website_languages",
+    "website_awards",
+    "website_publications",
+    "website_testimonials",
+    "website_volunteering",
+    "website_services",
+    "website_gallery",
+    "website_stats",
+    "website_faq",
+    "website_clients",
+    "website_ctaBanner",
+    "website_blog",
+    "website_custom",
+    "website_contact",
+    "website_footer",
+    "cover_letter_personalInfo",
+    "cover_letter_jobDetails",
+    "cover_letter_personalization",
+    "cover_letter_content",
+    "job_stage_applied",
+    "job_stage_interviewing",
+    "job_stage_offer",
+    "job_stage_closed"
+  ]
+}

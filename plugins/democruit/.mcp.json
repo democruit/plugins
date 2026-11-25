@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "democruit": {
+      "type": "http",
+      "url": "https://mcp.democruit.com/mcp"
+    }
+  }
+}

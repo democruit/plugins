@@ -1,0 +1,14 @@
+{
+  "name": "democruit",
+  "displayName": "Democruit",
+  "version": "1.0.0",
+  "description": "Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
+  "author": { "name": "Aequovia, LLC", "email": "info@democruit.com", "url": "https://democruit.com" },
+  "homepage": "https://democruit.com/mcp",
+  "repository": "https://github.com/democruit/plugins",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://democruit.com/privacy-policy",
+  "termsOfServiceUrl": "https://democruit.com/terms-of-service",
+  "keywords": ["career", "resume", "cv", "cover-letter", "ats", "job-search", "interview", "mcp"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "democruit",
+  "owner": { "name": "Aequovia, LLC", "email": "info@democruit.com" },
+  "metadata": { "description": "Official Democruit plugins." },
+  "plugins": [
+    {
+      "name": "democruit",
+      "source": "./plugins/democruit",
+      "description": "Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://democruit.com/mcp"
+    }
+  ]
+}
