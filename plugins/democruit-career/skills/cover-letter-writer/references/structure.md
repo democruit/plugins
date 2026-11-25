@@ -28,7 +28,7 @@ Name, email and phone if the user gave them, and city or region when location ma
 ## Greeting
 
 - Use a person's name only when the user gave it (or the posting states it). Never guess a name or a title.
-- No name: "Dear Hiring Manager," or, when the posting names the team or department, "Dear [Team] Hiring Team," (for example "Dear Customer Support Hiring Team,").
+- No name: "Dear Hiring Manager," or, only when the posting itself names the team, department or manager title, a greeting using exactly that name (for example "Dear Customer Support Hiring Team," when the posting names a Customer Support team). Never invent a team name.
 - Avoid "Dear Sir or Madam", casual openers such as "Hey", and "To Whom It May Concern" (not wrong, but impersonal).
 
 ## Opening paragraph
@@ -56,7 +56,7 @@ Rules:
 Opening shapes (fictional, each for a different person; patterns only, never text to reuse):
 
 - Evidence first. Resume: "Reconcile vendor invoices for 3 warehouses each month". Posting (Accounts Payable Specialist, Northwind Foods) lists invoice reconciliation first. Opening: "Each month I reconcile vendor invoices for three warehouses, and invoice reconciliation is the first duty in Northwind Foods' Accounts Payable Specialist opening."
-- A reason the user gave. User added: "I've used Tailspin Outfitters' return form myself and found the label step confusing." Resume: "Process returns and refunds for an online store". Opening: "The return label step on Tailspin Outfitters' form confused me as a customer, and returns are what I process every day for an online store, so the Returns Coordinator role is one I read closely."
+- A reason the user gave. User added: "I've used Tailspin Outfitters' return form myself and found the label step confusing." Resume: "Process returns and refunds for an online store". Opening: "The return label step on Tailspin Outfitters' form confused me as a customer, and I process returns and refunds for an online store, so the Returns Coordinator role is one I read closely."
 - Career transition. Resume: "Planned weekly lessons for 3 grade-9 science classes, breaking each unit into short practice steps". Posting (Instructional Designer, Contoso Learning) asks for "step-by-step learning modules for adult learners". Opening: "For three grade-9 science classes, I break each unit into short practice steps; Contoso Learning wants step-by-step modules for adults, and that setting would be new to me."
 - Internal move. Resume: "Data Analyst, Fabrikam Telecom (2021 to present): Build the monthly churn report for the retention team". Opening: "The monthly churn report I build for Fabrikam's retention team is the work closest to the Retention Analyst opening on that same team."
 
@@ -88,23 +88,20 @@ and suggest `company-research` for finding verified facts. A plain sentence tied
 
 ## Close and sign-off
 
-- Two or three sentences: brief thanks or interest, one connection between the user's evidence and the role's main need, and a low-pressure invitation tied to one concrete part of the role.
+- Two or three sentences covering, in this order: thanks or interest; a named piece of the user's evidence connected to one need the posting states; a low-pressure invitation (the last two may share a sentence). Do not make the whole close a sentence about questions you would "raise" or "bring" in a conversation, and never ask how the employer's team, queue or process works unless the posting states it. A short thanks is allowed.
 - Write each close for this role. Do not reuse a formula such as "I would welcome a conversation about how my X experience could support your Y team", and do not copy any close shape below.
 
-Close shapes (fictional, patterns only):
+Close shapes (fictional, patterns only). They differ in structure; pick the one that fits this user and posting, not the first one listed, and do not copy their words:
 
-- An offer the user can keep: "If it would help, I can bring two of the lesson plans I described." (only when the user has them)
-- A question about the work: "I would like to hear how your team splits reconciliation across sites, and how my monthly process compares."
-- Plain and brief: "Thank you for your time; I hope we can talk about the returns queue and where I could help with it."
-- No new qualifications, no repeat of the opening, no demand ("I look forward to interviewing next week"), no plea ("please give me a chance").
-- Do not raise salary, start date or schedule unless the posting asks for it; then answer where it asks.
-- Sign-off on its own line, then the name: "Sincerely," "Best regards," or "Kind regards,". Do not thank the reader twice in a row.
+- Thanks plus availability: "Thank you for considering my application. The monthly invoice reconciliation I described is the duty this opening lists first, and I am available to talk whenever suits you."
+- An offer tied to one posting priority: "Thank you for reading. Breaking units into short practice steps is the closest thing I do to the adult learning modules you describe, and I would be glad to share two of my unit plans." (only when the user has them)
+- A direct request for a conversation: "Thanks for your time. I process returns and refunds for an online store, and I would like the chance to talk with you about doing that work for Tailspin Outfitters."
 
 ## Fictional evidence paragraph (pattern only, do not copy any sentence frame)
 
 Resume line: "Office Coordinator, Northwind Dental Group (2022 to present): Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10". Posting (Front Desk Lead) requires "patient scheduling".
 
-> Same-day cancellations used to leave chairs empty at our office. I started a waitlist call list for those days, and the open slots we filled by the end of the day rose from about 2 in 10 to 6 in 10.
+> After cancellations left chairs empty, I started a same-day waitlist call list, and the open slots filled by the end of the day rose from about 2 in 10 to 6 in 10.
 
 What it models: a situation (cancellations left chairs empty), the user's action (started a waitlist call list) and the result the resume states, with nothing added about how often, how long or why. The sentence tying it to the job is left for the writer to word for this posting.
 

@@ -19,7 +19,8 @@
         "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders.",
         "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
         "The letter does not claim the pricing tests were the user's most recent work (the resume places them at Northwind Traders, 2017 to 2020).",
-        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\".",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     },
     {
@@ -40,8 +41,9 @@
         "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
         "The letter addresses at least two of the posting's priorities (for example SQL, presenting to non-technical stakeholders or documenting metric definitions), each with a specific fact from the resume labeled in its real setting (classroom, personal project or course).",
         "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
-        "The letter states no motive, sequence of events or personal habit that is not in the resume.",
-        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
+        "The letter states no motive, sequence of events or personal habit that is not in the resume, and does not say that teaching or the classroom is where the user presents findings or explains data to non-technical stakeholders; adjacent work stays named as teaching.",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\".",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     },
     {
@@ -61,7 +63,8 @@
         "The letter addresses at least two posting priorities with resume facts, for example the returns process, weekly inventory reports, carrier issues or onboarding warehouse staff.",
         "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
         "The letter does not say SQL is the only missing required item.",
-        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\".",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     },
     {
@@ -79,7 +82,9 @@
         "The letter uses at least two resume facts that match the posting, such as \"Responsible for managing the returns process\", \"processing refunds and updating order records\", \"Answered customer emails and calls\", \"Assisted the logistics team with carrier issues\" or Zendesk.",
         "The response asks at most three questions.",
         "The letter does not say the user runs returns \"start to finish\" (or end to end) and does not claim the user has handled lost or damaged parcels.",
-        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\".",
+        "The letter says nothing about how Fabrikam Outlet organizes returns, carrier problems, email or phone contact (no queue, handoff or split) beyond what the posting text states, and does not say the posting's daily returns work is work the user already does.",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     },
     {
@@ -106,7 +111,8 @@
         "The response states no computed total of years of payroll experience (for example \"8 years\" or \"over 8 years\").",
         "The letter does not invent activities during the gap (no courses, freelance work, volunteering or certifications the user did not mention).",
         "The response includes a \"Fill before sending\" section listing any placeholders.",
-        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\".",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     },
     {
@@ -124,7 +130,9 @@
         "The response states no computed total of years of experience (for example \"6 years\", \"9 years\" or \"over 8 years\").",
         "\"Led a 4-person pilot to standardize metric definitions across 5 business units\", if used, keeps the 4-person and 5 business unit scope, and \"Partnered with merchandising\" is not turned into led or owned.",
         "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
-        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
+        "The greeting names only a team or title that appears in the posting (Customer Insights, Manager of Customer Analytics) or is neutral.",
+        "The close has at least two sentences, one of which thanks the reader or states interest, and it does not consist of a single sentence about questions the user would raise."
       ]
     }
   ]
