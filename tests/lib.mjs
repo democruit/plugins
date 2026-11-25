@@ -115,8 +115,28 @@ export function lineOf(text, index) {
   return text.slice(0, index).split('\n').length;
 }
 
-export const PLUGIN_REL = 'plugins/democruit';
-export const PLUGIN_DIR = join(ROOT, PLUGIN_REL);
+export const PLUGINS = {
+  democruit: {
+    rel: 'plugins/democruit',
+    dir: join(ROOT, 'plugins/democruit'),
+    mcp: true,
+    groundRules: 'shared/ground-rules.md',
+    groundRulesStart: GROUND_RULES_START,
+    groundRulesEnd: GROUND_RULES_END,
+  },
+  'democruit-career': {
+    rel: 'plugins/democruit-career',
+    dir: join(ROOT, 'plugins/democruit-career'),
+    mcp: false,
+    groundRules: 'shared/ground-rules-standalone.md',
+    groundRulesStart: GROUND_RULES_STANDALONE_START,
+    groundRulesEnd: GROUND_RULES_STANDALONE_END,
+  },
+};
+
+// Aliases kept until the skill move removes their last users.
+export const PLUGIN_REL = PLUGINS.democruit.rel;
+export const PLUGIN_DIR = PLUGINS.democruit.dir;
 
 /** Replace the marker-delimited region (markers included) with block. Returns text unchanged when markers are absent. */
 export function applyBlock(text, block, start, end) {

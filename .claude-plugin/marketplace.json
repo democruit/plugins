@@ -10,6 +10,14 @@
       "version": "1.0.0",
       "category": "productivity",
       "homepage": "https://democruit.com/mcp"
+    },
+    {
+      "name": "democruit-career",
+      "source": "./plugins/democruit-career",
+      "description": "Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://democruit.com"
     }
   ]
 }

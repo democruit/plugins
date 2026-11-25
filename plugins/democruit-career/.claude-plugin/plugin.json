@@ -1,0 +1,27 @@
+{
+  "name": "democruit-career",
+  "displayName": "Democruit Career Skills",
+  "version": "1.0.0",
+  "description": "Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.",
+  "author": {
+    "name": "Aequovia, LLC",
+    "email": "info@democruit.com",
+    "url": "https://democruit.com"
+  },
+  "homepage": "https://democruit.com",
+  "repository": "https://github.com/democruit/plugins",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://democruit.com/privacy-policy",
+  "termsOfServiceUrl": "https://democruit.com/terms-of-service",
+  "keywords": [
+    "career",
+    "resume",
+    "cv",
+    "cover-letter",
+    "ats",
+    "job-search",
+    "interview",
+    "linkedin"
+  ]
+}

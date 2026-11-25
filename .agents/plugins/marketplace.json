@@ -7,6 +7,12 @@
       "source": { "source": "local", "path": "./plugins/democruit" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
+    },
+    {
+      "name": "democruit-career",
+      "source": { "source": "local", "path": "./plugins/democruit-career" },
+      "policy": { "installation": "AVAILABLE" },
+      "category": "Productivity"
     }
   ]
 }

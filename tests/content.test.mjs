@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, lstatSync, readFileSync } from 'node:fs';
+import { existsSync, lstatSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, PLUGIN_DIR, PLUGIN_REL, repoFiles, readText, lineOf, isBinary } from './lib.mjs';
+import { ROOT, PLUGINS, repoFiles, readText, lineOf, isBinary } from './lib.mjs';
 
 const files = repoFiles(ROOT);
 const texts = files.map((f) => [f, readText(join(ROOT, f))]).filter(([, t]) => t !== null);
@@ -43,8 +43,8 @@ test('brand spelling', () => {
   );
 });
 
-const pluginDir = PLUGIN_DIR;
-test('plugin folder file rules', { skip: !existsSync(pluginDir) && `${PLUGIN_REL} missing` }, () => {
+for (const [pluginName, { dir: pluginDir, rel: PLUGIN_REL }] of Object.entries(PLUGINS)) {
+test(`${pluginName}: plugin folder file rules`, { skip: !existsSync(pluginDir) && `${PLUGIN_REL} missing` }, () => {
   const rels = repoFiles(pluginDir);
   const problems = [];
   if (rels.length >= 512) problems.push(`plugin folder has ${rels.length} files, limit is under 512`);
@@ -63,44 +63,66 @@ test('plugin folder file rules', { skip: !existsSync(pluginDir) && `${PLUGIN_REL
   }
   assert.deepEqual(problems, []);
 });
+}
 
-const SKILL_NAMES = [
+const DEMOCRUIT_SKILL_NAMES = [
   'ats', 'resume-build', 'drafts', 'research', 'cover-letter',
   'resume-edit', 'export', 'start', 'interview', 'agenda',
   'website', 'allowance', 'resume-review', 'tailor', 'track',
   'linkedin', 'bullet-rewriter', 'jd-decoder',
 ];
-const readmePath = join(pluginDir, 'README.md');
-const readme = existsSync(readmePath) ? readFileSync(readmePath, 'utf8') : '';
+const SKILL_NAMES = { democruit: DEMOCRUIT_SKILL_NAMES };
+const REQUIRED_README = {
+  democruit: {
+    platforms: ['/plugin install democruit@democruit', 'ChatGPT', 'Codex', 'https://democruit.com/support'],
+    destinations: [
+      'https://mcp.democruit.com/mcp',
+      'OAuth',
+      'info@democruit.com',
+      'https://democruit.com/privacy-policy',
+      'https://democruit.com/terms-of-service',
+    ],
+  },
+  'democruit-career': {
+    platforms: ['/plugin marketplace add democruit/plugins', '/plugin install democruit-career@democruit', 'https://democruit.com/support'],
+    destinations: ['info@democruit.com', 'https://democruit.com/privacy-policy', 'https://democruit.com/terms-of-service'],
+  },
+};
 
-test('plugin README length', () => {
-  const prose = readme.replace(/```[\s\S]*?```/g, ' ');
-  const words = prose.split(/\s+/).filter(Boolean).length;
-  assert.ok(words >= 40, `${PLUGIN_REL}/README.md has ${words} words outside code blocks, need at least 40`);
-});
+for (const [pluginName, { dir: pluginDir, rel: PLUGIN_REL }] of Object.entries(PLUGINS)) {
+  const readmePath = join(pluginDir, 'README.md');
+  const readme = existsSync(readmePath) ? readFileSync(readmePath, 'utf8') : '';
 
-test('README lists every skill', () => {
-  const missing = SKILL_NAMES.filter((n) => !readme.includes(`\`${n}\``));
-  assert.deepEqual(missing, []);
-});
+  test(`${pluginName}: plugin README length`, () => {
+    const prose = readme.replace(/```[\s\S]*?```/g, ' ');
+    const words = prose.split(/\s+/).filter(Boolean).length;
+    assert.ok(words >= 40, `${PLUGIN_REL}/README.md has ${words} words outside code blocks, need at least 40`);
+  });
 
-test('plugin README covers both platforms', () => {
-  const required = ['/plugin install democruit@democruit', 'ChatGPT', 'Codex', 'https://democruit.com/support'];
-  assert.deepEqual(required.filter((s) => !readme.includes(s)), []);
-});
+  test(`${pluginName}: README lists every skill`, () => {
+    const skillsDir = join(pluginDir, 'skills');
+    const names = SKILL_NAMES[pluginName] ?? (existsSync(skillsDir)
+      ? readdirSync(skillsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
+      : []);
+    const missing = names.filter((n) => !readme.includes(`\`${n}\``));
+    assert.deepEqual(missing, []);
+  });
 
-test('README states data destinations', () => {
-  const required = [
-    'https://mcp.democruit.com/mcp',
-    'OAuth',
-    'info@democruit.com',
-    'https://democruit.com/privacy-policy',
-    'https://democruit.com/terms-of-service',
-  ];
-  assert.deepEqual(required.filter((s) => !readme.includes(s)), []);
-});
+  test(`${pluginName}: plugin README install and support`, () => {
+    assert.deepEqual(REQUIRED_README[pluginName].platforms.filter((s) => !readme.includes(s)), []);
+  });
+
+  test(`${pluginName}: README states data destinations`, () => {
+    assert.deepEqual(REQUIRED_README[pluginName].destinations.filter((s) => !readme.includes(s)), []);
+  });
+
+  test(`${pluginName}: README says no account needed when there is no MCP`, { skip: PLUGINS[pluginName].mcp }, () => {
+    assert.ok(/no account/i.test(readme), 'README must state that no account is needed');
+  });
+}
 
 test('changelog version', () => {
+  const pluginDir = PLUGINS.democruit.dir;
   const changelogPath = join(ROOT, 'CHANGELOG.md');
   assert.ok(existsSync(changelogPath), 'CHANGELOG.md is missing');
   const version = JSON.parse(readFileSync(join(pluginDir, '.claude-plugin/plugin.json'), 'utf8')).version;

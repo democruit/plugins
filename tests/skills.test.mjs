@@ -2,9 +2,9 @@ import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { PLUGIN_DIR, PLUGIN_REL, GROUND_RULES, GROUND_RULES_STANDALONE, FIXTURE, parseFrontmatter, extractCalls, stripAllGroundRules } from './lib.mjs';
+import { PLUGINS, GROUND_RULES, GROUND_RULES_STANDALONE, FIXTURE, parseFrontmatter, extractCalls, stripAllGroundRules } from './lib.mjs';
 
-const EXPECTED_SKILLS = [
+const DEMOCRUIT_SKILLS = [
   'start',
   'allowance',
   'agenda',
@@ -26,9 +26,9 @@ const EXPECTED_SKILLS = [
 ];
 
 // Skills that work on pasted text without a Democruit account carry the standalone block instead of the MCP block.
-const STANDALONE_SKILLS = ['linkedin', 'bullet-rewriter', 'jd-decoder'];
+const DEMOCRUIT_STANDALONE = ['linkedin', 'bullet-rewriter', 'jd-decoder'];
 
-const REQUIRED_PHRASES = {
+const DEMOCRUIT_PHRASES = {
   'start': ['permission', 'reconnect', 'Connect button'],
   'allowance': ['Unlimited'],
   'agenda': [],
@@ -60,17 +60,26 @@ const EXCLUDED_TOOLS = [
   'get_pass_pause_preview',
 ];
 
-const skillsDir = join(PLUGIN_DIR, 'skills');
+// Per-plugin expectations. democruit-career starts empty and grows as skills are added.
+const PLUGIN_SKILLS = {
+  democruit: { expected: DEMOCRUIT_SKILLS, standalone: DEMOCRUIT_STANDALONE, phrases: DEMOCRUIT_PHRASES },
+  'democruit-career': { expected: [], standalone: [], phrases: {} },
+};
+
+for (const [pluginName, plugin] of Object.entries(PLUGINS)) {
+const { expected: EXPECTED_SKILLS, standalone: STANDALONE_SKILLS, phrases: REQUIRED_PHRASES } = PLUGIN_SKILLS[pluginName];
+const PLUGIN_REL = plugin.rel;
+const skillsDir = join(plugin.dir, 'skills');
 const folders = existsSync(skillsDir)
   ? readdirSync(skillsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort()
   : [];
 
-test('all expected skills exist', () => {
+test(`${pluginName}: all expected skills exist`, () => {
   assert.deepEqual(folders, [...EXPECTED_SKILLS].sort());
 });
 
 for (const name of folders) {
-  describe(`skill ${name}`, () => {
+  describe(`${pluginName} skill ${name}`, () => {
     const file = join(skillsDir, name, 'SKILL.md');
     const label = `${PLUGIN_REL}/skills/${name}/SKILL.md`;
     const raw = existsSync(file) ? readFileSync(file, 'utf8') : null;
@@ -182,4 +191,5 @@ for (const name of folders) {
       assert.ok(EXPECTED_SKILLS.includes(name), `${label}: "${name}" is not in the expected skill list`);
     });
   });
+}
 }

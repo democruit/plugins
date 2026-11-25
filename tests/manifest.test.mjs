@@ -2,161 +2,208 @@ import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { REPO, FIXTURE, PLUGIN_DIR } from './lib.mjs';
+import { REPO, FIXTURE, PLUGINS } from './lib.mjs';
 
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
-const plugin = () => readJson(join(PLUGIN_DIR, '.claude-plugin/plugin.json'));
 const market = () => readJson(join(REPO, '.claude-plugin/marketplace.json'));
+const openaiMarket = () => readJson(join(REPO, '.agents/plugins/marketplace.json'));
 
-describe('plugin.json', () => {
-  test('identity and metadata', () => {
-    const p = plugin();
-    assert.equal(p.name, 'democruit');
-    assert.equal(p.displayName, 'Democruit');
-    assert.match(p.version, /^\d+\.\d+\.\d+$/);
-    assert.deepEqual(p.author, { name: 'Aequovia, LLC', email: 'info@democruit.com', url: 'https://democruit.com' });
-    assert.equal(p.homepage, 'https://democruit.com/mcp');
-    assert.equal(p.repository, 'https://github.com/democruit/plugins');
-    assert.equal(p.license, 'MIT');
-    assert.equal(p.icon, './assets/icon.png');
-    assert.ok(existsSync(join(PLUGIN_DIR, p.icon)));
-    assert.equal(p.privacyPolicyUrl, 'https://democruit.com/privacy-policy');
-    assert.equal(p.termsOfServiceUrl, 'https://democruit.com/terms-of-service');
-    assert.ok(!('userConfig' in p));
-    assert.ok(!('mcpServers' in p));
-  });
+const CAREER_DESCRIPTION =
+  'Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.';
+const MCP_DESCRIPTION =
+  'Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.';
 
-  test('description matches marketplace entry', () => {
-    assert.equal(plugin().description, market().plugins[0].description);
-  });
+const EXPECTED = {
+  democruit: {
+    displayName: 'Democruit',
+    description: MCP_DESCRIPTION,
+    homepage: 'https://democruit.com/mcp',
+    keywords: ['career', 'resume', 'cv', 'cover-letter', 'ats', 'job-search', 'interview', 'mcp'],
+    shortDescription: 'Resumes, cover letters, ATS checks and job tracking in your Democruit workspace',
+  },
+  'democruit-career': {
+    displayName: 'Democruit Career Skills',
+    description: CAREER_DESCRIPTION,
+    homepage: 'https://democruit.com',
+    keywords: ['career', 'resume', 'cv', 'cover-letter', 'ats', 'job-search', 'interview', 'linkedin'],
+    shortDescription: 'Resume, cover letter, ATS and interview help with no account needed',
+  },
+};
 
-  test('description stays short', () => {
-    const d = plugin().description;
-    assert.ok(d.length < 300, `description is ${d.length} chars`);
-  });
-});
+const marketEntry = (name) => market().plugins.find((e) => e.name === name);
+const openaiEntry = (name) => openaiMarket().plugins.find((e) => e.name === name);
 
-describe('.mcp.json', () => {
-  test('remote http server only', () => {
-    assert.deepEqual(readJson(join(PLUGIN_DIR, '.mcp.json')), {
-      mcpServers: { democruit: { type: 'http', url: 'https://mcp.democruit.com/mcp' } },
+for (const [name, p] of Object.entries(PLUGINS)) {
+  const exp = EXPECTED[name];
+  const claude = () => readJson(join(p.dir, '.claude-plugin/plugin.json'));
+  const agent = () => readJson(join(p.dir, 'plugin.json'));
+
+  describe(`${name} plugin.json`, () => {
+    test('identity and metadata', () => {
+      const c = claude();
+      assert.equal(c.name, name);
+      assert.equal(c.displayName, exp.displayName);
+      assert.equal(c.version, '1.0.0');
+      assert.deepEqual(c.author, { name: 'Aequovia, LLC', email: 'info@democruit.com', url: 'https://democruit.com' });
+      assert.equal(c.homepage, exp.homepage);
+      assert.equal(c.repository, 'https://github.com/democruit/plugins');
+      assert.equal(c.license, 'MIT');
+      assert.equal(c.icon, './assets/icon.png');
+      assert.ok(existsSync(join(p.dir, c.icon)));
+      assert.equal(c.privacyPolicyUrl, 'https://democruit.com/privacy-policy');
+      assert.equal(c.termsOfServiceUrl, 'https://democruit.com/terms-of-service');
+      assert.deepEqual(c.keywords, exp.keywords);
+      assert.ok(!('userConfig' in c));
+      assert.ok(!('mcpServers' in c));
+    });
+
+    test('description matches marketplace entry and the expected text', () => {
+      assert.equal(claude().description, exp.description);
+      assert.equal(claude().description, marketEntry(name).description);
+    });
+
+    test('description stays short', () => {
+      const d = claude().description;
+      assert.ok(d.length < 300, `description is ${d.length} chars`);
     });
   });
-});
 
-describe('marketplace.json', () => {
-  test('name, owner and single plugin entry', () => {
+  describe(`${name} MCP config`, () => {
+    if (p.mcp) {
+      test('remote http server only', () => {
+        assert.deepEqual(readJson(join(p.dir, '.mcp.json')), {
+          mcpServers: { democruit: { type: 'http', url: 'https://mcp.democruit.com/mcp' } },
+        });
+      });
+      test('agent plugins mcp.json is a single streamable-http server', () => {
+        const m = readJson(join(p.dir, 'mcp.json'));
+        assert.deepEqual(m, {
+          $schema: 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json',
+          mcpServers: { democruit: { type: 'streamable-http', url: 'https://mcp.democruit.com/mcp' } },
+        });
+        assert.equal(readJson(join(p.dir, '.mcp.json')).mcpServers.democruit.url, m.mcpServers.democruit.url);
+      });
+    } else {
+      test('career plugin ships no MCP config', () => {
+        assert.ok(!existsSync(join(p.dir, '.mcp.json')));
+        assert.ok(!existsSync(join(p.dir, 'mcp.json')));
+        assert.ok(!('mcpServers' in claude()));
+        assert.ok(!('mcpServers' in agent()));
+      });
+    }
+  });
+
+  describe(`${name} agent plugins plugin.json`, () => {
+    test('allowed keys, schema, name and extensions', () => {
+      const a = agent();
+      const allowed = ['$schema', 'name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords', 'extensions'];
+      for (const k of Object.keys(a)) assert.ok(allowed.includes(k), `unexpected key ${k}`);
+      assert.equal(a['$schema'], 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json');
+      assert.match(a.name, /^(?!.*(?:--|\.\.))[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/);
+      assert.deepEqual(Object.keys(a.extensions), ['com.openai']);
+      assert.deepEqual(Object.keys(a.extensions['com.openai']), ['interface']);
+    });
+
+    test('openai interface is exact and icons exist', () => {
+      const i = agent().extensions['com.openai'].interface;
+      assert.deepEqual(i, {
+        displayName: exp.displayName,
+        shortDescription: exp.shortDescription,
+        longDescription: exp.description,
+        developerName: 'Aequovia, LLC',
+        category: 'Productivity',
+        websiteURL: 'https://democruit.com',
+        privacyPolicyURL: 'https://democruit.com/privacy-policy',
+        termsOfServiceURL: 'https://democruit.com/terms-of-service',
+        supportURL: 'https://democruit.com/support',
+        logo: './assets/icon.png',
+        composerIcon: './assets/icon.png',
+      });
+      for (const f of [i.logo, i.composerIcon]) {
+        assert.ok(f.startsWith('./'));
+        assert.ok(existsSync(join(p.dir, f)), `${f} missing`);
+      }
+    });
+
+    test('shared fields match the Claude manifest', () => {
+      const c = claude();
+      const a = agent();
+      for (const k of ['name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords']) {
+        assert.deepEqual(a[k], c[k], `${k} differs`);
+      }
+    });
+  });
+
+  describe(`${name} marketplace entries`, () => {
+    test('claude entry', () => {
+      assert.deepEqual(marketEntry(name), {
+        name,
+        source: `./${p.rel}`,
+        description: exp.description,
+        version: '1.0.0',
+        category: 'productivity',
+        homepage: exp.homepage,
+      });
+    });
+
+    test('openai entry resolves to the plugin folder', () => {
+      const e = openaiEntry(name);
+      assert.equal(e.source.source, 'local');
+      assert.equal(e.source.path, `./${p.rel}`);
+      assert.equal(e.category, 'Productivity');
+      assert.equal(e.policy.installation, 'AVAILABLE');
+      if (p.mcp) assert.equal(e.policy.authentication, 'ON_INSTALL');
+      else assert.ok(!('authentication' in e.policy), 'no documented no-auth value; key must be omitted');
+      assert.ok(existsSync(join(REPO, e.source.path, 'plugin.json')));
+    });
+
+    test('plugin version equals its marketplace entry version and is 1.0.0', () => {
+      assert.equal(claude().version, marketEntry(name).version);
+      assert.equal(marketEntry(name).version, '1.0.0');
+    });
+  });
+}
+
+describe('marketplaces', () => {
+  test('claude marketplace name, owner and metadata', () => {
     const m = market();
     assert.equal(m.name, 'democruit');
     assert.deepEqual(m.owner, { name: 'Aequovia, LLC', email: 'info@democruit.com' });
-    assert.equal(m.plugins.length, 1);
-    assert.equal(m.plugins[0].name, 'democruit');
-    assert.equal(m.plugins[0].source, './plugins/democruit');
-    assert.equal(m.plugins[0].version, plugin().version);
+  });
+
+  test('marketplace has one entry per plugin in PLUGINS, in order democruit, democruit-career', () => {
+    const names = Object.keys(PLUGINS);
+    assert.deepEqual(names, ['democruit', 'democruit-career']);
+    assert.deepEqual(market().plugins.map((e) => e.name), names);
+    assert.deepEqual(openaiMarket().plugins.map((e) => e.name), names);
+  });
+
+  test('openai marketplace name and interface', () => {
+    const m = openaiMarket();
+    assert.equal(m.name, 'democruit');
+    assert.deepEqual(m.interface, { displayName: 'Democruit' });
+  });
+
+  test('both marketplaces point at the same folders', () => {
+    for (const name of Object.keys(PLUGINS)) {
+      assert.equal(openaiEntry(name).source.path, marketEntry(name).source);
+    }
   });
 });
 
 describe('LICENSE files', () => {
-  test('identical MIT text', () => {
+  test('every plugin LICENSE equals the root LICENSE', () => {
     const root = readFileSync(join(REPO, 'LICENSE'), 'utf8');
-    const inner = readFileSync(join(PLUGIN_DIR, 'LICENSE'), 'utf8');
-    assert.equal(root, inner);
     assert.ok(root.startsWith('MIT License'));
     assert.ok(root.includes('Copyright (c) 2026 Aequovia, LLC'));
-  });
-});
-
-const agentPlugin = () => readJson(join(PLUGIN_DIR, 'plugin.json'));
-const agentMcp = () => readJson(join(PLUGIN_DIR, 'mcp.json'));
-const openaiMarket = () => readJson(join(REPO, '.agents/plugins/marketplace.json'));
-
-const OPENAI_INTERFACE = {
-  displayName: 'Democruit',
-  shortDescription: 'Resumes, cover letters, ATS checks and job tracking in your Democruit workspace',
-  longDescription: '',
-  developerName: 'Aequovia, LLC',
-  category: 'Productivity',
-  websiteURL: 'https://democruit.com',
-  privacyPolicyURL: 'https://democruit.com/privacy-policy',
-  termsOfServiceURL: 'https://democruit.com/terms-of-service',
-  supportURL: 'https://democruit.com/support',
-  logo: './assets/icon.png',
-  composerIcon: './assets/icon.png',
-};
-
-describe('agent plugins plugin.json keys', () => {
-  test('allowed keys, schema, name and extensions', () => {
-    const p = agentPlugin();
-    const allowed = ['$schema', 'name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords', 'extensions'];
-    for (const k of Object.keys(p)) assert.ok(allowed.includes(k), `unexpected key ${k}`);
-    assert.equal(p['$schema'], 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json');
-    assert.match(p.name, /^(?!.*(?:--|\.\.))[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/);
-    assert.deepEqual(Object.keys(p.extensions), ['com.openai']);
-    assert.deepEqual(Object.keys(p.extensions['com.openai']), ['interface']);
-  });
-});
-
-describe('openai interface', () => {
-  test('exact interface and existing icons', () => {
-    const i = agentPlugin().extensions['com.openai'].interface;
-    assert.deepEqual(i, { ...OPENAI_INTERFACE, longDescription: plugin().description });
-    for (const f of [i.logo, i.composerIcon]) {
-      assert.ok(f.startsWith('./'));
-      assert.ok(existsSync(join(PLUGIN_DIR, f)), `${f} missing`);
+    for (const p of Object.values(PLUGINS)) {
+      assert.equal(readFileSync(join(p.dir, 'LICENSE'), 'utf8'), root, `${p.rel}/LICENSE differs`);
     }
   });
 });
 
-describe('agent plugins mcp.json', () => {
-  test('single streamable-http server', () => {
-    const m = agentMcp();
-    assert.deepEqual(m, {
-      $schema: 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json',
-      mcpServers: { democruit: { type: 'streamable-http', url: 'https://mcp.democruit.com/mcp' } },
-    });
-    assert.equal(Object.keys(m.mcpServers).length, 1);
-  });
-});
-
-describe('openai marketplace', () => {
-  test('exact content and resolvable source', () => {
-    const m = openaiMarket();
-    assert.deepEqual(m, {
-      name: 'democruit',
-      interface: { displayName: 'Democruit' },
-      plugins: [
-        {
-          name: 'democruit',
-          source: { source: 'local', path: './plugins/democruit' },
-          policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' },
-          category: 'Productivity',
-        },
-      ],
-    });
-    assert.ok(existsSync(join(REPO, m.plugins[0].source.path, 'plugin.json')));
-  });
-});
-
-describe('cross-manifest consistency', () => {
-  test('shared fields match between Claude and OpenAI manifests', () => {
-    const c = plugin();
-    const a = agentPlugin();
-    for (const k of ['name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords']) {
-      assert.deepEqual(a[k], c[k], `${k} differs`);
-    }
-  });
-
-  test('marketplace version matches the plugin version', () => {
-    assert.equal(market().plugins[0].version, plugin().version);
-  });
-
-  test('fixture records the server version the skills were tested against', () => {
+describe('fixture', () => {
+  test('records the server version the skills were tested against', () => {
     assert.match(FIXTURE.testedServerVersion, /^\d+\.\d+\.\d+$/);
-  });
-
-  test('MCP URL and marketplace folders match', () => {
-    const claudeUrl = readJson(join(PLUGIN_DIR, '.mcp.json')).mcpServers.democruit.url;
-    assert.equal(agentMcp().mcpServers.democruit.url, claudeUrl);
-    assert.equal(openaiMarket().plugins[0].source.path, market().plugins[0].source);
   });
 });
