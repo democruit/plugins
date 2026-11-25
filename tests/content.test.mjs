@@ -69,7 +69,6 @@ const DEMOCRUIT_SKILL_NAMES = [
   'ats', 'resume-build', 'drafts', 'research', 'cover-letter',
   'resume-edit', 'export', 'start', 'interview', 'agenda',
   'website', 'allowance', 'resume-review', 'tailor', 'track',
-  'linkedin', 'bullet-rewriter', 'jd-decoder',
 ];
 const SKILL_NAMES = { democruit: DEMOCRUIT_SKILL_NAMES };
 const REQUIRED_README = {

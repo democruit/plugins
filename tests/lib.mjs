@@ -9,9 +9,9 @@ export const ROOT = process.env.DEMOCRUIT_TEST_ROOT ? resolve(process.env.DEMOCR
 export const GROUND_RULES = readFileSync(join(REPO, 'shared/ground-rules.md'), 'utf8').trimEnd();
 export const GROUND_RULES_START = '<!-- democruit-ground-rules:start -->';
 export const GROUND_RULES_END = '<!-- democruit-ground-rules:end -->';
-export const GROUND_RULES_STANDALONE = readFileSync(join(REPO, 'shared/ground-rules-standalone.md'), 'utf8').trimEnd();
-export const GROUND_RULES_STANDALONE_START = '<!-- democruit-ground-rules-standalone:start -->';
-export const GROUND_RULES_STANDALONE_END = '<!-- democruit-ground-rules-standalone:end -->';
+export const GROUND_RULES_CAREER = readFileSync(join(REPO, 'shared/ground-rules-career.md'), 'utf8').trimEnd();
+export const GROUND_RULES_CAREER_START = '<!-- democruit-ground-rules-career:start -->';
+export const GROUND_RULES_CAREER_END = '<!-- democruit-ground-rules-career:end -->';
 export const FIXTURE = JSON.parse(readFileSync(join(REPO, 'tests/fixtures/democruit-tools.json'), 'utf8'));
 
 // .superpowers is the controller's git-ignored scratch workspace, not repo content.
@@ -98,17 +98,17 @@ export function stripGroundRules(text) {
   return text.slice(0, s) + text.slice(e + GROUND_RULES_END.length);
 }
 
-/** Remove the standalone ground-rules block (markers included) from text. */
-export function stripStandaloneGroundRules(text) {
-  const s = text.indexOf(GROUND_RULES_STANDALONE_START);
-  const e = text.indexOf(GROUND_RULES_STANDALONE_END);
+/** Remove the career ground-rules block (markers included) from text. */
+export function stripCareerGroundRules(text) {
+  const s = text.indexOf(GROUND_RULES_CAREER_START);
+  const e = text.indexOf(GROUND_RULES_CAREER_END);
   if (s === -1 || e === -1 || e < s) return text;
-  return text.slice(0, s) + text.slice(e + GROUND_RULES_STANDALONE_END.length);
+  return text.slice(0, s) + text.slice(e + GROUND_RULES_CAREER_END.length);
 }
 
 /** Remove both ground-rules blocks from text. */
 export function stripAllGroundRules(text) {
-  return stripStandaloneGroundRules(stripGroundRules(text));
+  return stripCareerGroundRules(stripGroundRules(text));
 }
 
 export function lineOf(text, index) {
@@ -128,15 +128,27 @@ export const PLUGINS = {
     rel: 'plugins/democruit-career',
     dir: join(ROOT, 'plugins/democruit-career'),
     mcp: false,
-    groundRules: 'shared/ground-rules-standalone.md',
-    groundRulesStart: GROUND_RULES_STANDALONE_START,
-    groundRulesEnd: GROUND_RULES_STANDALONE_END,
+    groundRules: 'shared/ground-rules-career.md',
+    groundRulesStart: GROUND_RULES_CAREER_START,
+    groundRulesEnd: GROUND_RULES_CAREER_END,
   },
 };
 
-// Aliases kept until the skill move removes their last users.
-export const PLUGIN_REL = PLUGINS.democruit.rel;
-export const PLUGIN_DIR = PLUGINS.democruit.dir;
+// Career skill headings, in this order, before the ground-rules block.
+export const CAREER_HEADINGS = [
+  '## When to use',
+  '## What to ask',
+  '## Steps',
+  '## Quality bar',
+  '## Safety',
+  '## Output',
+  '## With a Democruit account',
+];
+
+/** First line of every synced copy of a shared reference file. */
+export function syncedHeader(file) {
+  return `<!-- synced from shared/references/${file}, edit the source and run npm run sync:shared -->`;
+}
 
 /** Replace the marker-delimited region (markers included) with block. Returns text unchanged when markers are absent. */
 export function applyBlock(text, block, start, end) {

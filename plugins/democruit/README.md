@@ -42,13 +42,6 @@ In Claude Code type `/democruit:<skill>`, in Codex type `$<skill>`, and in ChatG
 | `website` | Creates and edits the content of a personal website, including building one from a saved resume. |
 | `export` | Exports a resume, cover letter, ATS report or company research report as a PDF download link. |
 | `allowance` | Shows your plan allowances, such as remaining ATS checks, research and practice sessions. |
-| `linkedin` | Rewrites or creates a LinkedIn headline, About section and experience entries from pasted text. Nothing is posted. Works without a Democruit account. |
-| `bullet-rewriter` | Rewrites pasted resume bullets to lead with action and show impact, using only your facts. Works without a Democruit account. |
-| `jd-decoder` | Decodes a pasted job posting into must-haves, likely ATS keywords and questions to ask. Works without a Democruit account. |
-
-## Works without a Democruit account
-
-`linkedin`, `bullet-rewriter` and `jd-decoder` use text you paste into the conversation. They do not call Democruit tools unless you ask them to use your saved Democruit data, so they never open the sign-in screen on their own. The other skills need a Democruit account.
 
 ## Example prompts
 

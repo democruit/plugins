@@ -5,7 +5,7 @@ description: Drafts career emails with Democruit for the user to review and send
 
 # Draft career emails
 
-Draft job search messages for the user to review and send: follow-ups, thank-you notes, interview scheduling, offer negotiation, acceptance or decline, resignation, networking and referral requests. This skill only drafts. For LinkedIn headlines, About sections and experience entries, use the `linkedin` skill.
+Draft job search messages for the user to review and send: follow-ups, thank-you notes, interview scheduling, offer negotiation, acceptance or decline, resignation, networking and referral requests. This skill only drafts. For LinkedIn headlines, About sections and experience entries, use the `linkedin-profile` skill of the `democruit-career` plugin.
 
 ## What to ask
 

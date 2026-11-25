@@ -1,0 +1,5 @@
+{
+  "ats-parsing.md": [],
+  "bullet-formula.md": ["bullet-rewriter", "linkedin-profile"],
+  "keyword-matching.md": ["jd-decoder"]
+}

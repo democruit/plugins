@@ -11,6 +11,14 @@ Claude Code:
 /plugin install democruit-career@democruit
 ```
 
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| `bullet-rewriter` | Rewrites pasted resume bullets so each leads with an action and shows real impact, using only your facts. |
+| `jd-decoder` | Decodes a pasted job posting into must-haves, nice-to-haves, likely ATS keywords, unclear points and questions to ask. |
+| `linkedin-profile` | Writes or rewrites a LinkedIn headline, About section and experience entries from your facts. Nothing is posted. |
+
 ## No account needed
 
 These skills run entirely in your chat. They do not connect to a server, ask you to sign in or save anything to a Democruit account. Whatever you paste stays in your conversation with your assistant.

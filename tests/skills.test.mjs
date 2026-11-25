@@ -2,7 +2,7 @@ import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { PLUGINS, GROUND_RULES, GROUND_RULES_STANDALONE, FIXTURE, parseFrontmatter, extractCalls, stripAllGroundRules } from './lib.mjs';
+import { REPO, PLUGINS, CAREER_HEADINGS, FIXTURE, parseFrontmatter, extractCalls, stripAllGroundRules } from './lib.mjs';
 
 const DEMOCRUIT_SKILLS = [
   'start',
@@ -20,13 +20,12 @@ const DEMOCRUIT_SKILLS = [
   'interview',
   'website',
   'export',
-  'linkedin',
-  'bullet-rewriter',
-  'jd-decoder',
 ];
 
-// Skills that work on pasted text without a Democruit account carry the standalone block instead of the MCP block.
-const DEMOCRUIT_STANDALONE = ['linkedin', 'bullet-rewriter', 'jd-decoder'];
+const CAREER_SKILLS = ['bullet-rewriter', 'jd-decoder', 'linkedin-profile'];
+
+// Every career skill hands saved-document work to the MCP plugin in its own words, outside the shared block.
+const HANDOFF = 'the `democruit` plugin';
 
 const DEMOCRUIT_PHRASES = {
   'start': ['permission', 'reconnect', 'Connect button'],
@@ -44,9 +43,12 @@ const DEMOCRUIT_PHRASES = {
   'interview': ['own answer', 'idempotencyKey', 'new key for each'],
   'website': ['never publishes'],
   'export': ['choose by displayed title'],
-  'linkedin': ['no Democruit account is needed', 'If Democruit is connected', 'Nothing is posted'],
-  'bullet-rewriter': ['no Democruit account is needed', 'If Democruit is connected', '[metric]', "level of involvement"],
-  'jd-decoder': ['no Democruit account is needed', 'If Democruit is connected', 'plain words'],
+};
+
+const CAREER_PHRASES = {
+  'bullet-rewriter': ['[metric]', 'level of involvement', HANDOFF],
+  'jd-decoder': ['plain words', 'the posting does not say', HANDOFF],
+  'linkedin-profile': ['Nothing is posted', '[metric]', HANDOFF],
 };
 
 const EXCLUDED_TOOLS = [
@@ -60,14 +62,16 @@ const EXCLUDED_TOOLS = [
   'get_pass_pause_preview',
 ];
 
-// Per-plugin expectations. democruit-career starts empty and grows as skills are added.
+// Per-plugin expectations.
 const PLUGIN_SKILLS = {
-  democruit: { expected: DEMOCRUIT_SKILLS, standalone: DEMOCRUIT_STANDALONE, phrases: DEMOCRUIT_PHRASES },
-  'democruit-career': { expected: [], standalone: [], phrases: {} },
+  democruit: { expected: DEMOCRUIT_SKILLS, phrases: DEMOCRUIT_PHRASES },
+  'democruit-career': { expected: CAREER_SKILLS, phrases: CAREER_PHRASES },
 };
 
 for (const [pluginName, plugin] of Object.entries(PLUGINS)) {
-const { expected: EXPECTED_SKILLS, standalone: STANDALONE_SKILLS, phrases: REQUIRED_PHRASES } = PLUGIN_SKILLS[pluginName];
+const { expected: EXPECTED_SKILLS, phrases: REQUIRED_PHRASES } = PLUGIN_SKILLS[pluginName];
+const ownBlock = readFileSync(join(REPO, plugin.groundRules), 'utf8').trimEnd();
+const others = Object.values(PLUGINS).filter((p) => p !== plugin);
 const PLUGIN_REL = plugin.rel;
 const skillsDir = join(plugin.dir, 'skills');
 const folders = existsSync(skillsDir)
@@ -111,7 +115,6 @@ for (const name of folders) {
     if (!fm) return;
     const { data, body } = fm;
     const outside = stripAllGroundRules(body);
-    const standalone = STANDALONE_SKILLS.includes(name);
 
     test('frontmatter keys and name', () => {
       const allowed = new Set(['name', 'description', 'argument-hint']);
@@ -131,21 +134,29 @@ for (const name of folders) {
       for (const h of ['## What to ask', '## Steps', '## Safety', '## Output']) {
         assert.ok(body.split('\n').some((l) => l.trimEnd() === h), `${label}: missing heading "${h}"`);
       }
+      if (!plugin.mcp) {
+        const lines = body.split('\n').map((l) => l.trimEnd());
+        const positions = CAREER_HEADINGS.map((h) => lines.indexOf(h));
+        assert.deepEqual(
+          CAREER_HEADINGS.filter((h, i) => positions[i] === -1),
+          [],
+          `${label}: missing career headings`,
+        );
+        const sorted = [...positions].sort((a, b) => a - b);
+        assert.deepEqual(positions, sorted, `${label}: career headings must appear in order: ${CAREER_HEADINGS.join(', ')}`);
+        const blockLine = lines.indexOf(plugin.groundRulesStart);
+        assert.ok(blockLine > positions.at(-1), `${label}: the ground-rules block must follow "## With a Democruit account"`);
+      }
       const lines = body.replace(/\n$/, '').split('\n').length;
       assert.ok(lines <= 200, `${label}: body is ${lines} lines, limit 200`);
     });
 
     test('ground rules block is byte-identical and appears once', () => {
-      const [wanted, other, wantedFile, otherFile] = standalone
-        ? [GROUND_RULES_STANDALONE, GROUND_RULES, 'shared/ground-rules-standalone.md', 'shared/ground-rules.md']
-        : [GROUND_RULES, GROUND_RULES_STANDALONE, 'shared/ground-rules.md', 'shared/ground-rules-standalone.md'];
-      assert.ok(body.includes(wanted), `${label}: ground-rules block is missing or differs from ${wantedFile}`);
-      assert.equal(body.split(wanted).length, 2, `${label}: ground-rules block must appear exactly once`);
-      assert.ok(!body.includes(other), `${label}: must not contain the block from ${otherFile}`);
-      if (standalone) {
-        assert.ok(!body.includes('democruit-ground-rules:start'), `${label}: standalone skill must not carry the MCP block markers`);
-      } else {
-        assert.ok(!body.includes('democruit-ground-rules-standalone:start'), `${label}: MCP skill must not carry the standalone block markers`);
+      assert.ok(body.includes(ownBlock), `${label}: ground-rules block is missing or differs from ${plugin.groundRules}`);
+      assert.equal(body.split(ownBlock).length, 2, `${label}: ground-rules block must appear exactly once`);
+      for (const other of others) {
+        assert.ok(!body.includes(other.groundRulesStart), `${label}: must not carry the ${other.groundRules} start marker`);
+        assert.ok(!body.includes(other.groundRulesEnd), `${label}: must not carry the ${other.groundRules} end marker`);
       }
     });
 
@@ -175,9 +186,64 @@ for (const name of folders) {
     });
 
     test('required phrases', () => {
-      const missing = (REQUIRED_PHRASES[name] ?? []).filter((p) => !body.includes(p));
+      // Career phrases must come from the skill itself, not from the shared block.
+      const text = plugin.mcp ? body : outside;
+      const missing = (REQUIRED_PHRASES[name] ?? []).filter((p) => !text.includes(p));
       assert.deepEqual(missing, [], `${label}: missing required phrases`);
     });
+
+    if (!plugin.mcp) {
+      const refsDir = join(skillsDir, name, 'references');
+      const refFiles = existsSync(refsDir) ? readdirSync(refsDir).filter((f) => f.endsWith('.md')).sort() : [];
+
+      test('career skills make no tool calls', () => {
+        const problems = extractCalls(body).map((c) => `${label}: calls ${c.tool}`);
+        for (const f of refFiles) {
+          const text = readFileSync(join(refsDir, f), 'utf8');
+          for (const c of extractCalls(text)) problems.push(`${PLUGIN_REL}/skills/${name}/references/${f}: calls ${c.tool}`);
+        }
+        assert.deepEqual(problems, []);
+      });
+
+      test('career skills name no Democruit tool', () => {
+        const texts = [[label, outside], ...refFiles.map((f) => [`references/${f}`, readFileSync(join(refsDir, f), 'utf8')])];
+        const problems = [];
+        for (const [where, text] of texts) {
+          for (const tool of Object.keys(FIXTURE.tools)) {
+            if (new RegExp(`\\b${tool}\\b`).test(text)) problems.push(`${where}: names tool ${tool}`);
+          }
+        }
+        assert.deepEqual(problems, []);
+      });
+
+      test('the democruit plugin is named once, in "## With a Democruit account"', () => {
+        const mentions = outside.split('`democruit`').length - 1;
+        assert.equal(mentions, 1, `${label}: names the \`democruit\` plugin ${mentions} times outside the ground rules, expected 1`);
+        const start = outside.indexOf('## With a Democruit account');
+        const next = outside.indexOf('\n## ', start + 1);
+        const section = outside.slice(start, next === -1 ? undefined : next);
+        assert.ok(start !== -1 && section.includes('`democruit`'), `${label}: the \`democruit\` plugin must be named in "## With a Democruit account"`);
+      });
+
+      test('reference files are platform neutral and sized', () => {
+        const problems = [];
+        for (const f of refFiles) {
+          const text = readFileSync(join(refsDir, f), 'utf8');
+          const where = `${PLUGIN_REL}/skills/${name}/references/${f}`;
+          if (text.includes('/democruit:')) problems.push(`${where}: uses a /democruit: command`);
+          if (/\bclaude\b/i.test(text) || /chatgpt/i.test(text)) problems.push(`${where}: names an assistant`);
+          if (/upgrad|\/pricing/i.test(text)) problems.push(`${where}: has plan or pricing language`);
+          const lines = text.replace(/\n$/, '').split('\n');
+          // A synced copy carries one header line on top of its source.
+          const content = lines[0].startsWith('<!-- synced from ') ? lines.slice(1) : lines;
+          if (content.length > 300) problems.push(`${where}: ${content.length} lines, limit 300`);
+          const nonEmpty = content.filter((l) => l.trim() !== '');
+          if (!nonEmpty[0]?.startsWith('# ')) problems.push(`${where}: must start with a "# " title`);
+          if (!nonEmpty[1]?.startsWith('Use this when')) problems.push(`${where}: second line must start with "Use this when"`);
+        }
+        assert.deepEqual(problems, []);
+      });
+    }
 
     test('confirm: true lines state that confirmation follows the user yes', () => {
       const bad = outside
