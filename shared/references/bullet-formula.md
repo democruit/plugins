@@ -85,29 +85,35 @@ When impact is missing and unknown, write the bullet with a bracketed placeholde
 
 ## Weak to strong pairs
 
-All examples are fictional. Each strong version assumes the user supplied the added facts in answer to a question. Without those answers, ask or use a placeholder.
+All examples are fictional. Each pair shows what the user added in answer to a question, and the strong version uses only the original line plus that answer. Without an answer, ask or use a placeholder.
 
 1. **Weak:** Responsible for the stockroom.
-   **Strong:** Reorganized the Northwind stockroom by product line and ran a weekly count for 1,200 items, so shift leads stopped searching for back stock.
-   *Why:* names the action, the scope and the problem it solved.
+   **User added:** "I reorganized it by product line and did the weekly count, 1,200 items. Before that, shift leads kept hunting for back stock."
+   **Strong:** Reorganized the Northwind stockroom by product line and ran the weekly count of 1,200 items, so shift leads no longer had to search for back stock.
+   *Why:* names the action, the scope and the problem it solved, all from the user's answer.
 
 2. **Weak:** Helped with the onboarding project.
+   **User added:** "I interviewed new hires about their first week and wrote up their setup problems for the project lead." (No head count given.)
    **Strong:** Supported the onboarding redesign by interviewing [number] new hires and summarizing their setup problems for the project lead.
-   *Why:* the verb stays at "supported", the contribution is specific, and the missing count is a placeholder.
+   *Why:* the verb stays at "supported", the contribution comes from the answer, and the missing count is a placeholder.
 
 3. **Weak:** Worked on the mobile app.
+   **User added:** "I built the offline mode in Kotlin for the Contoso field-inspection app, so inspectors can finish reports without signal."
    **Strong:** Built the offline mode for the Contoso field-inspection app in Kotlin, letting inspectors finish reports without signal.
    *Why:* names the feature, the technology and who benefited.
 
 4. **Weak:** Increased productivity by 35%.
+   **User added:** "I don't know where the 35% came from. I wrote a one-page guide to the returns process and walked six new clerks through it in their first week."
    **Strong:** Wrote a one-page guide to the returns process and walked six new clerks through it during their first week.
-   *Why:* replaces an unsupported percentage with a real output and how it was used.
+   *Why:* drops the unsupported percentage and shows a real output and how it was used.
 
 5. **Weak:** Managed social media.
+   **User added:** "I planned and posted a four-week campaign for the Fabrikam spring sale. Newsletter sign-ups went from 300 to 410."
    **Strong:** Planned and posted a four-week campaign for the Fabrikam spring sale, growing newsletter sign-ups from 300 to 410.
-   *Why:* scope, method and a before-and-after result the user supplied.
+   *Why:* scope, method and a before-and-after result, all supplied by the user.
 
 6. **Weak:** Handled guest complaints.
+   **User added:** "Mostly booking and refund complaints at the Tailspin front desk. Every month I sent the operations manager the three most common causes."
    **Strong:** Resolved booking and refund complaints at the Tailspin front desk and flagged the three most common causes to the operations manager each month.
    *Why:* shows the kind of problem and a link to a wider fix without claiming to own that fix.
 

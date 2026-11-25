@@ -74,8 +74,9 @@ Then, once for the whole batch: **Open questions** (at most three) and **Placeho
 Fictional example:
 
 **Original:** Helped with onboarding new staff.
+**User added:** "I ran the first-week safety walkthroughs at the Fabrikam distribution center." (No head count given.)
 **Rewrite:** Supported onboarding for [number] new hires at the Fabrikam distribution center by running their first-week safety walkthroughs.
-**Why:** shows the actual task and keeps "supported"; the head count is a placeholder because none was given.
+**Why:** names the task from the user's answer and keeps "supported"; the head count is a placeholder because none was given.
 
 ## With a Democruit account
 

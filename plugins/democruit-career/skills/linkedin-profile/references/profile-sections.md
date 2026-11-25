@@ -58,19 +58,26 @@ Rules:
 - No buzzword lists ("strategic, results-driven, passionate").
 - No private contact details unless the user explicitly wants them public.
 
-Fictional example (career changer, facts supplied by the user):
+Fictional example (career changer). The user gave these facts:
 
-> I'm moving from hotel front-office management into customer success. For six years at Northwind Hotels I ran the front desk for a 200-room property, where my job was to turn a complaint into a guest who books again.
+- Front office manager at Northwind Hotels for six years, 200-room property.
+- Last year rebuilt the check-in handover so night and day shifts stopped losing special requests; trained eight new staff on it.
+- Ran the monthly guest-feedback review with the general manager.
+- Wants customer success roles in hospitality or travel software.
+
+Draft built only from those facts:
+
+> I'm moving from hotel front-office management into customer success. For six years I managed the front office of a 200-room property at Northwind Hotels.
 >
-> Last year I rebuilt our check-in handover so night and day shifts stopped losing special requests, and I trained eight new staff on it. I also ran the monthly guest-feedback review with the general manager and turned the top issues into fixes we could track.
+> Last year I rebuilt our check-in handover so night and day shifts stopped losing special requests, and I trained eight new staff on it. I also ran the monthly guest-feedback review with our general manager.
 >
-> I'm looking for customer success roles in hospitality or travel software, where knowing the guest's side of the screen is useful.
+> I'm looking for customer success roles in hospitality or travel software.
 
 ## Experience entries
 
 Job: show what the user did in each role, more conversationally than the resume but with the same facts.
 
-- Start with one context line: team, product, customers or scope ("Front office for a 200-room city hotel").
+- Start with one context line: team, product, customers or scope ("Front office for a 200-room hotel").
 - Follow with 3 to 5 achievement bullets built with the bullet formula (action, scope, method, result).
 - Use only the user's facts. Where impact is missing, ask one targeted question or leave a placeholder such as `[metric]` or `[team size]`.
 - Keep dates and titles identical to the resume.

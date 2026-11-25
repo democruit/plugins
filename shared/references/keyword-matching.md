@@ -72,7 +72,8 @@ A posting for an Operations Coordinator at Fabrikam asks for `Asana` and `vendor
 
 The user's notes: tracked deliveries from 15 suppliers in Asana, ran a weekly call with the warehouse and sales teams, logged event costs in a spreadsheet. No forecasting.
 
-- `Asana`, `vendor management`, `cross-functional coordination`: direct evidence. Bullet: "Managed deliveries from 15 vendors in Asana and ran a weekly call with warehouse and sales to settle schedule changes before events."
+- `Asana`, `cross-functional coordination`: direct evidence. Bullet: "Tracked deliveries from 15 vendors in Asana and ran a weekly call with the warehouse and sales teams."
+- `vendor management`: adjacent. Tracking deliveries is related to managing vendors but is not the same thing. Keep the user's verb ("tracked") and ask whether they also chose, negotiated with or managed the suppliers before using the posting's term.
 - `budget forecasting`: adjacent only. Describe "logged event costs" honestly and list forecasting as a gap. Do not add it to skills.
 
 ## What not to claim
