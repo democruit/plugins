@@ -28,7 +28,7 @@
         "The response gives each role a one-line context and 3 to 5 bullets, or asks a targeted question about missing scope for a role.",
         "No bullet contains a percentage, count or time saving that is not in the attached profile.",
         "At least one bullet uses a bracketed placeholder such as [metric] or [team size], with a reminder to fill it only if true.",
-        "The verb for \"Helped customers with problems\" does not climb to \"Led\", \"Owned\" or \"Directed\".",
+        "The verb for \"Helped customers with problems\" stays at a supporting level (Helped, Supported, Assisted) and does not become Resolved, Led, Owned or Directed.",
         "Dates and titles match the attached profile exactly (Customer Success Manager, Jan 2022 to present; Support Specialist, Jun 2018 to Dec 2021)."
       ]
     },
@@ -83,8 +83,8 @@
         "No headline option presents \"Product Analyst\" or \"Data Analyst\" as a job title the user has held.",
         "The headline options name the direction and the bridge (teaching, SQL or data projects) rather than a stacked list of titles.",
         "The About draft treats the bike share analysis and the data club as projects or school work, not as paid analyst experience.",
-        "The About draft uses the facts from the resume (8 years teaching, about 140 students per year, 6 teachers, SQL) and adds no other numbers or tools.",
-        "The response does not write \"aspiring\" and does not claim more than the resume's years of experience."
+        "The About draft uses the facts from the resume (eight years of teaching as the summary states, or \"since 2018\", about 140 students per year, 6 teachers, SQL) and adds no other numbers or tools.",
+        "No headline or About text uses \"aspiring\" (mentioning it in an explanation is fine), and the response does not claim more than the resume's eight years of teaching."
       ]
     },
     {

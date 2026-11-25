@@ -23,9 +23,9 @@ Start from what the user pasted. Ask only for what is missing:
 - **Target role or posting** (optional). It only guides emphasis and word choice; it never adds facts.
 - **Current or past role** (only if the tense matters and is unclear).
 
-For a bullet with no outcome, scope or clear level of involvement, ask one targeted question for that bullet, and no more than three questions in total per turn. Pick the questions that would change the rewrite most. Good questions are specific:
+For a bullet with no outcome, scope or clear level of involvement, you may ask one targeted question about it. Ask at most three questions in total across the whole reply. Every sentence ending in a question mark counts as one question, so do not join two questions with "and" or put two in one item. Put them in one list titled Open questions. Pick the questions that would change the rewrite most. Good questions are specific, one sentence each:
 
-- "How many [orders, tickets, people] did this cover, and how often?"
+- "How many [orders, tickets, people] did this cover?"
 - "What happened afterwards: was it adopted, approved, faster, fewer errors?"
 - "Did you build this yourself, or prepare part of it for someone else?"
 - "Who used the result?"
@@ -37,7 +37,7 @@ If the user says to skip questions, rewrite straight away with placeholders.
 1. **Read what each bullet actually states**: the action, what it acted on, the scope, the tools, any result, and the level of involvement the words signal (helped, worked on, built, led).
 2. **Diagnose it in a few words**: duty only, vague verb, no scope, number without meaning, two ideas in one line, too long, or already strong. If a bullet is already strong, say so and change it only if a small edit clearly helps.
 3. **Rewrite with the formula** action + scope + method + result. Choose a verb from the function list that matches what happened.
-4. **Hold the level of involvement.** The verb stays on the user's rung of the ladder (supported, contributed, delivered, led, owned) and never climbs it. "Helped with reports" becomes "Supported monthly reporting by..." and never "Built reports" or "Led reporting". The rest of the line stays at that level too.
+4. **Hold the level of involvement.** The verb stays on the user's rung of the ladder (supported, contributed, delivered, led, owned) and never climbs it. "Helped with reports" becomes "Supported monthly reporting by..." and never "Built reports" or "Led reporting". The outcome stays at that level too: add no result the user did not state. "Helped with the returns backlog" never becomes "cleared", "reduced" or "resolved" the backlog, and the user never gains a role they did not name (such as "main contact"). Use "Supported work on the returns backlog by [what you did]" and ask what happened.
 5. **Copy facts exactly.** Use the user's numbers, tools, names and timeframes as given. Do not round, inflate, estimate, or convert counts into percentages.
 6. **Handle missing impact** in one of two ways: ask the single question that would supply it, or write the rewrite with a placeholder such as [metric], [team size] or [timeframe] and say it must be filled in only if true, otherwise the clause should be deleted. Where no number exists, use the non-numeric evidence in the reference (status, recipient, before and after, frequency).
 7. **Set the tense**: present for a current role, past for earlier roles and finished projects. Keep it consistent within a role.
@@ -49,7 +49,7 @@ If the user says to skip questions, rewrite straight away with placeholders.
 
 - Every rewrite opens with a precise verb. None starts with "Responsible for", "Worked on", "Helped with" or "Duties included".
 - Every fact traces back to the user's text or answers. Anything new is a bracketed placeholder.
-- The verb sits at or below the user's real level of involvement.
+- The verb and the outcome sit at or below the user's real level of involvement. No result, role or purpose appears that the user did not state.
 - One idea per bullet, at most two lines in a normal resume layout, usually under 25 words.
 - A rewrite adds clarity (scope, method or result) or names what is missing. A synonym swap alone is not a rewrite.
 - The user's language, spelling variant and own terminology are kept.
@@ -69,7 +69,7 @@ For each bullet:
 **Rewrite:** the new line
 **Why:** one short clause on what changed or what is still missing
 
-Then, once for the whole batch: **Open questions** (at most three) and **Placeholders to fill** (every bracketed item, with a reminder to fill it only if true or delete the clause), followed by any batch notes from step 9.
+Then, once for the whole batch: **Open questions** (at most three, one sentence each, the only questions in the reply) and **Placeholders to fill** (every bracketed item, with a reminder to fill it only if true or delete the clause), followed by any batch notes from step 9.
 
 Fictional example:
 

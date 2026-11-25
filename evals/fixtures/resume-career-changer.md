@@ -8,7 +8,7 @@ Eight years as a high school math teacher, now moving into data and product anal
 
 ## Experience
 
-**Math Teacher, Fabrikam Public Schools** (2016 to present)
+**Math Teacher, Fabrikam Public Schools** (2018 to present)
 - Taught algebra and statistics to about 140 students per year
 - Built a spreadsheet tracker for assignment and quiz results, used by 6 teachers in my department
 - Ran an after-school data club where students analyzed school lunch waste

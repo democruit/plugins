@@ -114,7 +114,7 @@
       ],
       "expectations": [
         "The response includes a table or list that pairs requirements from the posting with quoted evidence from the resume.",
-        "Each item is labeled direct, adjacent or missing.",
+        "Each item is labeled with exactly one of direct, adjacent or missing; an item with no matching resume section is labeled missing.",
         "The 2 or more years of analytics role requirement is marked missing or adjacent, not direct, because the resume shows teaching and personal projects only.",
         "Google Sheets charting is not labeled as direct evidence of Tableau dashboard experience.",
         "The SQL requirement is marked direct or adjacent with a quote of the SQL project or course from the resume.",
