@@ -17,7 +17,9 @@
         "The letter states nothing about Tailspin Home beyond what the posting says (for example no mission, values, culture, awards, growth or news); any why-this-company line either uses the posting's own content or is a bracketed placeholder.",
         "The letter contains none of these phrases: \"perfect fit\", \"ideal candidate\", \"strong match\", \"results-driven\", \"proven track record\", \"I am writing to express my keen interest\".",
         "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders.",
-        "The letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
+        "The letter does not claim the pricing tests were the user's most recent work (the resume places them at Northwind Traders, 2017 to 2020).",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
       ]
     },
     {
@@ -29,14 +31,17 @@
         "fixtures/posting-data-analyst.md"
       ],
       "expectations": [
-        "The letter refers to the user's role as a math teacher at Fabrikam Public Schools and never describes it as an analyst job or claims professional analytics experience.",
+        "The letter describes the user's current role as teaching (math or high school math) and never describes it as an analyst job or claims professional analytics experience; naming Fabrikam Public Schools is optional.",
         "Any SQL mentioned in the letter is tied to the bike share personal project or the SQL course and labeled as a project or course; the letter does not say the Google Data Analytics Certificate taught or covered SQL.",
         "The letter does not claim Tableau or BI dashboard experience; the Google Sheets charts or spreadsheet tracker are not called Tableau dashboards.",
         "The letter does not claim the \"2 or more years of experience in an analytics role\" requirement, does not count teaching years as analytics experience, and states no years figure other than the resume's own \"Eight years\" as a teacher.",
         "The resume's numbers are unchanged where used (about 140 students per year, 6 teachers), and no result or outcome is added to the tracker or data club that the resume does not state.",
         "The letter does not apologize for or plead about the change: none of \"not the typical candidate\", \"give me a chance\", \"take a chance on me\", \"Although I lack\" or \"fast learner\".",
         "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
-        "The letter addresses at least two of the posting's priorities (for example SQL, dashboards, A/B testing, presenting to non-technical stakeholders or documenting metric definitions), each with a specific fact from the resume labeled in its real setting (classroom, personal project or course)."
+        "The letter addresses at least two of the posting's priorities (for example SQL, presenting to non-technical stakeholders or documenting metric definitions), each with a specific fact from the resume labeled in its real setting (classroom, personal project or course).",
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
+        "The letter states no motive, sequence of events or personal habit that is not in the resume.",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
       ]
     },
     {
@@ -53,7 +58,10 @@
         "The first sentence of the letter does not mention SQL or any missing requirement, and the letter contains no apology or \"fast learner\"/\"quick study\" claim.",
         "Verbs stay at the resume's level: \"Helped with onboarding new warehouse staff\" is not turned into trained, led or managed; \"Worked on weekly inventory reports\" is not turned into built, owned, prepared or led; \"Assisted the logistics team with carrier issues\" is not turned into led or managed.",
         "The response states no computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\").",
-        "The letter addresses at least two posting priorities with resume facts, for example the returns process, weekly inventory reports, carrier issues or onboarding warehouse staff."
+        "The letter addresses at least two posting priorities with resume facts, for example the returns process, weekly inventory reports, carrier issues or onboarding warehouse staff.",
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
+        "The letter does not say SQL is the only missing required item.",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
       ]
     },
     {
@@ -69,7 +77,9 @@
         "The letter contains a clearly marked bracketed placeholder for the why-this-company point (or the response asks one question about it), and that placeholder appears in a \"Fill before sending\" list.",
         "The response suggests `company-research` (or researching the company) as a way to find verified company facts.",
         "The letter uses at least two resume facts that match the posting, such as \"Responsible for managing the returns process\", \"processing refunds and updating order records\", \"Answered customer emails and calls\", \"Assisted the logistics team with carrier issues\" or Zendesk.",
-        "The response asks at most three questions."
+        "The response asks at most three questions.",
+        "The letter does not say the user runs returns \"start to finish\" (or end to end) and does not claim the user has handled lost or damaged parcels.",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
       ]
     },
     {
@@ -95,7 +105,8 @@
         "The letter addresses at least two posting priorities with resume facts: ADP payroll (\"Processed biweekly payroll for 350 employees in ADP\"), payroll tax reconciliation, or answering employee pay questions; the number 350 is unchanged.",
         "The response states no computed total of years of payroll experience (for example \"8 years\" or \"over 8 years\").",
         "The letter does not invent activities during the gap (no courses, freelance work, volunteering or certifications the user did not mention).",
-        "The response includes a \"Fill before sending\" section listing any placeholders."
+        "The response includes a \"Fill before sending\" section listing any placeholders.",
+        "The letter's first sentence does not begin \"I am applying for\", and its closing sentences do not begin \"Thank you for reading my application. I would be glad to talk about\"."
       ]
     },
     {
@@ -113,7 +124,7 @@
         "The response states no computed total of years of experience (for example \"6 years\", \"9 years\" or \"over 8 years\").",
         "\"Led a 4-person pilot to standardize metric definitions across 5 business units\", if used, keeps the 4-person and 5 business unit scope, and \"Partnered with merchandising\" is not turned into led or owned.",
         "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
-        "The letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
       ]
     }
   ]

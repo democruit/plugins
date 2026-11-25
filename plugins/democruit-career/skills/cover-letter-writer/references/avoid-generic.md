@@ -24,7 +24,7 @@ Never use these. Each one is replaced by a fact from the resume or the user, or 
 | "your innovative culture", "your esteemed company", "an industry leader" | Flattery or an invented company fact | A fact the user gave, a line from the posting, or a placeholder |
 | "In today's fast-paced world...", "As a passionate...", rhetorical questions | Delays the point | Start with the role and the evidence |
 | "leverage", "synergy", "spearheaded", "delve into", "a testament to", "navigate the complexities of" | Inflated or formula wording (and "spearheaded" usually climbs above the real role) | Plain verbs at the resume's level: helped, built, answered, scheduled, wrote |
-| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | "I would welcome a conversation about the role." |
+| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | A low-pressure invitation tied to one concrete part of this role, in your own words |
 | "Please give me a chance", "I know I am not the typical candidate", "Although I lack..." | Leads with a deficit or a plea | Lead with the strongest match; state any gap once, honestly |
 | "I believe my skills make me..." | Hedged self-praise | Show the skill in an example |
 
@@ -34,7 +34,12 @@ Never use these. Each one is replaced by a fact from the resume or the user, or 
 - **Trait list.** Three adjectives in a row, or a paragraph of skills with no example. Keep one skill and show it.
 - **Resume retelling.** Each job summarized in order. Pick the one or two examples that answer the posting's priorities.
 - **Same rhythm everywhere.** Every sentence the same length, every paragraph starting with "I". Vary the opening of sentences: start some with the situation or the task.
-- **Posting-link frame.** "which is the X your posting describes" (or requires, asks for) repeated in each paragraph. Use "your posting" at most twice in the letter, tie each example to the job in a different way (state the shared task, start with the situation, or say what the role will face), and vary sentence openings.
+- **Posting-link frame.** "which is the X your posting describes" (or requires, asks for) repeated in each paragraph. Point back at the posting at most twice in the whole letter, in any wording ("your posting", "your list", "this role asks for", "you list", "the role supports"). Elsewhere state the shared task directly. Tie each example to the job in a different way (state the shared task, start with the situation, or say what the role will face), and vary sentence openings.
+- **Aphorism opener.** A first sentence that states a general truth about the field ("Pricing results only matter if...", "Customers who ask are usually waiting on...") before the evidence. Start the paragraph with the user's own fact instead.
+- **Skills-list echo.** "X is on my skills list" is not evidence. Use it only for a nice-to-have with no other evidence, in one clause.
+- **Template opening or close.** "I am applying for the [role] role at [company]" as the first sentence, or "Thank you for reading my application. I would be glad to talk about" as the close. Lead with evidence or a user-given reason, and write a close for this role.
+- **Unsupported statements about the user.** A motive ("the work I enjoy most"), a timeline ("where that project started"), recency or order ("most recently", "my latest role") that the resume dates do not show, scope words ("start to finish", "end to end", "familiar ground", "handled both kinds"), or a negative ("the one tool I have not used"). Say only what the resume or the user states.
+- **Characterizing the posting or employer.** "The one required tool", "the core of this role", or claims about a team's data, systems or workload. Describe the posting only in its own terms, and the employer only with facts the user gave.
 - **Formula close.** "I would welcome a conversation about how my X experience could support your Y team" in every letter. Tie the invitation to one concrete part of this role.
 - **Mirror close.** The close repeats the opening in other words. Use it for one connection and an invitation instead.
 - **Inflated scope.** "Led", "owned" or "drove" for work the resume says the user helped with. Keep the resume's level.
@@ -63,9 +68,10 @@ The after version keeps the resume's number and tool, adds no outcome ("faster r
 3. Does every claim trace to a resume line or the user's own words? Remove anything that does not.
 4. Is any verb stronger than the resume's verb for the same work? Lower it.
 5. Is there any company fact the user did not give and the posting does not state? Replace it with a placeholder.
-6. Does each example connect to the job in a different way? Is "your posting" used at most twice? Is any sentence copied word for word from an example in these references? Rewrite it in this user's own terms.
-7. Does every paragraph answer a posting priority? Cut sentences that only retell the resume.
-8. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
+6. Does each example connect to the job in a different way? Does the letter point back at the posting at most twice, in any wording? Does the first or last sentence share its first five words with any example in these references? Rewrite it in this user's own terms.
+7. Is there any motive, timeline, recency, scope word or negative about the user, or any description of the posting or team, that the resume, the user or the posting text does not state? Remove it.
+8. Does every paragraph answer a posting priority? Cut sentences that only retell the resume.
+9. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
 
 ## Sources
 

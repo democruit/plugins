@@ -47,7 +47,7 @@ Fictional example. Resume line: "Registered Nurse, Contoso Community Clinic (201
 
 Why it works: the shared task (interviewing people and recording what they say) is the same kind of work, the setting is named (a clinic, patients, intake), and no requirement names a tool, so nothing is relabeled. The count and the open-questions habit come from the "User added:" line, not from the resume dates or a guess about how nurses work. The paragraph opens with the work, not with the change or a deficit, and the letter does not call the nurse a researcher.
 
-Use adjacent evidence only this way: a tool named in a requirement is met only by a resume line showing that tool. Other work counts as adjacent only when it is the same kind of task with a different tool, and the letter names the difference. Otherwise treat the item as missing.
+Adjacent evidence for tools: When a requirement names a tool, only a resume line showing that tool meets it; other work counts as adjacent only when it is the same kind of task with a different tool, and the letter names the difference; otherwise treat it as missing. For example, a spreadsheet tracker is not adjacent to a BI dashboard requirement (Tableau, Power BI): it is missing. A requirement that names no tool (like "run user interviews") can be met by the same kind of task in another setting, with the setting named.
 
 ## Employment gap
 

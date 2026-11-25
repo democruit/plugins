@@ -33,7 +33,7 @@ Name, email and phone if the user gave them, and city or region when location ma
 
 ## Opening paragraph
 
-Two to four sentences that name the exact role and give one specific reason the user fits a priority in the posting. Excitement can appear, but it never carries the opening alone.
+Two to four sentences that name the exact role and give one specific reason the user fits a priority in the posting. The first sentence leads with something specific: the user's own evidence or a concrete reason the user gave. It does not start with "I am applying for", "I am writing to" or "I am excited to". Excitement can appear later, but it never carries the opening alone.
 
 Choose the opening that fits the user's situation:
 
@@ -51,6 +51,14 @@ Rules:
 - Do not open with an apology ("Although I lack..."), a rhetorical question, a life story or a list of three strengths.
 - A referral is context, not evidence. If someone only forwarded a link, it is not an endorsement.
 - Test: if the first sentence could sit unchanged above a letter to another employer for another role, add the exact task or a fact the user gave about this employer.
+- Never copy a sentence shape from the examples below. If the letter's first or last sentence shares its first five words with any example in these references, rewrite it.
+
+Opening shapes (fictional, each for a different person; patterns only, never text to reuse):
+
+- Evidence first. Resume: "Reconcile vendor invoices for 3 warehouses each month". Posting (Accounts Payable Specialist, Northwind Foods) lists invoice reconciliation first. Opening: "Each month I reconcile vendor invoices for three warehouses, and invoice reconciliation is the first duty in Northwind Foods' Accounts Payable Specialist opening."
+- A reason the user gave. User added: "I've used Tailspin Outfitters' return form myself and found the label step confusing." Resume: "Process returns and refunds for an online store". Opening: "The return label step on Tailspin Outfitters' form confused me as a customer, and returns are what I process every day for an online store, so the Returns Coordinator role is one I read closely."
+- Career transition. Resume: "Planned weekly lessons for 3 grade-9 science classes, breaking each unit into short practice steps". Posting (Instructional Designer, Contoso Learning) asks for "step-by-step learning modules for adult learners". Opening: "For three grade-9 science classes, I break each unit into short practice steps; Contoso Learning wants step-by-step modules for adults, and that setting would be new to me."
+- Internal move. Resume: "Data Analyst, Fabrikam Telecom (2021 to present): Build the monthly churn report for the retention team". Opening: "The monthly churn report I build for Fabrikam's retention team is the work closest to the Retention Analyst opening on that same team."
 
 ## Evidence paragraphs
 
@@ -61,7 +69,7 @@ Pick two (at most three) priorities from the posting: required items first, then
 - Numbers, tools, team sizes and outcomes come only from the resume or the user's own words. A missing result is [result], never an invented one.
 - Name the setting of anything that was not paid work: course project, personal project, volunteer role, campus job. Never say a course or certificate taught a skill unless the resume line connects them.
 - The skill is shown by the action, not by the employer's name or industry: "at a large retailer" is context, not evidence that the user knows retail analytics.
-- Explain the relevance in one plain sentence that names the shared task in your own words. Vary how each example connects to the job: state the shared task directly, start with the situation, or say what the role will face. Use "your posting" at most twice in the letter, and never use the same sentence frame twice (for example "which is the X your posting describes" in every paragraph). Do not copy the posting's sentences.
+- Explain the relevance in one plain sentence that names the shared task in your own words. Vary how each example connects to the job: state the shared task directly, start with the situation, or say what the role will face. Point back at the posting at most twice in the whole letter, in any wording ("your posting", "your list", "this role asks for", "you list", "the role supports"). Elsewhere state the shared task directly. Never use the same sentence frame twice (for example "which is the X your posting describes" in every paragraph). Do not copy the posting's sentences.
 - Every evidence sentence answers a posting priority. A line that answers none (a degree the posting does not ask about, a second job retold in order) stays on the resume.
 - A second evidence paragraph must add a different priority or kind of evidence. Do not retell the resume.
 
@@ -80,46 +88,27 @@ and suggest `company-research` for finding verified facts. A plain sentence tied
 
 ## Close and sign-off
 
-- Two or three sentences: brief thanks or interest, one connection between the user's evidence and the role's main need, and a low-pressure invitation tied to one concrete part of the role ("I would be glad to talk about how your team handles month-end close").
-- Do not reuse the formula "I would welcome a conversation about how my X experience could support your Y team" in every letter. Write each close for this role.
+- Two or three sentences: brief thanks or interest, one connection between the user's evidence and the role's main need, and a low-pressure invitation tied to one concrete part of the role.
+- Write each close for this role. Do not reuse a formula such as "I would welcome a conversation about how my X experience could support your Y team", and do not copy any close shape below.
+
+Close shapes (fictional, patterns only):
+
+- An offer the user can keep: "If it would help, I can bring two of the lesson plans I described." (only when the user has them)
+- A question about the work: "I would like to hear how your team splits reconciliation across sites, and how my monthly process compares."
+- Plain and brief: "Thank you for your time; I hope we can talk about the returns queue and where I could help with it."
 - No new qualifications, no repeat of the opening, no demand ("I look forward to interviewing next week"), no plea ("please give me a chance").
 - Do not raise salary, start date or schedule unless the posting asks for it; then answer where it asks.
 - Sign-off on its own line, then the name: "Sincerely," "Best regards," or "Kind regards,". Do not thank the reader twice in a row.
 
-## Fictional example
+## Fictional evidence paragraph (pattern only, do not copy any sentence frame)
 
-Resume lines (from the user):
+Resume line: "Office Coordinator, Northwind Dental Group (2022 to present): Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10". Posting (Front Desk Lead) requires "patient scheduling".
 
-> **Office Coordinator, Northwind Dental Group** (2022 to present)
-> - Scheduled appointments for 4 dentists using Dentrix
-> - Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10
-> - Helped set up a new patient reminder process
-> - Answered billing questions from patients by phone and email
+> Same-day cancellations used to leave chairs empty at our office. I started a waitlist call list for those days, and the open slots we filled by the end of the day rose from about 2 in 10 to 6 in 10.
 
-Posting (Front Desk Lead, Tailspin Family Dental): requires "patient scheduling" and "insurance and billing questions"; prefers "experience training front desk staff". The user gave no company facts.
+What it models: a situation (cancellations left chairs empty), the user's action (started a waitlist call list) and the result the resume states, with nothing added about how often, how long or why. The sentence tying it to the job is left for the writer to word for this posting.
 
-Draft:
-
-> Dear Hiring Manager,
->
-> I am applying for the Front Desk Lead role at Tailspin Family Dental. As Office Coordinator at Northwind Dental Group, I schedule appointments for 4 dentists in Dentrix, and patient scheduling is the first thing your posting asks a lead to handle.
->
-> Same-day cancellations used to leave chairs empty at our office. I started a waitlist call list for those days, and the open slots we filled by the end of the day rose from about 2 in 10 to 6 in 10. A schedule that changes after it is set is a common front desk problem, and the waitlist call list is how I have dealt with it at Northwind.
->
-> Patients also reach me by phone and email with billing questions, and I answer them directly, so a conversation about a charge is one I already have with patients.
->
-> [Why this company: one specific, true reason you want to work at Tailspin Family Dental]
->
-> Thank you for reading my application. I would be glad to talk about how your front desk handles same-day changes and where a waitlist call list might fit.
->
-> Best regards,
-> [Your Name]
-
-The second paragraph is the evidence model: a situation (cancellations left chairs empty), the user's action (started a waitlist call list) and the result the resume states (about 2 in 10 to 6 in 10), then one sentence tying it to the role without the posting-link frame. Each paragraph connects to the job in a different way, "your posting" appears once, and the close names one concrete part of the role.
-
-Why it holds up: every fact traces to a resume line; nothing is added about how often billing questions come in; insurance is not claimed because no line shows it, so the reply notes it as not shown; the preferred training item is not claimed (the reply lists it as a gap and asks whether the user has trained anyone); the reminder line is left out because it answers no posting priority; the company reason is a marked placeholder, not an invented mission.
-
-Length: the letter runs to under 200 words before the placeholder is filled. The reply states the count, says the resume gives no more lines that answer a posting priority, and asks for one more real example (for example whether the user has shown a new colleague the scheduling system) instead of padding.
+There is deliberately no full model letter here: a whole letter becomes a template. Build each letter from this user's facts and this posting, and check the result against the rules above.
 
 ## Sources
 
