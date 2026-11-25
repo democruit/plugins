@@ -1,5 +1,5 @@
 {
-  "ats-parsing.md": ["resume-writer"],
-  "bullet-formula.md": ["bullet-rewriter", "linkedin-profile", "resume-writer"],
+  "ats-parsing.md": ["resume-critique", "resume-writer"],
+  "bullet-formula.md": ["bullet-rewriter", "linkedin-profile", "resume-critique", "resume-writer"],
   "keyword-matching.md": ["jd-decoder"]
 }

@@ -1,0 +1,82 @@
+[
+  {
+    "query": "here's my resume text, can you critique it and tell me what to fix",
+    "should_trigger": true
+  },
+  {
+    "query": "does this resume look good? [pasted resume text]",
+    "should_trigger": true
+  },
+  {
+    "query": "what are the biggest weaknesses in my resume? I'll paste it below",
+    "should_trigger": true
+  },
+  {
+    "query": "give me honest feedback on my CV, pasted here",
+    "should_trigger": true
+  },
+  {
+    "query": "is my resume too long? here is the full text",
+    "should_trigger": true
+  },
+  {
+    "query": "Be brutally honest: would a recruiter shortlist this resume for a product manager role?",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you review my resume before I start applying? I'm targeting nursing jobs",
+    "should_trigger": true
+  },
+  {
+    "query": "What's working and what isn't in this CV? Pasting it now",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Puedes revisar mi currículum y decirme qué mejorar? Lo pego abajo",
+    "should_trigger": true
+  },
+  {
+    "query": "Kannst du meinen Lebenslauf kritisch durchsehen? Hier ist der Text",
+    "should_trigger": true
+  },
+  {
+    "query": "My friend says my resume is weak. Can you tell me which parts are actually the problem?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write me a resume from scratch, here is my job history",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite these four bullets so they sound more impressive",
+    "should_trigger": false
+  },
+  {
+    "query": "What are the must-have requirements in this job posting?",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve my LinkedIn headline and About section",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for the Contoso account manager role",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I answer the weakness question in an interview?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize my saved Democruit resume",
+    "should_trigger": false
+  },
+  {
+    "query": "How many people viewed my resume on Democruit?",
+    "should_trigger": false
+  },
+  {
+    "query": "Change the template of the resume saved in my Democruit account",
+    "should_trigger": false
+  }
+]
