@@ -44,21 +44,21 @@ writing the buyers' quick guide.
 
 **Purchasing Specialist**, Contoso Manufacturing | Mar 2019 to Present
 - Buy steel and resin from about 15 suppliers and process [number] purchase orders a month
-- Negotiate annual pricing with steel suppliers, [result, only if true]
+- Negotiate annual pricing with steel suppliers, [result]
 - Collect new suppliers' documents and check them against the onboarding checklist
 - Supported the ERP rollout by testing the purchasing screens and writing the quick guide for buyers
 
 **Buyer Assistant**, Fabrikam Foods | Jun 2016 to Feb 2019
-- Entered purchase orders and filed supplier invoices [volume, only if true]
-
-## Education
-
-B.S. Supply Chain Management, Northwind University, 2016
+- Entered orders and filed invoices [volume]
 
 ## Skills
 
 Purchasing: purchase orders, supplier onboarding, price negotiation
 Tools: SAP, Excel
+
+## Education
+
+B.S. Supply Chain Management, Northwind University, 2016
 ```
 
 **Fill before sending:** [number] purchase orders a month; [result] of the steel negotiations (for example a price change the user can explain); [volume] at Fabrikam. Fill each only if true, otherwise delete the clause.
@@ -67,7 +67,7 @@ Tools: SAP, Excel
 
 ## Why each change
 
-- **Order**: mid-level, so headline, summary, Experience, Education, Skills. The summary is there because the target (senior buyer) needs the sourcing scope up front.
+- **Order**: mid-level, so headline, summary, Experience, Skills, Education. The summary is there because the target (senior buyer) needs the sourcing scope up front.
 - **Headline**: the real title plus the specialty the answers support. "Senior Buyer" is the target, not a held title, so it does not appear as one.
 - **Summary**: names the role, then two proof points from the answers (supplier scope, ERP rollout). No years figure: the user did not state one.
 - **"Helped with the new ERP rollout"** becomes "Supported the ERP rollout by...": the answer adds what Riley did, and the verb stays at Riley's level. SAP is not linked to the rollout because the user never said which system it was.

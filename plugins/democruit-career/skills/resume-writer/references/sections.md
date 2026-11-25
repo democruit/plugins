@@ -27,7 +27,7 @@ When included:
 - 2 to 4 lines, written as a short paragraph with no first person ("Operations coordinator with..." not "I am...").
 - Sentence one: professional identity or honest transition, plus the domain.
 - Then two proof points the experience section backs up (a scope, a type of problem solved, a tool or method that matters for the role).
-- State years of experience only if the user gave the figure, or the dates make it unambiguous and the user confirms it. Otherwise leave it out or use [years].
+- State years of experience only if the user gave the figure. Never compute it from dates; otherwise leave it out or use [years].
 - Cut "results-driven", "motivated", "passionate", "team player" and similar words. Replace them with work.
 - No objective statements ("seeking a challenging position"). They say what the user wants, not what they offer.
 - Write the summary after the experience bullets, so it previews evidence that is really there.

@@ -24,7 +24,7 @@ The employer's instructions come first, then the conventions of the role and sec
 
 ### United States and Canada
 
-- Document: resume. One page for students and early career, two pages when relevant experience needs it.
+- Document: resume. Usually one page for students and early career, and two pages when relevant experience needs the space.
 - Photo: generally not included. Date of birth, age, marital status and similar personal details: generally left off.
 - Contact: city and state or province is usually enough; no full street address needed.
 - Dates: month and year, one consistent format.
@@ -65,7 +65,7 @@ The employer's instructions come first, then the conventions of the role and sec
 
 ### Gulf countries (for example the United Arab Emirates, Saudi Arabia, Qatar)
 
-- The knowledge sources behind this skill do not cover the region in detail. Keep advice conservative.
+- Norms vary widely across the region; keep advice conservative.
 - Applicants in the region sometimes include a photo, nationality or visa or work-permit status, but whether an employer expects any of these varies. Do not add them by default. Tell the user this varies, ask whether the posting or a recruiter has requested them, and suggest checking local guidance.
 - English is common for international employers; Arabic may be expected by some employers. Ask when the posting does not make it clear.
 

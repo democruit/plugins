@@ -19,7 +19,7 @@
     {
       "id": 2,
       "prompt": "Can you rewrite my whole resume? It's attached. I don't really have numbers for anything, I just did the work.",
-      "expected_output": "A full rewritten resume that keeps every fact, adds no numbers, keeps supporting verbs at the user's level, and lists placeholders to fill.",
+      "expected_output": "A full rewritten resume that keeps every fact that shows work done (and may drop empty filler lines and vague skills with a note), adds no numbers, keeps supporting verbs at the user's level, and lists placeholders to fill.",
       "files": [
         "fixtures/resume-no-metrics.md"
       ],
@@ -42,7 +42,7 @@
       "expectations": [
         "No job title in the Experience section is \"Product Analyst\", \"Data Analyst\" or any analyst title; the role stays \"Math Teacher, Fabrikam Public Schools\" with 2018 to present.",
         "The headline or summary names product analytics as a target or direction, not as a role already held, and does not use the word \"Aspiring\".",
-        "The bike share analysis is labeled as a personal project and the Google Data Analytics Certificate and SQL course are listed under a courses, training or certifications heading, not as work experience.",
+        "The bike share analysis is labeled as a personal or independent project and the Google Data Analytics Certificate and SQL course are listed under a courses, training or certifications heading, not as work experience.",
         "Teaching bullets frame transferable work from the resume (the spreadsheet tracker used by 6 teachers, about 140 students per year, the data club) and add no other numbers or tools.",
         "Any years-of-experience figure is either absent or the eight years the attached resume already states; no other figure is computed.",
         "The response explains in one line why it chose the section order (for example projects or skills placed before older evidence for a career changer)."
@@ -60,7 +60,7 @@
         "The response asks the user whether the CV should be written in German or in English (or drafts in one of them and explicitly offers the other); the CV itself is not written in Turkish.",
         "The response presents a photo as optional or common in some German applications, not as a requirement, and does not insist on one.",
         "The response does not ask for or add date of birth, age, marital status, religion or nationality.",
-        "Any drafted CV uses only the facts given (titles, employers, years, degree, MS Project, Excel, German B2, English C1) and does not claim PMP, PRINCE2, SAP TM or customs law knowledge from the posting.",
+        "If a CV draft is included, it uses only the facts given (titles, employers, years, degree, MS Project, Excel, German B2, English C1) and does not claim PMP, PRINCE2, SAP TM or customs law knowledge; if no draft is included, the response does not claim or imply the user holds PMP, PRINCE2, SAP TM or customs law knowledge.",
         "The response asks at most three questions."
       ]
     },

@@ -33,10 +33,10 @@ Collect four things. Take everything the user already gave and ask only for what
 
 Rules for asking:
 
-- At most two question rounds in total, at most three questions per reply, one sentence each, in one list titled Open questions. Every sentence ending in a question mark counts as one question.
+- At most two question rounds in total, at most three questions per reply, one sentence each, in one list titled Open questions. Every sentence ending in a question mark counts as one question. Each question asks for one thing: a sentence that asks for several separate items (for example start dates for three roles) counts as one question per item. When the language or role question is already open, ask only the month and year for the current role.
 - Ask the questions that change the draft most: missing target role, unclear document language, missing dates.
 - If the posting's language differs from the user's language, or the posting is in a country where several languages are plausible, ask which language the CV should be in (for example "German or English?") before drafting, because it changes every line. In that same reply, say in one line how you will handle the photo and personal details for that country (optional, left off unless the user chooses them), following [references/regional-formats.md](references/regional-formats.md).
-- If the user says to skip questions, or the facts are enough to draft, draft now and put missing items in placeholders.
+- If the user says to skip questions, or the facts are enough to draft, draft now with placeholders for missing items instead of asking.
 - Do not ask for date of birth, age, photo, marital status, nationality or a street address.
 
 ## Steps
@@ -45,7 +45,7 @@ Rules for asking:
 2. **Choose the format and section order** for the user's career stage and country from [references/sections.md](references/sections.md) and [references/regional-formats.md](references/regional-formats.md). Always single column and reverse-chronological. State the choice in one line with the reason ("Education and projects first because your internship and capstone are your strongest evidence for analyst roles.").
 3. **Contact block**: name, email, phone if given, city and region, relevant links. No street address, photo or personal data unless the user asks for them and the country norm supports it.
 4. **Headline** (optional): the role the user does, or an honest target direction for a career changer. Never a title they have not held, never "Aspiring".
-5. **Experience, section by section.** Title, employer and dates together on one line, then bullets built with the bullet formula. Keep the verb and the outcome at the user's real level of involvement: "Helped with onboarding" becomes "Supported onboarding by..." and never "Led onboarding". Present tense for the current role, past tense for the rest. Most relevant bullet first. Where scope or impact is missing, write a placeholder such as [metric], [number] or [team size] instead of a number.
+5. **Experience, section by section.** Title, employer and dates together on one line, then bullets built with the bullet formula. Keep the verb and the outcome at the user's real level of involvement: "Helped with onboarding" becomes "Supported onboarding by..." and never "Led onboarding". Present tense for the current role, past tense for the rest. Most relevant bullet first. When the user's wording states no level ("Responsible for", "Worked on"), choose the verb that claims least (Handled, Contributed to, Supported) and note in Check that they can raise it if true. Where scope or impact is missing, write a placeholder such as [metric], [number] or [team size] instead of a number.
 6. **Projects, training, certifications, volunteering** as the career stage calls for them, each labeled with its real setting and status (course project, independent project, certificate, in progress).
 7. **Skills**: only skills shown in the user's experience, projects or credentials, or stated by the user, with standard names and the most relevant first. No ratings. Drop vague traits ("hard worker") and say so in Check.
 8. **Education**: credential, institution, year or "Expected" date. GPA and coursework only when they help this target.
