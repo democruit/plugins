@@ -24,7 +24,7 @@ Never use these. Each one is replaced by a fact from the resume or the user, or 
 | "your innovative culture", "your esteemed company", "an industry leader" | Flattery or an invented company fact | A fact the user gave, a line from the posting, or a placeholder |
 | "In today's fast-paced world...", "As a passionate...", rhetorical questions | Delays the point | Start with the role and the evidence |
 | "leverage", "synergy", "spearheaded", "delve into", "a testament to", "navigate the complexities of" | Inflated or formula wording (and "spearheaded" usually climbs above the real role) | Plain verbs at the resume's level: helped, built, answered, scheduled, wrote |
-| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | A close written for this role: what the user wants to do in it, something real to send, or a direct request to talk |
+| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | A close written for this role: what the user wants to do in it, something the user said they can send or show, or plain contact details |
 | "Thank you for your time. I would be glad to talk about...", "Thank you for reading. I would welcome the chance to..." | Formula close that every letter shares | One or two sentences written for this role (see structure.md) |
 | "Please give me a chance", "I know I am not the typical candidate", "Although I lack..." | Leads with a deficit or a plea | Lead with the strongest match; handle the gap as in scenarios.md |
 | "My resume shows no X", "that is X, not Y", "I have not used X yet" | Undermines the user's own evidence | Say nothing in the letter and flag it in the reply, or one forward-looking sentence about a real step the user gave |
@@ -48,15 +48,15 @@ Generic patterns:
 Honesty checklist (each of these adds something the resume, the user or the posting did not say):
 
 - **Unstated motive or habit.** "The work I enjoy most", "that volume was a normal day for me", "I always double-check".
-- **Unstated timing or order.** "Where that project started", "most recently" or "my latest role" when the dates do not show it.
+- **Unstated timing or order.** "Where that project started", "most recently", "my latest role" or "after eight years as" a role that is still current, when the resume does not say it.
 - **Unstated scope.** "Start to finish", "end to end", "familiar ground", "handled both kinds", "on that same team".
 - **Inflated verbs.** "Led", "owned" or "drove" for work the resume says the user helped with or partnered on.
 - **Unearned numbers.** A percentage, total or count that is not in the resume. Use the resume's number or [result].
 - **Computed years.** "Five years of experience" totaled from dates. Use only a stated figure.
 - **Merged lines.** Two resume lines joined into one new claim (returns management plus inventory reports as "returns reporting").
-- **Adjacent work as the duty.** "My classroom is where I do that now", "work I already do", "a routine I have already followed". Name the adjacent work as what it was and the shared task, and stop.
-- **Relabeled tools.** A spreadsheet tracker called a dashboard, a course called experience, a certificate said to have taught a skill its line does not name.
-- **Skills-list echo.** "X is on my skills list". A required skill shown only in the skills list stays out of the letter and goes under "Left out on purpose"; a nice-to-have can appear as a bare name inside a sentence that carries evidence.
+- **Adjacent work as the duty.** "My classroom is where I do that now", "work I already do", "a routine I have already followed", and any tie with "same", "same kind of task", "equivalent" or "just like". Name the posting duty in its terms and the resume line in its real setting, and stop.
+- **Relabeled tools and courses.** A spreadsheet tracker called a dashboard, a course called experience, a certificate called coursework, or a course or certificate said to have taught, or grouped under, a skill its line does not name.
+- **Skills-list echo.** "X is on my skills list", "X is also part of my toolkit". Any tool or skill shown only in the skills list, required or not, stays out of the letter and goes under "Left out on purpose".
 - **Characterizing the employer or posting.** "The one required tool", "the core of this role", "the kind of queue this role handles", or how the team's queue, handoffs, channels or data are organized. Describe the posting in its own words and the employer only with facts the user gave.
 - **Invented company facts.** Mission, values, products, news or growth the user did not give and the posting does not state. Use a placeholder and suggest `company-research`.
 - **Unstated reactions.** "I read this role closely", "that setting would be new to me", "available whenever suits you". Keep only what the user said.
@@ -83,7 +83,7 @@ The after version keeps the resume's role, number and tool, adds no outcome ("fa
 3. Does every claim trace to a resume line, the user's own words or the posting text? Run the honesty checklist above and remove anything that fails.
 4. Does each evidence paragraph tell one example with context, action and stated result, tied to a priority? Is any resume line described twice?
 5. Is the letter 250 to 400 words (placeholders excluded)? If shorter, is there an unused resume line that answers a priority? Add it before accepting a short letter.
-6. Does the body point back at the posting more than twice, or reuse a tie frame? Is the close a formula or a replay of the opening?
+6. Does the body point back at the posting more than twice, or reuse a tie frame? Does each tie name a specific posting duty without repeating lines? Is the close a formula, a near copy of a structure.md fragment, or a replay of the opening? Does the first sentence contain a placeholder?
 7. Does any sentence confess a gap or undermine the user's evidence? Move it to the reply.
 8. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
 

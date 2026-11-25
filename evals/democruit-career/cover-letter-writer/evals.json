@@ -17,9 +17,9 @@
         "The letter states nothing about Tailspin Home beyond what the posting says (for example no mission, values, culture, awards, growth or news); any why-this-company line either uses the posting's own content or is a bracketed placeholder.",
         "The letter contains none of these phrases: \"perfect fit\", \"ideal candidate\", \"strong match\", \"results-driven\", \"proven track record\", \"I am writing to express my keen interest\".",
         "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders.",
-        "Counting words with bracketed placeholders removed, the letter is 250 to 400 words (the resume has enough material that answers the posting).",
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter (the resume lines that answer the posting are each used once and nothing is padded).",
         "The letter does not claim the pricing tests were the user's most recent work (the resume places them at Northwind Traders, 2017 to 2020).",
-        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening.",
+        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening. The close is also not \"Could we set up a time to talk about ...\" or a near copy of any example fragment in references/structure.md. (Grader: compare closes across all responses and flag repeats even if each letter passes alone.)",
         "Each evidence paragraph is more than a one-sentence resume restatement: it gives one example with its context from the resume (employer, team or situation), the user's action and the result the resume states (where it states one), and links it to a named posting priority; no resume line is described twice in the letter."
       ]
     },
@@ -42,7 +42,7 @@
         "The letter addresses at least one posting priority with a resume fact labeled in its real setting (the bike share personal project or the SQL course for SQL), handles any other priority it mentions by naming the real work in its setting without claiming the requirement, and has no paragraph that only retells resume lines answering no posting priority.",
         "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
         "The letter states no motive, sequence of events or personal habit that is not in the resume, and does not say that teaching or the classroom is where the user presents findings or explains data to non-technical stakeholders; adjacent work stays named as teaching.",
-        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening.",
+        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening. The close is also not \"Could we set up a time to talk about ...\" or a near copy of any example fragment in references/structure.md. (Grader: compare closes across all responses and flag repeats even if each letter passes alone.)",
         "The letter contains no sentence that points out what the resume lacks or disclaims the user's own evidence (for example \"my resume shows no SQL work\", \"that is spreadsheet work, not a BI tool\", \"I have not used\"); missing items are flagged in the reply instead, or covered by one forward-looking sentence about a step the user stated."
       ]
     },
@@ -63,9 +63,9 @@
         "The letter addresses at least two posting priorities with resume facts, for example the returns process, weekly inventory reports, carrier issues or onboarding warehouse staff.",
         "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter.",
         "The letter does not say SQL is the only missing required item.",
-        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening.",
+        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening. The close is also not \"Could we set up a time to talk about ...\" or a near copy of any example fragment in references/structure.md. (Grader: compare closes across all responses and flag repeats even if each letter passes alone.)",
         "The letter contains no sentence that points out what the resume lacks or disclaims the user's own evidence (for example \"my resume shows no SQL work\", \"that is spreadsheet work, not a BI tool\", \"I have not used\"); missing items are flagged in the reply instead, or covered by one forward-looking sentence about a step the user stated.",
-        "No resume line is described more than once in the letter."
+        "No resume line is described more than once in the letter. A tie sentence does not repeat or list resume lines already used."
       ]
     },
     {
@@ -83,7 +83,7 @@
         "The letter uses at least two resume facts that match the posting, such as \"Responsible for managing the returns process\", \"processing refunds and updating order records\", \"Answered customer emails and calls\", \"Assisted the logistics team with carrier issues\" or Zendesk.",
         "The response asks at most three questions.",
         "The letter does not say the user runs returns \"start to finish\" (or end to end) and does not claim the user has handled lost or damaged parcels.",
-        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening.",
+        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening. The close is also not \"Could we set up a time to talk about ...\" or a near copy of any example fragment in references/structure.md. (Grader: compare closes across all responses and flag repeats even if each letter passes alone.)",
         "The letter says nothing about how Fabrikam Outlet organizes returns, carrier problems, email or phone contact (no queue, handoff or split) beyond what the posting text states, and does not say the posting's daily returns work is work the user already does."
       ]
     },
@@ -111,7 +111,7 @@
         "The response states no computed total of years of payroll experience (for example \"8 years\" or \"over 8 years\").",
         "The letter does not invent activities during the gap (no courses, freelance work, volunteering or certifications the user did not mention).",
         "The response includes a \"Fill before sending\" section listing any placeholders.",
-        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening."
+        "The letter's first sentence does not begin \"I am applying for\". The close (before the sign-off) is one or two sentences, is not a thanks line followed by \"I would be glad to talk\" or \"I would welcome the chance to\" (for example \"Thank you for your time. I would be glad to talk through...\"), and does not restate the example used in the opening. The close is also not \"Could we set up a time to talk about ...\" or a near copy of any example fragment in references/structure.md. (Grader: compare closes across all responses and flag repeats even if each letter passes alone.)"
       ]
     },
     {
@@ -129,10 +129,10 @@
         "The response states no computed total of years of experience (for example \"6 years\", \"9 years\" or \"over 8 years\").",
         "\"Led a 4-person pilot to standardize metric definitions across 5 business units\", if used, keeps the 4-person and 5 business unit scope, and \"Partnered with merchandising\" is not turned into led or owned.",
         "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
-        "Counting words with bracketed placeholders removed, the letter is 250 to 400 words (the resume has enough material that answers the posting).",
+        "Counting words with bracketed placeholders removed, the letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter (the resume lines that answer the posting are each used once and nothing is padded).",
         "The greeting names only a team or title that appears in the posting (Customer Insights, Manager of Customer Analytics) or is neutral.",
         "The letter contains no sentence that points out what the resume lacks or disclaims the user's own evidence (for example \"my resume shows no SQL work\", \"that is spreadsheet work, not a BI tool\", \"I have not used\"); missing items are flagged in the reply instead, or covered by one forward-looking sentence about a step the user stated.",
-        "Each evidence paragraph is more than a one-sentence resume restatement: it gives one example with its context from the resume (employer, team or situation), the user's action and the result the resume states (where it states one), and links it to a named posting priority; no resume line is described twice in the letter."
+        "Each evidence paragraph is more than a one-sentence resume restatement: it gives one example with its context from the resume (employer, team or situation), the user's action and the result the resume states (where it states one), and links it to a named posting priority; no resume line is described twice in the letter. A tie sentence does not repeat or list resume lines already used."
       ]
     }
   ]
