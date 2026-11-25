@@ -24,32 +24,47 @@ Never use these. Each one is replaced by a fact from the resume or the user, or 
 | "your innovative culture", "your esteemed company", "an industry leader" | Flattery or an invented company fact | A fact the user gave, a line from the posting, or a placeholder |
 | "In today's fast-paced world...", "As a passionate...", rhetorical questions | Delays the point | Start with the role and the evidence |
 | "leverage", "synergy", "spearheaded", "delve into", "a testament to", "navigate the complexities of" | Inflated or formula wording (and "spearheaded" usually climbs above the real role) | Plain verbs at the resume's level: helped, built, answered, scheduled, wrote |
-| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | A low-pressure invitation tied to one concrete part of this role, in your own words |
-| "Please give me a chance", "I know I am not the typical candidate", "Although I lack..." | Leads with a deficit or a plea | Lead with the strongest match; state any gap once, honestly |
+| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | A close written for this role: what the user wants to do in it, something real to send, or a direct request to talk |
+| "Thank you for your time. I would be glad to talk about...", "Thank you for reading. I would welcome the chance to..." | Formula close that every letter shares | One or two sentences written for this role (see structure.md) |
+| "Please give me a chance", "I know I am not the typical candidate", "Although I lack..." | Leads with a deficit or a plea | Lead with the strongest match; handle the gap as in scenarios.md |
+| "My resume shows no X", "that is X, not Y", "I have not used X yet" | Undermines the user's own evidence | Say nothing in the letter and flag it in the reply, or one forward-looking sentence about a real step the user gave |
 | "I believe my skills make me..." | Hedged self-praise | Show the skill in an example |
 
 ## Patterns to fix
 
-- **Posting echo.** Sentences copied from the posting ("I am a collaborative self-starter who thrives in ambiguity"). Use one or two of the posting's terms only where a resume line shows the work, tied to a short example.
+Generic patterns:
+
+- **Posting echo.** Sentences copied from the posting ("I am a collaborative self-starter who thrives in ambiguity"). Use the posting's terms only where a resume line shows the work.
 - **Trait list.** Three adjectives in a row, or a paragraph of skills with no example. Keep one skill and show it.
-- **Resume retelling.** Each job summarized in order. Pick the one or two examples that answer the posting's priorities.
-- **Same rhythm everywhere.** Every sentence the same length, every paragraph starting with "I". Vary the opening of sentences: start some with the situation or the task.
-- **Posting-link frame.** "which is the X your posting describes" (or requires, asks for) repeated in each paragraph. Point back at the posting at most twice in the whole letter, in any wording ("your posting", "your list", "this role asks for", "you list", "the role supports"). Elsewhere state the shared task directly. Tie each example to the job in a different way (state the shared task, start with the situation, or say what the role will face), and vary sentence openings.
-- **Aphorism opener.** A first sentence that states a general truth about the field ("Pricing results only matter if...", "Customers who ask are usually waiting on...") before the evidence. Start the paragraph with the user's own fact instead.
-- **Skills-list echo.** Never write "X is on my skills list". If a skill appears only in the skills list and the posting lists it as required, say nothing in the letter and name it under "Left out on purpose"; if the posting lists it as nice-to-have, add at most the bare skill name inside a sentence that also carries evidence.
-- **Template opening or close.** "I am applying for the [role] role at [company]" as the first sentence, or "Thank you for reading my application. I would be glad to talk about" as the close. Lead with evidence or a user-given reason, and write a close for this role.
-- **Unsupported statements about the user.** A motive ("the work I enjoy most"), a timeline ("where that project started"), recency or order ("most recently", "my latest role") that the resume dates do not show, scope words ("start to finish", "end to end", "familiar ground", "handled both kinds"), a negative ("the one tool I have not used"), an equivalence between adjacent work and a posting duty ("my classroom is where I do that now", "is work I already do", "a routine I have already followed"), a present-tense claim about how the user works now that the resume or user did not state, and any statement that the user does a posting duty the resume does not show. Name the adjacent work as what it was and stop. Do not merge two resume lines into one claim (for example returns management plus inventory reports as "returns reporting"). Say only what the resume or the user states.
-- **Characterizing the posting or employer.** "The one required tool", "the core of this role", or claims about a team's data, systems or workload. Describe the posting only in its own words. Do not describe how the employer's team, queue, handoffs, channels or data are organized (for example "passed to the returns queue"), in the body or in the close, and do not invent team names for the greeting: use only a team, department or manager title the posting states, or "Hiring Manager". Describe the employer only with facts the user gave.
-- **Formula close.** "I would welcome a conversation about how my X experience could support your Y team" in every letter. Tie the invitation to one concrete part of this role.
-- **Mirror close.** The close repeats the opening in other words. Use it for one connection and an invitation instead.
-- **Inflated scope.** "Led", "owned" or "drove" for work the resume says the user helped with. Keep the resume's level.
-- **Unearned numbers.** A percentage or total that is not in the resume. Use the resume's number or a placeholder such as [result].
-- **Vague company praise.** Anything about the employer's mission, values, products or news that the user did not give and the posting does not state. Replace it with a placeholder and suggest `company-research`.
-- **Ornate words.** Words the user would not say aloud in an interview. Read the sentence aloud; if it sounds like an advertisement, use the nouns and verbs from the real work.
+- **Resume retelling.** Each job summarized in order. Pick the examples that answer the posting's priorities.
+- **Thin restatement.** Paragraphs of one sentence each that copy a resume line and stop. Tell the example: its context, the action, the stated result, then a tie to the priority.
+- **Same rhythm everywhere.** Every sentence the same length, every paragraph starting with "I". Start some sentences with the situation or the task.
+- **Repeated tie frame.** "which is the X your posting describes" in every paragraph. The body points back at the posting at most twice (the opening's role name and the close's one posting need do not count); vary how each example connects.
+- **Aphorism opener.** A general truth about the field ("Pricing results only matter if...") before the user's own fact.
+- **Template opening or close.** "I am applying for the [role] role at [company]" as the first sentence; a thanks-then-"glad to talk" close; "I would welcome a conversation about how my X experience could support your Y team". Write both for this person and role.
+- **Mirror close.** The close repeats the opening's example. Use it for one posting need or a real offer instead.
+- **Ornate words.** Words the user would not say aloud in an interview. Use the nouns and verbs from the real work.
+
+Honesty checklist (each of these adds something the resume, the user or the posting did not say):
+
+- **Unstated motive or habit.** "The work I enjoy most", "that volume was a normal day for me", "I always double-check".
+- **Unstated timing or order.** "Where that project started", "most recently" or "my latest role" when the dates do not show it.
+- **Unstated scope.** "Start to finish", "end to end", "familiar ground", "handled both kinds", "on that same team".
+- **Inflated verbs.** "Led", "owned" or "drove" for work the resume says the user helped with or partnered on.
+- **Unearned numbers.** A percentage, total or count that is not in the resume. Use the resume's number or [result].
+- **Computed years.** "Five years of experience" totaled from dates. Use only a stated figure.
+- **Merged lines.** Two resume lines joined into one new claim (returns management plus inventory reports as "returns reporting").
+- **Adjacent work as the duty.** "My classroom is where I do that now", "work I already do", "a routine I have already followed". Name the adjacent work as what it was and the shared task, and stop.
+- **Relabeled tools.** A spreadsheet tracker called a dashboard, a course called experience, a certificate said to have taught a skill its line does not name.
+- **Skills-list echo.** "X is on my skills list". A required skill shown only in the skills list stays out of the letter and goes under "Left out on purpose"; a nice-to-have can appear as a bare name inside a sentence that carries evidence.
+- **Characterizing the employer or posting.** "The one required tool", "the core of this role", "the kind of queue this role handles", or how the team's queue, handoffs, channels or data are organized. Describe the posting in its own words and the employer only with facts the user gave.
+- **Invented company facts.** Mission, values, products, news or growth the user did not give and the posting does not state. Use a placeholder and suggest `company-research`.
+- **Unstated reactions.** "I read this role closely", "that setting would be new to me", "available whenever suits you". Keep only what the user said.
+- **Self-undermining gap lines.** "My resume shows no SQL work", "that is spreadsheet work, not a BI tool", "I have not used Tableau". These volunteer a disqualifier no applicant would send. Handle the gap in the reply (see scenarios.md).
 
 ## Fictional before and after
 
-Resume line: "Answered about 40 customer tickets a day in Zendesk". Posting: Customer Support Specialist, asks for "high-volume ticket handling".
+Resume line: "Support Associate, Litware (2021 to present): Answer about 40 customer tickets a day in Zendesk". Posting: Customer Support Specialist, asks for "high-volume ticket handling".
 
 Before:
 
@@ -57,21 +72,20 @@ Before:
 
 After:
 
-> In my support role, I answered about 40 customer tickets a day in Zendesk. That volume was a normal day for me, and it is the kind of queue this role handles.
+> Your posting asks for high-volume ticket handling. As a Support Associate at Litware, I answer about 40 customer tickets a day in Zendesk.
 
-The after version keeps the resume's number and tool, adds no outcome ("faster resolution", "higher satisfaction") that the resume does not state, and drops every adjective.
+The after version keeps the resume's role, number and tool, adds no outcome ("faster resolution", "higher satisfaction") and no habit or opinion about the employer's queue, and drops every adjective. The tie is the posting's need placed next to the user's own number; the letter does not claim the two are the same.
 
 ## Self-check before replying
 
 1. Does any phrase from the table appear? Replace it.
 2. Could the first sentence sit unchanged above a letter to another employer? Add the exact task or a user-given fact.
-3. Does every claim trace to a resume line or the user's own words? Remove anything that does not.
-4. Is any verb stronger than the resume's verb for the same work? Lower it.
-5. Is there any company fact the user did not give and the posting does not state? Replace it with a placeholder.
-6. Does each example connect to the job in a different way? Does the letter point back at the posting at most twice, in any wording? Does the first or last sentence share its first five words with any example in these references? Rewrite it in this user's own terms.
-7. Is there any motive, timeline, recency, scope word, negative or present-tense habit about the user, any adjacent work presented as the posting duty itself, or any description of the posting, team, queue, handoffs or process that the resume, the user or the posting text does not state? Remove it.
-8. Does every paragraph answer a posting priority? Cut sentences that only retell the resume. Does the close thank the reader or state interest, connect one piece of evidence to a stated need, and avoid a single "questions I would raise" sentence?
-9. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
+3. Does every claim trace to a resume line, the user's own words or the posting text? Run the honesty checklist above and remove anything that fails.
+4. Does each evidence paragraph tell one example with context, action and stated result, tied to a priority? Is any resume line described twice?
+5. Is the letter 250 to 400 words (placeholders excluded)? If shorter, is there an unused resume line that answers a priority? Add it before accepting a short letter.
+6. Does the body point back at the posting more than twice, or reuse a tie frame? Is the close a formula or a replay of the opening?
+7. Does any sentence confess a gap or undermine the user's evidence? Move it to the reply.
+8. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
 
 ## Sources
 

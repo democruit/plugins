@@ -47,12 +47,12 @@ Fictional example. Resume line: "Registered Nurse, Contoso Community Clinic (201
 
 Why it works: the shared task (interviewing people and recording what they say) is the same kind of work, the setting is named (a clinic, patients, intake), and no requirement names a tool, so nothing is relabeled. The count and the open-questions habit come from the "User added:" line, not from the resume dates or a guess about how nurses work. The paragraph opens with the work, not with the change or a deficit, and the letter does not call the nurse a researcher.
 
-Adjacent evidence for tools: When a requirement names a tool, only a resume line showing that tool meets it; other work counts as adjacent only when it is the same kind of task with a different tool, and the letter names the difference; otherwise treat it as missing. For example, a spreadsheet tracker is not adjacent to a BI dashboard requirement (Tableau, Power BI): it is missing. A requirement that names no tool (like "run user interviews") can be met by the same kind of task in another setting, with the setting named.
+Adjacent evidence for tools: When a requirement names a tool, only a resume line showing that tool meets it; other work counts as adjacent only when it is the same kind of task with a different tool, and the letter names the tool actually used ("dashboards in Looker" for a Tableau requirement) without a "not Tableau" disclaimer; otherwise treat it as missing. For example, a spreadsheet tracker is not adjacent to a BI dashboard requirement (Tableau, Power BI): it is missing. A requirement that names no tool (like "run user interviews") can be met by the same kind of task in another setting, with the setting named.
 
 ## Employment gap
 
 What to say:
-- Address a recent, obvious gap in one or two neutral sentences, only when the context helps: "I took time away from full-time work for [broad reason] and am now ready to return."
+- Address a recent, obvious gap in one or two neutral sentences, only when the context helps: "I took time away from work for [broad reason] and am now ready to return." Use only the user's own words for the time away; do not add "full-time", a reason beyond the broad phrase, or what the user did meanwhile.
 - A broad, truthful phrase is enough: "personal health reasons", "family responsibilities", "a planned break". Use the user's own choice of phrase.
 - Mention relevant activity during the gap only if it happened and was completed (a course, freelance work, volunteering), labeled as what it was.
 - Then return to evidence and current readiness.
@@ -77,25 +77,28 @@ What not to do:
 
 Sort the gap first: required or preferred (from the posting's own words), and what kind (tool, credential or license, industry, experience level, core daily task).
 
-What to say:
-- Open with the strongest real match. The gap never goes in the opening unless it is the main fact the employer needs.
-- Name the gap in one sentence only. Do not add a second sentence about what the user would need to learn, and do not volunteer a mismatch the posting does not make a requirement (for example weekly versus biweekly payroll cycles), least of all in the opening paragraph; put it in the reply instead.
-- For a material gap the reader will notice, that one honest sentence goes in an evidence paragraph: the closest real work, the difference in tool, setting or scale, and a real step only if the user stated one. Example pattern: "I have built weekly staff rotas in spreadsheets but have not used a dedicated workforce scheduling system." If the user has a genuine step, name it exactly as they did ("completed an online SQL course").
-- When the user has no step and has not said they plan one, write a placeholder rather than inventing one: [learning step you have actually taken, only if true], and list it under Fill before sending.
-- For an experience-level gap, show the scope the user has handled; never argue about years or compute a total from dates.
-- For a minor preferred item the letter already covers in spirit, leave it out of the letter and mention it in the reply instead.
+The default for a missing required item: **say nothing about it in the letter, and flag it in the reply.** The letter is the user's case for the role, not a list of what they lack. In the reply, name the item under "Left out on purpose", say what would help (a real step, a project, a course), and ask one Open question about whether the user has done anything toward it.
+
+Only when the user gave a real learning step or relevant experience, the letter may add one forward-looking sentence about it, placed after the evidence and worded as what the user did and is doing:
+
+> I completed an online SQL course in March and am now writing practice queries against a public sales dataset.
+
+(Every detail of that sentence must come from the user. Without it, write nothing about the gap in the letter.)
 
 What not to do:
-- Never claim the missing item, imply it is pending when it is not, or use "familiar with" for something the user has not used.
-- Never write "fast learner" or "quick study" as the answer to a gap; show how the user learned something comparable if the resume shows it.
-- A required license or credential cannot be fixed by a letter. Say so plainly in the reply (not the letter), and suggest checking whether the employer accepts pending status before applying.
-- Do not list every unmet preference. The letter is not a confession list.
+
+- Never write a sentence that undermines the user's own evidence: "My resume shows no SQL work", "That is spreadsheet work, not a BI tool such as Tableau", "I have not used a scheduling system". No applicant would send these, and the reader did not need them.
+- Never claim the missing item, imply it is pending when it is not, or use "familiar with" for something the user has not used. Never say it is the only gap unless every other required item has evidence.
+- Never write "fast learner" or "quick study" as the answer to a gap.
+- For an experience-level gap, show the scope the user has handled; never argue about years or compute a total from dates.
+- Leave preferred items without evidence, and mismatches the posting does not make a requirement (weekly versus biweekly payroll), out of the letter.
+- A required license or credential cannot be fixed by a letter. Say so plainly in the reply and suggest checking whether the employer accepts pending status before applying.
 
 ## Internal move or promotion
 
 What to say:
 - The current role, the work that already touches the target team, and a result the selection panel can check.
-- What transfers and what the user would still need to learn.
+- What transfers. Anything the user would still need to learn goes in the reply, not the letter, unless the user gave a real step to mention.
 - For a promotion, a change in scope the user has already handled, not tenure.
 - One line on handing over current work, only if the user wants it.
 

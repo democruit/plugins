@@ -17,9 +17,10 @@ In some countries "motivation letter" is simply the word for a job cover letter:
 ## Length and shape
 
 - Default: one page, 250 to 400 words, three or four body paragraphs. Use the employer's limit when there is one, and the user's when they ask for shorter or longer.
-- Shape: header, greeting, opening, one or two evidence paragraphs, an optional short company-fit paragraph (or one sentence folded into the opening), close, sign-off.
-- Short note (a text box, an email body, "keep it brief"): three to five sentences covering role and fit, one piece of evidence and a close. Keep the one fact that makes it specific.
-- A paragraph earns its place by adding something new. Never add one to reach a word count.
+- Shape: header, greeting, opening, one to three evidence paragraphs, an optional short company-fit paragraph (or one sentence folded into the opening), close, sign-off.
+- Most resumes hold enough for 250 words: a paragraph can carry two related lines (a tool and a result, a duty and its scale) for the same priority, and a third priority can get its own paragraph. Use those before writing short.
+- When the resume genuinely holds little that answers the posting (short lines, no results), write a shorter letter and say why in the reply, or use the short note below. Never pad, and never fill space with restated lines, traits or praise of the employer.
+- Short note (a text box, an email body, "keep it brief", or thin facts): three to five sentences covering the role, one or two pieces of evidence and a close. Keep the one fact that makes it specific.
 
 ## Header
 
@@ -33,45 +34,55 @@ Name, email and phone if the user gave them, and city or region when location ma
 
 ## Opening paragraph
 
-Two to four sentences that name the exact role and give one specific reason the user fits a priority in the posting. The first sentence leads with something specific: the user's own evidence or a concrete reason the user gave. It does not start with "I am applying for", "I am writing to" or "I am excited to". Excitement can appear later, but it never carries the opening alone.
-
-Choose the opening that fits the user's situation:
+Two to four sentences that name the exact role and give the user's strongest real match to a posting priority, or a concrete reason the user gave. The first sentence leads with something specific. It does not start with "I am applying for", "I am writing to" or "I am excited to"; interest can appear later, but it never carries the opening alone.
 
 | Type | When | Pattern |
 | --- | --- | --- |
-| Direct match | A resume line already shows the role's central task | Role + the closest real task + the posting priority it matches |
-| Career transition | The work is close but the setting differs | Role + the shared task + the setting named honestly |
-| Early career | Little paid work in the field | Role + a course, campus or project task, labeled as such |
-| Referral | The user says a named person referred them and agreed to be named | Role + who referred them and how they know each other, then the fit sentence |
-| Internal | The posting's employer is the user's current employer | Role + current role + the work that already touches the new team |
+| Direct match | A resume line already shows the role's central task | The real task, then the role |
+| Reason the user gave | The user named something specific about this employer | The user's reason, then the evidence |
+| Career transition | The work is close but the setting differs | The posting's need, then the shared task in its real setting |
+| Referral | A named person suggested applying and agreed to be named | Who referred them and how they know each other, then the fit |
+| Internal | The posting's employer is the user's current employer | Current role and the work that already serves the hiring team |
 
 Rules:
 
-- The opening is a promise. The next paragraph must prove it, so draft the evidence first if the opening is unclear, then summarize it in the first lines.
-- Do not open with an apology ("Although I lack..."), a rhetorical question, a life story or a list of three strengths.
-- A referral is context, not evidence. If someone only forwarded a link, it is not an endorsement.
-- Test: if the first sentence could sit unchanged above a letter to another employer for another role, add the exact task or a fact the user gave about this employer.
-- Never copy a sentence shape from the examples below. If the letter's first or last sentence shares its first five words with any example in these references, rewrite it.
+- The opening is a promise the next paragraph proves. If it is unclear, draft the evidence first.
+- No apology ("Although I lack..."), rhetorical question, life story, general truth about the field or list of three strengths.
+- A referral is context, not evidence. Someone who only forwarded a link has not endorsed the user.
+- Test: if the first sentence could sit unchanged above a letter to another employer, add the exact task or a fact the user gave about this employer.
 
-Opening shapes (fictional, each for a different person; patterns only, never text to reuse):
+Fictional openings, each a different person, type and sentence structure. They show the range; they are not text to reuse, and every detail traces to the shown line.
 
-- Evidence first. Resume: "Reconcile vendor invoices for 3 warehouses each month". Posting (Accounts Payable Specialist, Northwind Foods) lists invoice reconciliation first. Opening: "Each month I reconcile vendor invoices for three warehouses, and invoice reconciliation is the first duty in Northwind Foods' Accounts Payable Specialist opening."
-- A reason the user gave. User added: "I've used Tailspin Outfitters' return form myself and found the label step confusing." Resume: "Process returns and refunds for an online store". Opening: "The return label step on Tailspin Outfitters' form confused me as a customer, and I process returns and refunds for an online store, so the Returns Coordinator role is one I read closely."
-- Career transition. Resume: "Planned weekly lessons for 3 grade-9 science classes, breaking each unit into short practice steps". Posting (Instructional Designer, Contoso Learning) asks for "step-by-step learning modules for adult learners". Opening: "For three grade-9 science classes, I break each unit into short practice steps; Contoso Learning wants step-by-step modules for adults, and that setting would be new to me."
-- Internal move. Resume: "Data Analyst, Fabrikam Telecom (2021 to present): Build the monthly churn report for the retention team". Opening: "The monthly churn report I build for Fabrikam's retention team is the work closest to the Retention Analyst opening on that same team."
+- Direct match. Resume: "Accounts Assistant, Contoso Foods (2022 to present): Reconcile vendor invoices for 3 warehouses each month". Posting: Accounts Payable Specialist, Northwind Foods.
+  > Each month I reconcile vendor invoices for Contoso Foods' three warehouses. I would like to bring that work to Northwind Foods as your Accounts Payable Specialist.
+- Reason the user gave. Resume: "Returns Associate, Wide World Goods (2023 to present): Process returns and refunds for our online store". User added: "I've used Tailspin Outfitters' return form and found the label step confusing; that's partly why this role appeals to me." Posting: Returns Coordinator, aim "a simpler return process for customers".
+  > As a Tailspin Outfitters customer, I found the label step on your return form confusing, which is part of why a Returns Coordinator role focused on simpler returns appeals to me. At Wide World Goods I process returns and refunds for our online store.
+- Career transition. Resume: "Science Teacher, Fabrikam Middle School (2020 to present): Planned weekly lessons for 3 grade-9 science classes, breaking each unit into short practice steps". Posting: Instructional Designer, Contoso Learning, asks for "step-by-step learning modules for adult learners".
+  > Contoso Learning's Instructional Designer will build step-by-step modules for adult learners. In my weekly lesson plans for three grade-9 science classes at Fabrikam Middle School, I break each unit into short practice steps.
+- Referral. User added: "Priya Shah suggested I apply; we worked together at Contoso and she said I can name her." Resume: "Senior Support Agent, Contoso (2021 to present): Coach 5 support agents through weekly ticket reviews". Posting: Support Team Lead, Litware.
+  > Priya Shah, who worked with me at Contoso, suggested I apply for the Support Team Lead role at Litware. At Contoso I coach five support agents through weekly ticket reviews.
+- Internal. Resume: "Data Analyst, Fabrikam Telecom (2021 to present): Build the monthly churn report for the retention team". Posting: Retention Analyst, Fabrikam Telecom retention team.
+  > As a Data Analyst at Fabrikam Telecom, I build the monthly churn report for the retention team, and I am applying to join that team as its Retention Analyst.
 
 ## Evidence paragraphs
 
-Pick two (at most three) priorities from the posting: required items first, then duties the posting repeats or lists first. For each, find the resume line that shows it.
+Pick two (at most three) priorities: required items first, then duties the posting repeats or lists first. Give each its own paragraph.
 
-- One example per paragraph: a short situation, what the user did, and the result the resume states. A result can be a completed delivery, a clearer decision or fewer errors; it does not have to be a number.
-- Quote or closely follow the resume's own facts. Keep the verb at the resume's level: "Helped with onboarding" stays helped, supported or assisted.
-- Numbers, tools, team sizes and outcomes come only from the resume or the user's own words. A missing result is [result], never an invented one.
-- Name the setting of anything that was not paid work: course project, personal project, volunteer role, campus job. Never say a course or certificate taught a skill unless the resume line connects them.
-- The skill is shown by the action, not by the employer's name or industry: "at a large retailer" is context, not evidence that the user knows retail analytics.
-- Explain the relevance in one plain sentence that names the shared task in your own words. Vary how each example connects to the job: state the shared task directly, start with the situation, or say what the role will face. Point back at the posting at most twice in the whole letter, in any wording ("your posting", "your list", "this role asks for", "you list", "the role supports"). Elsewhere state the shared task directly. Never use the same sentence frame twice (for example "which is the X your posting describes" in every paragraph). Do not copy the posting's sentences.
-- Every evidence sentence answers a posting priority. A line that answers none (a degree the posting does not ask about, a second job retold in order) stays on the resume.
-- A second evidence paragraph must add a different priority or kind of evidence. Do not retell the resume.
+- Tell one real example: the context the resume gives (employer, team, who used the work, the situation), what the user did, and the result the resume states. A result can be a completed delivery, a faster process or fewer errors; it does not have to be a number. A missing result is [result], never an invented one.
+- A paragraph can join two resume lines that answer the same priority (a dashboard and the time it saved, a model and the tool it used), as long as each stays what the resume says and they are not merged into a new claim.
+- Then one plain sentence ties the example to the priority by naming the shared task. It states what the posting asks for or what the work has in common; it never says the user already does the posting's duty, describes how the employer works, or claims the work is "the same" when it is adjacent.
+- Keep the verb at the resume's level, and name the setting of anything that was not paid work (course project, personal project, volunteer role, campus job).
+- The skill is shown by the action, not the employer's name or industry: "at a large retailer" is context, not evidence of retail analytics.
+- Each resume line appears once in the letter, and each paragraph adds a different priority or kind of evidence. A line that answers no priority (a degree the posting does not ask about, a job retold in order) stays on the resume.
+- Posting pointers: the body names the posting itself ("your posting", "this role asks for", "you list", "the role supports") at most twice. The role name in the opening and the one posting need in the close do not count. Elsewhere, state the shared task directly, and never use the same tie frame twice or copy the posting's sentences.
+
+Fictional evidence paragraph. Resume line: "Office Coordinator, Northwind Dental Group (2022 to present): Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10". Posting (Front Desk Lead) lists "keep the daily schedule full" under patient scheduling.
+
+> At Northwind Dental Group, cancellations were leaving chairs empty, so I started a same-day waitlist call list. Open slots filled by the end of the day rose from about 2 in 10 to 6 in 10. Keeping the daily schedule full is the scheduling work this role asks for.
+
+What it models: context (cancellations, empty chairs), the action (started a call list) and the stated result, then a tie that names the shared task. Nothing is added about how often, how long or why.
+
+There is deliberately no full model letter here: a whole letter becomes a template. Build each letter from this user's facts and this posting.
 
 ## Company-fit lines
 
@@ -84,28 +95,21 @@ Never invent company facts: no mission, values, culture, products, news, awards,
 
 > [Why this company: one specific, true fact you know about Fabrikam, such as a product you use or a team goal from the posting]
 
-and suggest `company-research` for finding verified facts. A plain sentence tied to the posting ("Your posting's focus on reducing return delays is the part of this role I am most drawn to") is honest and better than flattery.
+and suggest `company-research` for finding verified facts. When the user says which part of the posting draws them, a plain sentence in their terms ("The focus on reducing return delays is the part of this role I most want to work on") is honest and better than flattery; without that, use the placeholder.
 
 ## Close and sign-off
 
-- Two or three sentences covering, in this order: thanks or interest; a named piece of the user's evidence connected to one need the posting states; a low-pressure invitation (the last two may share a sentence). Do not make the whole close a sentence about questions you would "raise" or "bring" in a conversation, and never ask how the employer's team, queue or process works unless the posting states it. A short thanks is allowed.
-- Write each close for this role. Do not reuse a formula such as "I would welcome a conversation about how my X experience could support your Y team", and do not copy any close shape below.
+- One or two natural sentences, written for this role. Good closes do one of these: say what the user wants to do in the role (in terms the posting uses), offer something real the user has (a portfolio, work samples, a reference the user named), or ask directly for a conversation. Thanks can be part of a sentence; it is not a required opening line.
+- Do not use a formula: no "Thank you for your time" or "Thank you for reading" followed by "I would be glad to / would welcome the chance to talk", no "I would welcome a conversation about how my X experience could support your Y team", and no sentence about questions the user would "raise" or "bring".
+- The close does not replay the opening's example. It may name one posting need; it adds no new claim, assumes no interview, and does not describe how the employer's team works.
+- Sign off ("Kind regards," or "Sincerely,") with the user's name or [Your Name].
 
-Close shapes (fictional, patterns only). They differ in structure; pick the one that fits this user and posting, not the first one listed, and do not copy their words:
+Fictional closes, matching the openings above (different people, different structures):
 
-- Thanks plus availability: "Thank you for considering my application. The monthly invoice reconciliation I described is the duty this opening lists first, and I am available to talk whenever suits you."
-- An offer tied to one posting priority: "Thank you for reading. Breaking units into short practice steps is the closest thing I do to the adult learning modules you describe, and I would be glad to share two of my unit plans." (only when the user has them)
-- A direct request for a conversation: "Thanks for your time. I process returns and refunds for an online store, and I would like the chance to talk with you about doing that work for Tailspin Outfitters."
-
-## Fictional evidence paragraph (pattern only, do not copy any sentence frame)
-
-Resume line: "Office Coordinator, Northwind Dental Group (2022 to present): Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10". Posting (Front Desk Lead) requires "patient scheduling".
-
-> After cancellations left chairs empty, I started a same-day waitlist call list, and the open slots filled by the end of the day rose from about 2 in 10 to 6 in 10.
-
-What it models: a situation (cancellations left chairs empty), the user's action (started a waitlist call list) and the result the resume states, with nothing added about how often, how long or why. The sentence tying it to the job is left for the writer to word for this posting.
-
-There is deliberately no full model letter here: a whole letter becomes a template. Build each letter from this user's facts and this posting, and check the result against the rules above.
+- Accounts Payable Specialist: "If the reconciliation work above fits what you need, you can reach me at [Phone] or [Email]."
+- Instructional Designer (user added: "I have two unit plans I can share"): "I can send two of my unit plans if you would like to see how I break a topic into steps."
+- Support Team Lead: "Could we set up a time to talk about leading Litware's support team?"
+- Retention Analyst (internal): "I can bring one of my recent churn reports to a conversation if it would help the team see how I build it."
 
 ## Sources
 
