@@ -61,7 +61,8 @@ Pick two (at most three) priorities from the posting: required items first, then
 - Numbers, tools, team sizes and outcomes come only from the resume or the user's own words. A missing result is [result], never an invented one.
 - Name the setting of anything that was not paid work: course project, personal project, volunteer role, campus job. Never say a course or certificate taught a skill unless the resume line connects them.
 - The skill is shown by the action, not by the employer's name or industry: "at a large retailer" is context, not evidence that the user knows retail analytics.
-- Explain the relevance in one plain sentence ("That is the same weekly reporting your posting describes"). Do not copy the posting's sentences.
+- Explain the relevance in one plain sentence that names the shared task in your own words. Vary how each example connects to the job: state the shared task directly, start with the situation, or say what the role will face. Use "your posting" at most twice in the letter, and never use the same sentence frame twice (for example "which is the X your posting describes" in every paragraph). Do not copy the posting's sentences.
+- Every evidence sentence answers a posting priority. A line that answers none (a degree the posting does not ask about, a second job retold in order) stays on the resume.
 - A second evidence paragraph must add a different priority or kind of evidence. Do not retell the resume.
 
 ## Company-fit lines
@@ -79,7 +80,8 @@ and suggest `company-research` for finding verified facts. A plain sentence tied
 
 ## Close and sign-off
 
-- Two or three sentences: brief thanks or interest, one connection between the user's evidence and the role's main need, and a low-pressure invitation ("I would welcome a conversation about how I could support that work").
+- Two or three sentences: brief thanks or interest, one connection between the user's evidence and the role's main need, and a low-pressure invitation tied to one concrete part of the role ("I would be glad to talk about how your team handles month-end close").
+- Do not reuse the formula "I would welcome a conversation about how my X experience could support your Y team" in every letter. Write each close for this role.
 - No new qualifications, no repeat of the opening, no demand ("I look forward to interviewing next week"), no plea ("please give me a chance").
 - Do not raise salary, start date or schedule unless the posting asks for it; then answer where it asks.
 - Sign-off on its own line, then the name: "Sincerely," "Best regards," or "Kind regards,". Do not thank the reader twice in a row.
@@ -90,6 +92,7 @@ Resume lines (from the user):
 
 > **Office Coordinator, Northwind Dental Group** (2022 to present)
 > - Scheduled appointments for 4 dentists using Dentrix
+> - Started a same-day waitlist call list after cancellations left chairs empty; open slots filled by end of day rose from about 2 in 10 to 6 in 10
 > - Helped set up a new patient reminder process
 > - Answered billing questions from patients by phone and email
 
@@ -99,20 +102,24 @@ Draft:
 
 > Dear Hiring Manager,
 >
-> I am applying for the Front Desk Lead role at Tailspin Family Dental. In my current role as Office Coordinator at Northwind Dental Group, I schedule appointments for 4 dentists in Dentrix, which is the patient scheduling work your posting puts first.
+> I am applying for the Front Desk Lead role at Tailspin Family Dental. As Office Coordinator at Northwind Dental Group, I schedule appointments for 4 dentists in Dentrix, and patient scheduling is the first thing your posting asks a lead to handle.
 >
-> I also answer billing questions from patients by phone and email, the billing side of the questions your posting describes. In addition, I helped set up a new patient reminder process for our office.
+> Same-day cancellations used to leave chairs empty at our office. I started a waitlist call list for those days, and the open slots we filled by the end of the day rose from about 2 in 10 to 6 in 10. A schedule that changes after it is set is a common front desk problem, and the waitlist call list is how I have dealt with it at Northwind.
+>
+> Patients also reach me by phone and email with billing questions, and I answer them directly, so a conversation about a charge is one I already have with patients.
 >
 > [Why this company: one specific, true reason you want to work at Tailspin Family Dental]
 >
-> Thank you for considering my application. I would welcome a conversation about how my scheduling and billing experience could support your front desk team.
+> Thank you for reading my application. I would be glad to talk about how your front desk handles same-day changes and where a waitlist call list might fit.
 >
 > Best regards,
 > [Your Name]
 
-Why it holds up: every fact traces to a resume line; "Helped set up" stays "helped set up"; insurance is not claimed because no line shows it, so the reply notes it as not shown; the preferred training item is not claimed (the reply lists it as a gap and asks whether the user has trained anyone); the company reason is a marked placeholder, not an invented mission; no timing, result or reason the resume does not give was added.
+The second paragraph is the evidence model: a situation (cancellations left chairs empty), the user's action (started a waitlist call list) and the result the resume states (about 2 in 10 to 6 in 10), then one sentence tying it to the role without the posting-link frame. Each paragraph connects to the job in a different way, "your posting" appears once, and the close names one concrete part of the role.
 
-The draft is under 250 words because the resume gives only three lines. The reply says so and asks for one more real example (for example a scheduling conflict the user resolved) instead of padding.
+Why it holds up: every fact traces to a resume line; nothing is added about how often billing questions come in; insurance is not claimed because no line shows it, so the reply notes it as not shown; the preferred training item is not claimed (the reply lists it as a gap and asks whether the user has trained anyone); the reminder line is left out because it answers no posting priority; the company reason is a marked placeholder, not an invented mission.
+
+Length: the letter runs to under 200 words before the placeholder is filled. The reply states the count, says the resume gives no more lines that answer a posting priority, and asks for one more real example (for example whether the user has shown a new colleague the scheduling system) instead of padding.
 
 ## Sources
 

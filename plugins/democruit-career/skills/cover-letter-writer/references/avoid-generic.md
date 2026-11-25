@@ -34,6 +34,8 @@ Never use these. Each one is replaced by a fact from the resume or the user, or 
 - **Trait list.** Three adjectives in a row, or a paragraph of skills with no example. Keep one skill and show it.
 - **Resume retelling.** Each job summarized in order. Pick the one or two examples that answer the posting's priorities.
 - **Same rhythm everywhere.** Every sentence the same length, every paragraph starting with "I". Vary the opening of sentences: start some with the situation or the task.
+- **Posting-link frame.** "which is the X your posting describes" (or requires, asks for) repeated in each paragraph. Use "your posting" at most twice in the letter, tie each example to the job in a different way (state the shared task, start with the situation, or say what the role will face), and vary sentence openings.
+- **Formula close.** "I would welcome a conversation about how my X experience could support your Y team" in every letter. Tie the invitation to one concrete part of this role.
 - **Mirror close.** The close repeats the opening in other words. Use it for one connection and an invitation instead.
 - **Inflated scope.** "Led", "owned" or "drove" for work the resume says the user helped with. Keep the resume's level.
 - **Unearned numbers.** A percentage or total that is not in the resume. Use the resume's number or a placeholder such as [result].
@@ -50,7 +52,7 @@ Before:
 
 After:
 
-> In my support role, I answered about 40 customer tickets a day in Zendesk, which is the high-volume ticket work your posting describes.
+> In my support role, I answered about 40 customer tickets a day in Zendesk. That volume was a normal day for me, and it is the kind of queue this role handles.
 
 The after version keeps the resume's number and tool, adds no outcome ("faster resolution", "higher satisfaction") that the resume does not state, and drops every adjective.
 
@@ -61,7 +63,9 @@ The after version keeps the resume's number and tool, adds no outcome ("faster r
 3. Does every claim trace to a resume line or the user's own words? Remove anything that does not.
 4. Is any verb stronger than the resume's verb for the same work? Lower it.
 5. Is there any company fact the user did not give and the posting does not state? Replace it with a placeholder.
-6. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
+6. Does each example connect to the job in a different way? Is "your posting" used at most twice? Is any sentence copied word for word from an example in these references? Rewrite it in this user's own terms.
+7. Does every paragraph answer a posting priority? Cut sentences that only retell the resume.
+8. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
 
 ## Sources
 

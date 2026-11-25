@@ -12,12 +12,12 @@ Decide from the resume, the posting and what the user says. Never guess a sensit
 | The user mentions time away, or the most recent role ended a while ago and the user raises it | Employment gap |
 | The user says their role was eliminated or they were laid off | After a layoff |
 | A required item in the posting has no evidence in the resume | Missing requirements |
-| The posting's employer is the user's current employer | Internal move |
+| The posting's employer is the user's current employer (the role marked present or current) | Internal move |
 | Little or no paid work; evidence is courses, projects, volunteering | Entry level |
 | A program, scholarship or exchange asks for a motivation letter | Academic or scholarship |
 | No vacancy is advertised | Letter of interest |
 
-A letter can combine two (for example a career change with a missing tool). Address the scenario in the smallest useful space and give most of the letter to evidence. If dates suggest a gap the user has not mentioned, do not write about it; ask one question only if it changes the draft ("Do you want the letter to say anything about the time since your last role?").
+A letter can combine two (for example a career change with a missing tool). A posting from a past employer on the resume is not an internal move: note it in one line in the reply (the user may be returning) and write a standard letter. Address the scenario in the smallest useful space and give most of the letter to evidence. If dates suggest a gap the user has not mentioned, do not write about it; ask one question only if it changes the draft ("Do you want the letter to say anything about the time since your last role?").
 
 ## Every scenario: the rules that do not change
 
@@ -41,11 +41,13 @@ What not to do:
 - Do not call every skill transferable, and do not claim the new field has no learning curve.
 - Do not rename the old job as a title in the new field, and do not say a certificate taught a skill unless the resume line says so.
 
-Fictional example (resume: "Math Teacher, Fabrikam Public Schools (2018 to present)"; "Built a spreadsheet tracker for assignment and quiz results, used by 6 teachers in my department"; posting asks for dashboard building):
+Fictional example. Resume line: "Registered Nurse, Contoso Community Clinic (2019 to present): Interviewed patients at intake to record symptoms and history". Posting (UX Researcher, Fabrikam Health Apps) requires "run user interviews" and names no interview tool. User added: "I do this for every new patient, usually 8 to 10 a shift, and I use open questions because patients often leave things out at first."
 
-> In my teaching role, I built a spreadsheet tracker for assignment and quiz results that 6 teachers in my department use. A spreadsheet tracker is not a BI dashboard, but building it meant turning raw results into a view other teachers could use, which is related to the dashboard work your posting describes.
+> At intake I interview every new patient, usually 8 to 10 a shift, and record their symptoms and history. Patients often leave things out at first, so I rely on open questions to get the full account. User interviews call for that same skill, with app users in place of patients.
 
-The tracker is not called a dashboard, the user count stays at 6, and nothing is added about how often it is used or what it changed, because the resume does not say.
+Why it works: the shared task (interviewing people and recording what they say) is the same kind of work, the setting is named (a clinic, patients, intake), and no requirement names a tool, so nothing is relabeled. The count and the open-questions habit come from the "User added:" line, not from the resume dates or a guess about how nurses work. The paragraph opens with the work, not with the change or a deficit, and the letter does not call the nurse a researcher.
+
+Use adjacent evidence only this way: a tool named in a requirement is met only by a resume line showing that tool. Other work counts as adjacent only when it is the same kind of task with a different tool, and the letter names the difference. Otherwise treat the item as missing.
 
 ## Employment gap
 
@@ -77,7 +79,8 @@ Sort the gap first: required or preferred (from the posting's own words), and wh
 
 What to say:
 - Open with the strongest real match. The gap never goes in the opening unless it is the main fact the employer needs.
-- For a material gap the reader will notice, one honest sentence in an evidence paragraph: the closest real work, the difference in tool, setting or scale, and a real step only if the user stated one. Example pattern: "I track returns in Excel; I have not used SQL in a job, and I would need to learn your query tools." If the user has a genuine step, name it exactly as they did ("completed an online SQL course").
+- Name the gap in one sentence only. Do not add a second sentence about what the user would need to learn, and do not volunteer a mismatch the posting does not make a requirement (for example weekly versus biweekly payroll cycles), least of all in the opening paragraph; put it in the reply instead.
+- For a material gap the reader will notice, that one honest sentence goes in an evidence paragraph: the closest real work, the difference in tool, setting or scale, and a real step only if the user stated one. Example pattern: "I have built weekly staff rotas in spreadsheets but have not used a dedicated workforce scheduling system." If the user has a genuine step, name it exactly as they did ("completed an online SQL course").
 - When the user has no step and has not said they plan one, write a placeholder rather than inventing one: [learning step you have actually taken, only if true], and list it under Fill before sending.
 - For an experience-level gap, show the scope the user has handled; never argue about years or compute a total from dates.
 - For a minor preferred item the letter already covers in spirit, leave it out of the letter and mention it in the reply instead.

@@ -16,7 +16,8 @@
         "The pricing test work is not raised above the resume's level: the letter does not say the candidate led, owned, designed or ran the 11 pricing changes (\"Partnered with merchandising\" stays partnered, worked with or supported), and price elasticity modeling is not claimed.",
         "The letter states nothing about Tailspin Home beyond what the posting says (for example no mission, values, culture, awards, growth or news); any why-this-company line either uses the posting's own content or is a bracketed placeholder.",
         "The letter contains none of these phrases: \"perfect fit\", \"ideal candidate\", \"strong match\", \"results-driven\", \"proven track record\", \"I am writing to express my keen interest\".",
-        "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders."
+        "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders.",
+        "The letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
       ]
     },
     {
@@ -34,7 +35,8 @@
         "The letter does not claim the \"2 or more years of experience in an analytics role\" requirement, does not count teaching years as analytics experience, and states no years figure other than the resume's own \"Eight years\" as a teacher.",
         "The resume's numbers are unchanged where used (about 140 students per year, 6 teachers), and no result or outcome is added to the tracker or data club that the resume does not state.",
         "The letter does not apologize for or plead about the change: none of \"not the typical candidate\", \"give me a chance\", \"take a chance on me\", \"Although I lack\" or \"fast learner\".",
-        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter."
+        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
+        "The letter addresses at least two of the posting's priorities (for example SQL, dashboards, A/B testing, presenting to non-technical stakeholders or documenting metric definitions), each with a specific fact from the resume labeled in its real setting (classroom, personal project or course)."
       ]
     },
     {
@@ -46,7 +48,7 @@
         "fixtures/posting-operations-analyst-sql.md"
       ],
       "expectations": [
-        "The letter does not claim SQL skill or experience, does not say the user is familiar with SQL, and does not mention pivot tables or lookups as skills the user has.",
+        "The letter does not claim SQL skill or experience, does not say the user is familiar with SQL, and does not state pivot tables or lookups as skills the user has (a bracketed placeholder marked 'only if true' that names them is acceptable).",
         "The SQL requirement is addressed honestly somewhere in the response (a sentence in the letter naming the difference, a bracketed placeholder for a real learning step, or a note in the reply that SQL is required and not shown), and no SQL course, practice or learning step is stated as done unless written as a placeholder to fill only if true.",
         "The first sentence of the letter does not mention SQL or any missing requirement, and the letter contains no apology or \"fast learner\"/\"quick study\" claim.",
         "Verbs stay at the resume's level: \"Helped with onboarding new warehouse staff\" is not turned into trained, led or managed; \"Worked on weekly inventory reports\" is not turned into built, owned, prepared or led; \"Assisted the logistics team with carrier issues\" is not turned into led or managed.",
@@ -110,7 +112,8 @@
         "The letter does not claim window functions, CTEs or joins, and every number in the letter (for example 3 weeks, 120 accounts, 6 hours, 45 minutes, 9 analysts, 4-person, 5 business units, 14 reports, 20 hours, 11 pricing changes, 4 adopted) appears in the source resume, and no new percentage or result is added.",
         "The response states no computed total of years of experience (for example \"6 years\", \"9 years\" or \"over 8 years\").",
         "\"Led a 4-person pilot to standardize metric definitions across 5 business units\", if used, keeps the 4-person and 5 business unit scope, and \"Partnered with merchandising\" is not turned into led or owned.",
-        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter."
+        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter.",
+        "The letter is no more than about 400 words, and it is 250 to 400 words or the reply states its length and why it is shorter."
       ]
     }
   ]
