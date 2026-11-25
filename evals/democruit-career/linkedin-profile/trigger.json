@@ -1,0 +1,90 @@
+[
+  {
+    "query": "Can you write me a LinkedIn headline? I do UX research at a bank",
+    "should_trigger": true
+  },
+  {
+    "query": "my linkedin about section is cringe, can you rewrite it",
+    "should_trigger": true
+  },
+  {
+    "query": "I am changing careers from nursing to health informatics, help me word my profile",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is my current profile text, make it sound less like a sales pitch",
+    "should_trigger": true
+  },
+  {
+    "query": "rewrite the experience entries on my linkedin so they have actual results",
+    "should_trigger": true
+  },
+  {
+    "query": "which skills should I list on LinkedIn for a project manager?",
+    "should_trigger": true
+  },
+  {
+    "query": "Make my linkedin match my resume, i will paste both",
+    "should_trigger": true
+  },
+  {
+    "query": "Quiero mejorar mi perfil de LinkedIn, ¿me ayudas con el titular y el resumen?",
+    "should_trigger": true
+  },
+  {
+    "query": "Mein LinkedIn-Profil wirkt langweilig, kannst du den Über-mich-Text überarbeiten?",
+    "should_trigger": true
+  },
+  {
+    "query": "give me three headline options for someone in supply chain who wants to move into analytics",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite these resume bullets so they start with strong verbs",
+    "should_trigger": false
+  },
+  {
+    "query": "Decode this job posting and tell me the must-haves",
+    "should_trigger": false
+  },
+  {
+    "query": "Update the summary on my saved Democruit resume so it matches my new direction",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for the analyst job at Fabrikam",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me prepare for a behavioral interview next week",
+    "should_trigger": false
+  },
+  {
+    "query": "Message a recruiter on LinkedIn for me and send it",
+    "should_trigger": false
+  },
+  {
+    "query": "Check my Democruit resume for ATS problems",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I get more connections on LinkedIn?",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a personal website from my Democruit resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Which keywords from this job description should go on my resume?",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a networking email to a former colleague at Northwind",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the dates in my Democruit resume, they are off by one year",
+    "should_trigger": false
+  }
+]

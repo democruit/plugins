@@ -1,0 +1,90 @@
+[
+  {
+    "query": "can you make these resume bullets sound less boring? \"Responsible for handling customer complaints\"",
+    "should_trigger": true
+  },
+  {
+    "query": "rewrite this bullet so it shows impact: Helped the sales team with their monthly reports",
+    "should_trigger": true
+  },
+  {
+    "query": "here's my experience section, tighten it up and make each line start with a strong verb",
+    "should_trigger": true
+  },
+  {
+    "query": "i worked on the returns backlog at my old job, how do i say that on a resume?",
+    "should_trigger": true
+  },
+  {
+    "query": "is this bullet any good? \"Managed social media accounts and created content\"",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of these 6 achievements should I lead with for a project manager job? I will paste them below",
+    "should_trigger": true
+  },
+  {
+    "query": "Reword these so they fit on one line each, my resume is spilling onto page 3",
+    "should_trigger": true
+  },
+  {
+    "query": "Mis puntos de CV suenan muy genéricos, ¿me ayudas a reescribirlos con más impacto?",
+    "should_trigger": true
+  },
+  {
+    "query": "turn \"did the weekly reporting for the team\" into something i can actually put on my resume without lying about it",
+    "should_trigger": true
+  },
+  {
+    "query": "Lebenslauf: kannst du diese Aufzählungspunkte stärker formulieren? \"Mitarbeit bei der Kundenbetreuung\"",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is a job posting for a data analyst role, what do they actually require and what are the keywords?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write me a better LinkedIn headline, I am a customer success manager",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite the first bullet under Contoso in my Democruit resume so it mentions the dashboard",
+    "should_trigger": false
+  },
+  {
+    "query": "Run an ATS check on my saved Democruit resume against this posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for the marketing coordinator job at Tailspin Toys",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me practice for my interview tomorrow, ask me behavioral questions",
+    "should_trigger": false
+  },
+  {
+    "query": "What salary should I ask for as a junior analyst in Chicago?",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my Democruit resume to this job description and save the new copy",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn my resume into a PDF I can download",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite my LinkedIn About section, it sounds too salesy",
+    "should_trigger": false
+  },
+  {
+    "query": "What does \"ATS-friendly\" mean and why do two columns cause problems?",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a thank-you email to the recruiter I spoke with this morning",
+    "should_trigger": false
+  }
+]

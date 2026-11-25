@@ -1,0 +1,90 @@
+[
+  {
+    "query": "what does this job description actually mean? paste incoming",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you pull out the keywords I should use from this job posting?",
+    "should_trigger": true
+  },
+  {
+    "query": "is this posting asking for 5 years as a hard requirement or is that flexible?",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm about to apply, what are the must-haves vs nice-to-haves in this ad?",
+    "should_trigger": true
+  },
+  {
+    "query": "what questions should i ask the recruiter based on this posting",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is a posting plus my resume text, where am I missing things?",
+    "should_trigger": true
+  },
+  {
+    "query": "Decode this job ad for me, I think the requirements section is a mess",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Me puedes explicar qué piden realmente en esta oferta de trabajo?",
+    "should_trigger": true
+  },
+  {
+    "query": "Stellenanzeige verstehen: was ist Pflicht und was nur ein Plus? Text kommt gleich",
+    "should_trigger": true
+  },
+  {
+    "query": "what is the ATS likely to look for in this job description",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite my resume bullet \"Helped with onboarding\" so it sounds stronger",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my Democruit resume to this job posting and save the new copy",
+    "should_trigger": false
+  },
+  {
+    "query": "Run an ATS check of my saved Democruit resume against this posting and tell me the score",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this Contoso job",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve my LinkedIn headline, I am a data analyst moving into product",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me practice answering \"tell me about yourself\"",
+    "should_trigger": false
+  },
+  {
+    "query": "Research Contoso Retail before my interview and send me the PDF",
+    "should_trigger": false
+  },
+  {
+    "query": "Log this Fabrikam job in my Democruit job tracker as applied",
+    "should_trigger": false
+  },
+  {
+    "query": "Which of my saved Democruit resumes is best for this job?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a follow-up email to the hiring manager at Northwind",
+    "should_trigger": false
+  },
+  {
+    "query": "What salary is normal for a data analyst in Seattle?",
+    "should_trigger": false
+  },
+  {
+    "query": "Make my resume one page, it is too long",
+    "should_trigger": false
+  }
+]

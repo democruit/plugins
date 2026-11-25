@@ -6,6 +6,9 @@ export const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // DEMOCRUIT_TEST_ROOT lets the harness self-test point the checks at throwaway trees.
 export const ROOT = process.env.DEMOCRUIT_TEST_ROOT ? resolve(process.env.DEMOCRUIT_TEST_ROOT) : REPO;
 
+// The sibling product repo, used only to check that linked Knowledge Center pages exist.
+export const WORKSPACE = resolve(REPO, '../workspace');
+
 export const GROUND_RULES = readFileSync(join(REPO, 'shared/ground-rules.md'), 'utf8').trimEnd();
 export const GROUND_RULES_START = '<!-- democruit-ground-rules:start -->';
 export const GROUND_RULES_END = '<!-- democruit-ground-rules:end -->';
