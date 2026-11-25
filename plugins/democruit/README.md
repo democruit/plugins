@@ -61,18 +61,23 @@ In Claude Code type `/democruit:<skill>`, in Codex type `$<skill>`, and in ChatG
 
 ## Connect and sign in
 
-The first time your AI client uses a Democruit tool, it opens the Democruit sign-in and consent screen. Sign-in uses OAuth 2.1 with PKCE, and the client registers itself automatically. The consent screen lets you remove individual permissions before you approve. You can disconnect a client connection through Democruit at any time. Disconnecting is separate from deleting an account or a document.
+Installing the plugin adds the Democruit server but does not sign you in. Sign in once:
+
+- Claude desktop: click Connect next to Democruit when the app offers it. Your browser may ask to open Claude again after you approve, allow it.
+- Claude Code: run `/mcp` and sign in to the Democruit server. If the plugin's server does not offer sign-in, add the server directly with `claude mcp add --scope user --transport http democruit https://mcp.democruit.com/mcp` and then run `claude mcp login democruit`.
+- Codex: run `codex mcp login democruit`.
+- Other apps: connect Democruit from the app's plugin or connector settings.
+
+Each option opens the Democruit sign-in and consent screen in your browser. Sign-in uses OAuth 2.1 with PKCE, and the client registers itself automatically. The consent screen lets you remove individual permissions before you approve. You can disconnect a client connection through Democruit at any time. Disconnecting is separate from deleting an account or a document. If the Democruit tools do not show up after you sign in, start a new session.
 
 If you also added the Democruit connector to your AI client directly, remove one of the two so the tools are not duplicated.
 
 ## What this plugin runs and sends
 
 - The plugin runs only the remote Democruit MCP server at `https://mcp.democruit.com/mcp`. It includes no local code, scripts or hooks.
-- Your AI client receives the JSON that each tool returns for your own documents. Large responses are paged in groups of 20 items or summarized unless detail is requested.
-- Audit logs do not store tool arguments.
-- Server logs mask emails and tokens.
-- Analytics properties are `mcp_client`, `tool_name` and `outcome` only.
-- How your AI client processes or retains the information it receives is governed by that client, not by Democruit. Read the published policies linked below.
+- Your AI client receives the JSON that each tool returns for your own documents. Large responses are paged in groups of 20 items or summarized unless detail is requested. These documents can contain personal details such as your name, email address, phone number and address.
+- How your AI client processes or retains the information it receives is governed by that client, not by Democruit.
+- What Democruit logs about MCP use, how long it keeps it and how long tokens stay valid are described in section 3.11, "AI Assistant Integrations (MCP)", of the Privacy Policy linked below.
 
 ## Safety
 

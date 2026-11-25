@@ -29,7 +29,7 @@ const EXPECTED_SKILLS = [
 const STANDALONE_SKILLS = ['linkedin', 'bullet-rewriter', 'jd-decoder'];
 
 const REQUIRED_PHRASES = {
-  'start': ['permission', 'reconnect'],
+  'start': ['permission', 'reconnect', 'Connect button'],
   'allowance': ['Unlimited'],
   'agenda': [],
   'resume-build': ['choose by displayed title', 'NEW resume'],
@@ -45,7 +45,7 @@ const REQUIRED_PHRASES = {
   'website': ['never publishes'],
   'export': ['choose by displayed title'],
   'linkedin': ['no Democruit account is needed', 'If Democruit is connected', 'Nothing is posted'],
-  'bullet-rewriter': ['no Democruit account is needed', 'If Democruit is connected', '[metric]'],
+  'bullet-rewriter': ['no Democruit account is needed', 'If Democruit is connected', '[metric]', "level of involvement"],
   'jd-decoder': ['no Democruit account is needed', 'If Democruit is connected', 'plain words'],
 };
 

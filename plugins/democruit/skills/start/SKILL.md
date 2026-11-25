@@ -15,7 +15,7 @@ Ask nothing up front. Finish with one question about what the user wants to do.
 
 1. Call `get_workspace(operation=summary)`.
 2. Report the onboarding state from the result in plain words: what is already set up and what is still missing.
-3. If the Democruit tools are missing or the call fails, a permission was probably not granted. Tell the user which permission is needed, and ask them to reconnect Democruit in their AI app's connector or plugin settings so the permission can be granted. Stop there until they have done so.
+3. If the Democruit tools are missing or the call fails, the user has probably not signed in to Democruit yet, or a permission was not granted. If their app shows a Connect button for Democruit, tell them to use it. Otherwise tell them to open their app's connector or MCP settings (terminal apps use the `/mcp` command). Either way they approve the permissions on the Democruit consent screen, and may be asked to allow the browser to open their AI app. If a permission is missing, ask them to reconnect Democruit. Then ask them to try again, and to start a new session if the Democruit tools still do not appear. Stop there until they have done so.
 4. List what Democruit can do, mapped to these skills (max 8 lines):
    - the `resume-build` skill to create a resume or CV
    - the `tailor` skill to tailor a resume to a job

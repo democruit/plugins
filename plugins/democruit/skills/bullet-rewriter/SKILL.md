@@ -14,7 +14,7 @@ Ask for the bullets to improve and, if they have one, the target role (it only g
 ## Steps
 
 1. Read each bullet and note what it actually states: the action, the scope, the tools, the result.
-2. Rewrite it to start with a past-tense action verb (present tense for a current role), name what was done, and end with the impact if the user gave one. Keep it to one or two lines.
+2. Rewrite it to start with a past-tense action verb (present tense for a current role), name what was done, and end with the impact if the user gave one. Match the verb to the user's level of involvement: "helped" or "assisted" becomes "Supported" or "Contributed to", and the rest of the sentence stays at that level: do not turn "helped with reports" into "built reports" or any other claim of building, leading or owning unless the user says they did. Keep it to one or two lines.
 3. Use the exact numbers, tools, names and timeframes from the original or from the user's answers. Do not round, inflate or estimate.
 4. When impact is missing, do one of two things. Ask the single question that would supply it, or write the rewrite with a placeholder such as [metric], [team size] or [timeframe] and tell the user to fill it in only if it is true.
 5. For a batch, keep the original order and rewrite all of them, then list the open questions together at the end. Mention bullets that repeat the same verb or say the same thing as another, and suggest merging or reordering without deleting anything.
