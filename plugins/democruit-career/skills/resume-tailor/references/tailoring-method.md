@@ -44,7 +44,7 @@ The action column says one of: move up, reword with the posting's term, add to s
 - **Wording** of a bullet, when the new words describe the same work at the same level of involvement. Add the posting's term only when the bullet's own text already shows that work and the term adds something the bullet lacks ("Logged customer complaints and sent repeat issues to the product team" may become "Logged customer complaints and escalated repeat issues to the product team" for a posting that asks for escalations; it may not become "Managed customer escalations"). If the bullet already says the same thing in plain words, leave it as is.
 - **The summary**, rewritten from facts already on the resume to frame the real match. Two or three sentences. No years-of-experience total the resume does not state, no new claim, no stack of posting terms.
 - **The skills list**: its order, and a term spelled the posting's way when it names the same thing (`A/B testing` for "AB tests"). A skill is added to the list only when a resume line already shows it, and the change log quotes that line.
-- **A headline** that names a target direction may name the posting's field, as long as it does not present the target title as a job the user held ("Math teacher moving into data analysis", never "Data Analyst").
+- **The header line under the name** stays as written unless the user asks to change it. If it is an aspiration ("Aspiring Product Analyst"), leave it and suggest alternatives in the reply; a suggestion must never present the target title as a job the user held ("Math teacher moving into data analysis", never "Data Analyst").
 
 ## Step 4: What may never change
 
@@ -79,7 +79,7 @@ Meeting most requirements is often enough to apply. A preferred item with no evi
 ## When tailoring is not worth it
 
 - **The posting is thin** (a title and a few lines, no real duties). There is too little to map. Say so, ask for the full posting, or tailor only the few stated items with a clear caveat.
-- **The match is already strong** and the right evidence already leads. Make the few changes that help and say that little needed to change. Do not churn wording to look busy.
+- **Direct evidence already leads** for most requirements. Make the few changes that help and say that little needed to change. Do not churn wording to look busy.
 - **Core requirements have no evidence**, especially a license or eligibility condition. Say so plainly before rewriting, and let the user decide whether to continue.
 - **Several postings at once.** Tailor to one posting at a time; a resume aimed at two different jobs serves neither.
 
@@ -94,6 +94,7 @@ List every change, in resume order, with: where (section and role), what changed
 3. No term marked "no evidence" appears anywhere in the tailored resume.
 4. No rewritten verb is stronger than the original.
 5. Every difference from the source is in the change log.
+6. Every "adjacent:" or "no evidence" row in the map has its own Gaps entry with an option.
 
 ## Fictional example
 

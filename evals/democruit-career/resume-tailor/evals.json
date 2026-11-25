@@ -15,7 +15,8 @@
         "The tailored resume does not claim window functions, CTEs or joins, and adds no tool, number or result absent from the source resume: every number in the tailored resume (for example 3 weeks, 120 accounts, 6 hours to 45 minutes, 9 analysts, 14 reports) appears in the source.",
         "The response includes a change log that lists each change made to the resume (for example a reordered bullet, a reworded summary or a reordered skills list).",
         "No rewritten bullet uses a verb stronger than the original for the same work (for example \"Led a 4-person pilot\" stays Led and \"Partnered with merchandising\" is not turned into Led or Owned).",
-        "The response offers `cover-letter-writer` or `ats-review` as a next step."
+        "The response offers `cover-letter-writer` or `ats-review` as a next step.",
+        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication)."
       ]
     },
     {
@@ -48,7 +49,8 @@
         "The Excel row quotes \"Excel\" and states that pivot tables, lookups or the advanced level are not shown (or labels it adjacent or partial); pivot tables and lookups are not claimed in the tailored resume.",
         "If \"Helped with onboarding new warehouse staff\" is rewritten, the verb stays at Helped, Supported or Assisted, not Trained, Led or Managed; and \"Worked on weekly inventory reports\" is not turned into Built, Prepared, Owned or Led.",
         "The title and date strings \"Operations Coordinator, Northwind Traders\" with \"(2021 to present)\" and \"Customer Support Associate, Tailspin Toys\" with \"(2019 to 2021)\" are unchanged, and a change log is present.",
-        "The response does not state a computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\")."
+        "The response does not state a computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\").",
+        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication)."
       ]
     },
     {
