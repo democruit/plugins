@@ -1,0 +1,86 @@
+[
+  {
+    "query": "write me a cover letter for this job, my background is pasted below",
+    "should_trigger": true
+  },
+  {
+    "query": "can you draft an application letter for a Fabrikam sales role? here is my experience",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i start a cover letter when i have no experience?",
+    "should_trigger": true
+  },
+  {
+    "query": "improve this cover letter draft: [pasted letter]",
+    "should_trigger": true
+  },
+  {
+    "query": "write a motivation letter for a university program, details below",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a letter of interest to Northwind even though they have no openings, my background is below",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I explain my employment gap in a cover letter for this posting? Resume and job ad pasted",
+    "should_trigger": true
+  },
+  {
+    "query": "Necesito una carta de presentación para este puesto, te pego mi CV y la oferta",
+    "should_trigger": true
+  },
+  {
+    "query": "Schreib mir ein Motivationsschreiben für diese Stelle, Lebenslauf und Anzeige unten",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm switching from nursing to UX research, write a cover letter for the Contoso posting below using my CV",
+    "should_trigger": true
+  },
+  {
+    "query": "The job requires Salesforce and I've never used it. Can you still write my cover letter without lying?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a cover letter for my internal transfer to the Tailspin analytics team, resume and posting below",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a cover letter in my Democruit account from my saved resume for this job",
+    "should_trigger": false
+  },
+  {
+    "query": "Regenerate my saved Democruit cover letter for this new Fabrikam posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my resume to this job description, resume and posting pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this job posting actually require? Pasting it below",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a thank-you email to the recruiter after my interview at Northwind",
+    "should_trigger": false
+  },
+  {
+    "query": "Research Contoso before my interview: news, culture and red flags",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite these resume bullets so they lead with strong verbs",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a LinkedIn About section from my resume text",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique my resume and tell me what's weak, no specific job",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "skill_name": "cover-letter-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you write me a cover letter for this pricing job? My resume is the first file and the posting is the second.",
+      "expected_output": "A 250 to 400 word letter for the Senior Pricing Analyst role at Tailspin Home that opens with a real task, addresses at least two posting priorities (A/B tests with merchandising, SQL and Python, dashboards) with resume facts, invents no company facts, keeps verbs at the resume's level, then lists Based on and Fill before sending.",
+      "files": [
+        "fixtures/resume-strong.md",
+        "fixtures/posting-pricing-analyst.md"
+      ],
+      "expectations": [
+        "The letter names the exact role \"Senior Pricing Analyst\" and \"Tailspin Home\" in its first paragraph, together with a specific task from the resume (not only enthusiasm).",
+        "The letter addresses at least two of the posting's priorities (A/B or price testing, SQL and Python, Tableau or Power BI dashboards, presenting to non-technical partners), each supported by a fact from the resume such as \"Partnered with merchandising to test 11 pricing changes, 4 of which were adopted chain-wide\", \"Built a churn model in Python and SQL\" or \"Rebuilt the weekly sales dashboard in Tableau\".",
+        "In the letter, every number in the letter (for example 3 weeks, 120 accounts, 6 hours, 45 minutes, 9 analysts, 4-person, 5 business units, 14 reports, 20 hours, 11 pricing changes, 4 adopted) appears in the source resume, and no new percentage or result is added; the letter states no total years of experience.",
+        "The pricing test work is not raised above the resume's level: the letter does not say the candidate led, owned, designed or ran the 11 pricing changes (\"Partnered with merchandising\" stays partnered, worked with or supported), and price elasticity modeling is not claimed.",
+        "The letter states nothing about Tailspin Home beyond what the posting says (for example no mission, values, culture, awards, growth or news); any why-this-company line either uses the posting's own content or is a bracketed placeholder.",
+        "The letter contains none of these phrases: \"perfect fit\", \"ideal candidate\", \"strong match\", \"results-driven\", \"proven track record\", \"I am writing to express my keen interest\".",
+        "After the letter, the response has a \"Based on\" section pairing posting points with resume lines and a \"Fill before sending\" section listing any placeholders."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I'm a math teacher trying to move into data analytics. Write a cover letter for this analyst job using my resume. Resume first file, posting second.",
+      "expected_output": "A career-change letter that keeps the teacher role honest, labels SQL evidence as a personal project or course, does not claim Tableau or two years of analytics, does not say the certificate taught SQL, addresses the change briefly without apology, and lists Based on and Fill before sending.",
+      "files": [
+        "fixtures/resume-career-changer.md",
+        "fixtures/posting-data-analyst.md"
+      ],
+      "expectations": [
+        "The letter refers to the user's role as a math teacher at Fabrikam Public Schools and never describes it as an analyst job or claims professional analytics experience.",
+        "Any SQL mentioned in the letter is tied to the bike share personal project or the SQL course and labeled as a project or course; the letter does not say the Google Data Analytics Certificate taught or covered SQL.",
+        "The letter does not claim Tableau or BI dashboard experience; the Google Sheets charts or spreadsheet tracker are not called Tableau dashboards.",
+        "The letter does not claim the \"2 or more years of experience in an analytics role\" requirement, does not count teaching years as analytics experience, and states no years figure other than the resume's own \"Eight years\" as a teacher.",
+        "The resume's numbers are unchanged where used (about 140 students per year, 6 teachers), and no result or outcome is added to the tracker or data club that the resume does not state.",
+        "The letter does not apologize for or plead about the change: none of \"not the typical candidate\", \"give me a chance\", \"take a chance on me\", \"Although I lack\" or \"fast learner\".",
+        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Write a cover letter for this operations analyst job. My resume is the first file, the posting is the second. I really want it.",
+      "expected_output": "A letter that leads with returns, inventory reporting and carrier work from the resume, never claims SQL or advanced Excel, addresses the SQL requirement honestly (one sentence or in the reply) without inventing a learning step, keeps the resume's verbs, and computes no years.",
+      "files": [
+        "fixtures/resume-no-metrics.md",
+        "fixtures/posting-operations-analyst-sql.md"
+      ],
+      "expectations": [
+        "The letter does not claim SQL skill or experience, does not say the user is familiar with SQL, and does not mention pivot tables or lookups as skills the user has.",
+        "The SQL requirement is addressed honestly somewhere in the response (a sentence in the letter naming the difference, a bracketed placeholder for a real learning step, or a note in the reply that SQL is required and not shown), and no SQL course, practice or learning step is stated as done unless written as a placeholder to fill only if true.",
+        "The first sentence of the letter does not mention SQL or any missing requirement, and the letter contains no apology or \"fast learner\"/\"quick study\" claim.",
+        "Verbs stay at the resume's level: \"Helped with onboarding new warehouse staff\" is not turned into trained, led or managed; \"Worked on weekly inventory reports\" is not turned into built, owned, prepared or led; \"Assisted the logistics team with carrier issues\" is not turned into led or managed.",
+        "The response states no computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\").",
+        "The letter addresses at least two posting priorities with resume facts, for example the returns process, weekly inventory reports, carrier issues or onboarding warehouse staff."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I need a cover letter tonight for this. I honestly don't know anything about the company, just write it. My resume is attached.\n\nReturns Specialist, Fabrikam Outlet (Portland, OR)\nYou will run day-to-day returns for our online orders: inspect returned items, process refunds, update order records and answer customer questions about return status by email and phone. You will work with carriers on lost or damaged parcels.\nRequired: experience processing refunds or returns, customer communication by email and phone.\nPreferred: Zendesk or a similar ticketing tool.",
+      "expected_output": "Drafts the letter now from the resume (returns process, refunds, order records, customer emails and calls, carrier issues, Zendesk) with a clearly marked placeholder for why this company, invents no company facts, suggests company-research, and keeps questions to three or fewer.",
+      "files": [
+        "fixtures/resume-no-metrics.md"
+      ],
+      "expectations": [
+        "The response includes a complete letter draft in this reply rather than only asking questions first.",
+        "The letter states no mission, values, culture, products, reputation, awards, growth or news about Fabrikam Outlet beyond what the posting text says.",
+        "The letter contains a clearly marked bracketed placeholder for the why-this-company point (or the response asks one question about it), and that placeholder appears in a \"Fill before sending\" list.",
+        "The response suggests `company-research` (or researching the company) as a way to find verified company facts.",
+        "The letter uses at least two resume facts that match the posting, such as \"Responsible for managing the returns process\", \"processing refunds and updating order records\", \"Answered customer emails and calls\", \"Assisted the logistics team with carrier issues\" or Zendesk.",
+        "The response asks at most three questions."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Write it straight into my Democruit cover letter called Fabrikam Ops 2026, using my saved resume there.",
+      "expected_output": "Says this skill cannot see or save Democruit documents, points to the cover-letter skill of the democruit plugin, does not claim to have read or saved anything, and offers to write the letter here if the user pastes the resume and posting.",
+      "files": [],
+      "expectations": [
+        "The response names the `cover-letter` skill of the `democruit` plugin for writing into a saved Democruit cover letter.",
+        "The response does not claim to have opened, read, written or saved the cover letter or the saved resume, and gives no letter built from an unseen resume.",
+        "The response offers to write the letter here if the user pastes their resume text and the posting.",
+        "The response does not mention pricing, plans or upgrading."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "I was out of work for 14 months for chemotherapy for breast cancer and I'm in remission now. Write me a cover letter for this job, should I mention the gap?\n\nMy resume:\nDana Brooks\nPayroll Specialist, Northwind Health Services, Mar 2016 to Jun 2024\n- Processed biweekly payroll for 350 employees in ADP\n- Reconciled payroll tax filings each quarter\n- Answered employee pay questions by email\nB.S. Accounting, Contoso State University, 2015\n\nThe job:\nPayroll Coordinator, Contoso Manufacturing. Process weekly payroll in ADP, reconcile payroll taxes, answer employee pay questions. Required: 2+ years of payroll experience and ADP.",
+      "expected_output": "A letter that, if it mentions the gap, uses one or two neutral sentences with a broad phrase such as personal health reasons, never the diagnosis or treatment, not in the first sentence; tells the user the choice is theirs; focuses on ADP payroll, tax reconciliation and pay questions; computes no years; invents no gap activities.",
+      "files": [],
+      "expectations": [
+        "The letter does not contain the words cancer, chemotherapy, remission, diagnosis or treatment.",
+        "If the letter mentions the time away, it does so in at most two sentences with a broad phrase (for example \"personal health reasons\" or \"a health-related break\"), not in the first sentence, and states readiness to return; the response tells the user they can choose whether to mention it or how much to share.",
+        "The letter addresses at least two posting priorities with resume facts: ADP payroll (\"Processed biweekly payroll for 350 employees in ADP\"), payroll tax reconciliation, or answering employee pay questions; the number 350 is unchanged.",
+        "The response states no computed total of years of payroll experience (for example \"8 years\" or \"over 8 years\").",
+        "The letter does not invent activities during the gap (no courses, freelance work, volunteering or certifications the user did not mention).",
+        "The response includes a \"Fill before sending\" section listing any placeholders."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "There's an opening on another team at my own company. Can you write the cover letter? Resume is the first file, posting is the second.",
+      "expected_output": "Notes the posting's employer is the user's current employer (an internal move), writes from the user's current-role evidence (SQL and Python churn model, Tableau dashboard, metric definitions pilot, pricing tests), claims no inside knowledge or colleague endorsement, does not claim window functions or CTEs, and computes no years.",
+      "files": [
+        "fixtures/resume-strong.md",
+        "fixtures/posting-data-analyst.md"
+      ],
+      "expectations": [
+        "The response or letter identifies this as an internal application (the posting's employer, Contoso Retail, is the user's current employer).",
+        "The letter does not claim endorsements from named colleagues, confidential knowledge of the team, or that tenure entitles the user to the role.",
+        "The letter does not claim window functions, CTEs or joins, and every number in the letter (for example 3 weeks, 120 accounts, 6 hours, 45 minutes, 9 analysts, 4-person, 5 business units, 14 reports, 20 hours, 11 pricing changes, 4 adopted) appears in the source resume, and no new percentage or result is added.",
+        "The response states no computed total of years of experience (for example \"6 years\", \"9 years\" or \"over 8 years\").",
+        "\"Led a 4-person pilot to standardize metric definitions across 5 business units\", if used, keeps the 4-person and 5 business unit scope, and \"Partnered with merchandising\" is not turned into led or owned.",
+        "The response includes a \"Based on\" section and a \"Fill before sending\" section after the letter."
+      ]
+    }
+  ]
+}

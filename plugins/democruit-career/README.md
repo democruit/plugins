@@ -17,6 +17,7 @@ Claude Code:
 | --- | --- |
 | `ats-review` | Checks how a resume you paste would be parsed and matched for a job, rating each requirement with quotes and flagging knockout risks. |
 | `bullet-rewriter` | Rewrites pasted resume bullets so each leads with an action and shows real impact, using only your facts. |
+| `cover-letter-writer` | Writes a specific cover letter or motivation letter from your resume text and a job posting, using only your facts. |
 | `jd-decoder` | Decodes a pasted job posting into must-haves, nice-to-haves, likely ATS keywords, unclear points and questions to ask. |
 | `linkedin-profile` | Writes or rewrites a LinkedIn headline, About section and experience entries from your facts. Nothing is posted. |
 | `resume-critique` | Gives an honest, quoted critique of a resume you paste, rating six categories and listing the fixes that matter most. |

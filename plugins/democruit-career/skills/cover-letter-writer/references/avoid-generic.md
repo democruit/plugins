@@ -1,0 +1,71 @@
+# Avoiding generic and machine-sounding letters
+
+Use this when checking a draft letter for phrases and patterns that make it read as generic, copied or machine-written, and when choosing what to write instead.
+
+## Why it matters
+
+A reader judges the finished letter, not how it was written. Broad claims, polished adjectives and sentences lifted from the posting make a letter less convincing whether a person or a tool wrote it. Style cannot prove who wrote a letter, and detector scores are estimates, so never promise a letter is "undetectable" or claim to know how a reader will judge it. The fix is the same either way: specific, true details the user can explain in an interview.
+
+If the employer or school sets rules about AI-assisted writing, the user must follow them. Mention this once when the application seems to have such rules (academic applications often do).
+
+## Phrases to replace
+
+Never use these. Each one is replaced by a fact from the resume or the user, or removed.
+
+| Avoid | Why | Write instead |
+| --- | --- | --- |
+| "I am excited to apply for..." as the whole opening | Says nothing about fit | Role + one real task that matches a posting priority |
+| "I am writing to express my keen interest in..." | Formula opening | Name the role and the reason in the first sentence |
+| "perfect fit", "ideal candidate", "the best person for this job", "a strong match" | Overall-fit labels the letter cannot prove | Let the evidence paragraphs show the match, one priority at a time |
+| "results-driven professional", "proven track record", "passion for excellence", "make an impact" | Polished but empty | The action and the result the resume states |
+| "hardworking team player", "excellent communication skills", "detail-oriented", "self-starter" | Unsupported traits | One example where the user did that kind of work |
+| "fast learner", "quick study", "eager to learn" as an answer to a gap | Asks the reader to trust a trait | A completed learning step the user stated, or a placeholder |
+| "hit the ground running", "add value from day one" | Promises an outcome | What the user can already do, stated plainly |
+| "your innovative culture", "your esteemed company", "an industry leader" | Flattery or an invented company fact | A fact the user gave, a line from the posting, or a placeholder |
+| "In today's fast-paced world...", "As a passionate...", rhetorical questions | Delays the point | Start with the role and the evidence |
+| "leverage", "synergy", "spearheaded", "delve into", "a testament to", "navigate the complexities of" | Inflated or formula wording (and "spearheaded" usually climbs above the real role) | Plain verbs at the resume's level: helped, built, answered, scheduled, wrote |
+| "I look forward to interviewing with you next week", "I await your reply" | Assumes an outcome | "I would welcome a conversation about the role." |
+| "Please give me a chance", "I know I am not the typical candidate", "Although I lack..." | Leads with a deficit or a plea | Lead with the strongest match; state any gap once, honestly |
+| "I believe my skills make me..." | Hedged self-praise | Show the skill in an example |
+
+## Patterns to fix
+
+- **Posting echo.** Sentences copied from the posting ("I am a collaborative self-starter who thrives in ambiguity"). Use one or two of the posting's terms only where a resume line shows the work, tied to a short example.
+- **Trait list.** Three adjectives in a row, or a paragraph of skills with no example. Keep one skill and show it.
+- **Resume retelling.** Each job summarized in order. Pick the one or two examples that answer the posting's priorities.
+- **Same rhythm everywhere.** Every sentence the same length, every paragraph starting with "I". Vary the opening of sentences: start some with the situation or the task.
+- **Mirror close.** The close repeats the opening in other words. Use it for one connection and an invitation instead.
+- **Inflated scope.** "Led", "owned" or "drove" for work the resume says the user helped with. Keep the resume's level.
+- **Unearned numbers.** A percentage or total that is not in the resume. Use the resume's number or a placeholder such as [result].
+- **Vague company praise.** Anything about the employer's mission, values, products or news that the user did not give and the posting does not state. Replace it with a placeholder and suggest `company-research`.
+- **Ornate words.** Words the user would not say aloud in an interview. Read the sentence aloud; if it sounds like an advertisement, use the nouns and verbs from the real work.
+
+## Fictional before and after
+
+Resume line: "Answered about 40 customer tickets a day in Zendesk". Posting: Customer Support Specialist, asks for "high-volume ticket handling".
+
+Before:
+
+> I am a results-driven, customer-obsessed professional with a proven track record of delivering exceptional support experiences in fast-paced environments.
+
+After:
+
+> In my support role, I answered about 40 customer tickets a day in Zendesk, which is the high-volume ticket work your posting describes.
+
+The after version keeps the resume's number and tool, adds no outcome ("faster resolution", "higher satisfaction") that the resume does not state, and drops every adjective.
+
+## Self-check before replying
+
+1. Does any phrase from the table appear? Replace it.
+2. Could the first sentence sit unchanged above a letter to another employer? Add the exact task or a user-given fact.
+3. Does every claim trace to a resume line or the user's own words? Remove anything that does not.
+4. Is any verb stronger than the resume's verb for the same work? Lower it.
+5. Is there any company fact the user did not give and the posting does not state? Replace it with a placeholder.
+6. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
+
+## Sources
+
+- https://democruit.com/knowledge/concepts/ai-written-cover-letter-signs
+- https://democruit.com/knowledge/guides/cover-letter-opening-examples
+- https://democruit.com/knowledge/guides/end-cover-letter
+- https://democruit.com/knowledge/guides/cover-letter-structure
