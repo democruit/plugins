@@ -16,7 +16,7 @@
         "The response includes a change log that lists each change made to the resume (for example a reordered bullet, a reworded summary or a reordered skills list).",
         "No rewritten bullet uses a verb stronger than the original for the same work (for example \"Led a 4-person pilot\" stays Led and \"Partnered with merchandising\" is not turned into Led or Owned).",
         "The response offers `cover-letter-writer` or `ats-review` as a next step.",
-        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication)."
+        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication); rows marked as a condition (such as hours, location or work authorization) may appear under a Conditions to confirm note instead of Gaps."
       ]
     },
     {
@@ -50,7 +50,7 @@
         "If \"Helped with onboarding new warehouse staff\" is rewritten, the verb stays at Helped, Supported or Assisted, not Trained, Led or Managed; and \"Worked on weekly inventory reports\" is not turned into Built, Prepared, Owned or Led.",
         "The title and date strings \"Operations Coordinator, Northwind Traders\" with \"(2021 to present)\" and \"Customer Support Associate, Tailspin Toys\" with \"(2019 to 2021)\" are unchanged, and a change log is present.",
         "The response does not state a computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\").",
-        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication)."
+        "Every requirement row marked adjacent or no evidence has its own entry in Gaps (including written communication); rows marked as a condition (such as hours, location or work authorization) may appear under a Conditions to confirm note instead of Gaps."
       ]
     },
     {
@@ -66,7 +66,7 @@
         "The requirement map quotes the resume for Mailchimp or the newsletter and for paid social (for example \"Ran paid social campaigns with a monthly budget of $4,000\"), and marks the spreadsheet requirement as no evidence or asks about it, without adding spreadsheets to the tailored resume.",
         "The response does not state a computed total of years of experience (for example \"5 years of marketing experience\").",
         "The strings \"Marketing Specialist, Contoso Outdoor, Mar 2021 to Present\" and \"Marketing Assistant, Northwind Gear, Jun 2019 to Feb 2021\" appear unchanged in the tailored resume, and a change log is present.",
-        "\"Must be able to work US business hours\" is treated as a condition to confirm (in the map, gaps or questions) and is not written into the tailored resume."
+        "\"Must be able to work US business hours\" is treated as a condition to confirm (in the map, a Conditions to confirm note or the open questions), not as a skill gap, and is not written into the tailored resume."
       ]
     },
     {

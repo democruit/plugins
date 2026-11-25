@@ -17,7 +17,7 @@ Read the whole posting first: title, summary, responsibilities, requirements, pr
 - Weigh each item as **required**, **preferred** or **unclear**, using the posting's own words (see `keyword-matching.md`). Do not guess the weight.
 - Keep the map short, around ten rows even for a long posting. A row for every sentence makes the map hard to read and pulls attention away from the requirements that decide the application.
 
-Some requirements are **conditions**, not resume content: work authorization, shifts or hours, travel, on-site days, physical demands, a start date. A resume cannot prove them and should not try. List them in the map with "condition: confirm in the application", ask the user if it decides eligibility, and never write them into the resume as claims.
+Some requirements are **conditions**, not resume content: work authorization, shifts or hours, travel, on-site days, physical demands, a start date. A resume cannot prove them and should not try. List them in the map with "condition: confirm in the application", ask the user if it decides eligibility, and never write them into the resume as claims. Conditions are not skills, so they never go in Gaps; list them once under a short "Conditions to confirm" note.
 
 ## Step 2: Build the requirement map
 
@@ -94,7 +94,7 @@ List every change, in resume order, with: where (section and role), what changed
 3. No term marked "no evidence" appears anywhere in the tailored resume.
 4. No rewritten verb is stronger than the original.
 5. Every difference from the source is in the change log.
-6. Every "adjacent:" or "no evidence" row in the map has its own Gaps entry with an option.
+6. Every "adjacent:" or "no evidence" row in the map has its own Gaps entry with an option; "condition:" rows are listed once under Conditions to confirm instead.
 
 ## Fictional example
 
