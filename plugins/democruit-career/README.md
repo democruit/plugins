@@ -18,6 +18,7 @@ Claude Code:
 | `bullet-rewriter` | Rewrites pasted resume bullets so each leads with an action and shows real impact, using only your facts. |
 | `jd-decoder` | Decodes a pasted job posting into must-haves, nice-to-haves, likely ATS keywords, unclear points and questions to ask. |
 | `linkedin-profile` | Writes or rewrites a LinkedIn headline, About section and experience entries from your facts. Nothing is posted. |
+| `resume-writer` | Writes a complete resume or CV from your facts, or rebuilds one you paste, with the right structure for your country and career stage. |
 
 ## No account needed
 

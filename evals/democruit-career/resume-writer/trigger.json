@@ -1,0 +1,86 @@
+[
+  {
+    "query": "help me write a resume from scratch, I'll paste my job history here",
+    "should_trigger": true
+  },
+  {
+    "query": "can you draft a CV for me, here is my work history and education",
+    "should_trigger": true
+  },
+  {
+    "query": "i have no resume yet, what should i put on one for a marketing role?",
+    "should_trigger": true
+  },
+  {
+    "query": "turn these notes about my jobs into a resume: Fabrikam 2020-2023 support lead, Contoso 2017-2020 analyst",
+    "should_trigger": true
+  },
+  {
+    "query": "what sections should a resume for a recent graduate include?",
+    "should_trigger": true
+  },
+  {
+    "query": "My resume is from 2014 and looks ancient, can you rebuild the whole thing? Text below",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm returning to work after three years at home with my kids, help me put a CV together",
+    "should_trigger": true
+  },
+  {
+    "query": "Write me a UK-style CV for nursing jobs, here are my placements and qualifications",
+    "should_trigger": true
+  },
+  {
+    "query": "Ich brauche einen Lebenslauf für eine Stelle in München, hier sind meine Stationen",
+    "should_trigger": true
+  },
+  {
+    "query": "Necesito hacer mi currículum desde cero, nunca he tenido uno",
+    "should_trigger": true
+  },
+  {
+    "query": "should my resume be one page or two? I have 12 years in sales, can you lay it out properly",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite these three bullets so they start with stronger verbs",
+    "should_trigger": false
+  },
+  {
+    "query": "Decode this job posting and tell me which requirements are must-haves",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a LinkedIn About section from my resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my resume to this job description so it matches the keywords",
+    "should_trigger": false
+  },
+  {
+    "query": "Rate my resume and tell me what's wrong with it",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for the logistics coordinator role at Northwind",
+    "should_trigger": false
+  },
+  {
+    "query": "Save this resume to my Democruit account",
+    "should_trigger": false
+  },
+  {
+    "query": "Change the template of my saved Democruit resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Export my Democruit resume as a PDF",
+    "should_trigger": false
+  },
+  {
+    "query": "How should I answer the employment gap question in my interview?",
+    "should_trigger": false
+  }
+]
