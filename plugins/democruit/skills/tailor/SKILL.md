@@ -1,6 +1,6 @@
 ---
 name: tailor
-description: Tailors a saved Democruit resume to a specific job by creating a tailored resume copy, a matching cover letter and an ATS report in one step, and can save the job to the tracker. Use when the user shares a job description or posting and wants their resume tailored, customized or targeted for it, or asks for an application kit.
+description: Tailors a saved Democruit resume to a specific job by creating a tailored resume copy, a matching cover letter and an ATS report in one step, and can save the job to the tracker. Use when the user shares a job posting and wants their saved Democruit resume tailored for it, or asks for an application kit in Democruit.
 ---
 
 # Tailor a resume to a job

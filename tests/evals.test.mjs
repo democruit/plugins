@@ -95,3 +95,65 @@ test('the evals tree is scanned by the repo-wide content checks', () => {
   const excluded = new Set(['.git', 'node_modules', '.plans', '.superpowers']);
   assert.ok(!excluded.has('evals'), 'evals must not be an excluded directory');
 });
+
+/** MCP skills whose descriptions were narrowed to saved Democruit documents, paired with the no-account career skill that owns the generic request. */
+const MCP_TO_CAREER = {
+  'resume-build': 'resume-writer',
+  'resume-review': 'resume-critique',
+  tailor: 'resume-tailor',
+  ats: 'ats-review',
+  'cover-letter': 'cover-letter-writer',
+  interview: 'interview-coach',
+  drafts: 'email-drafter',
+  research: 'company-research',
+  website: 'website-copy',
+};
+
+describe('MCP trigger sets', () => {
+  for (const [mcpSkill, careerSkill] of Object.entries(MCP_TO_CAREER)) {
+    const mcpPath = join(EVALS_DIR, 'democruit', mcpSkill, 'trigger.json');
+    const careerPath = join(EVALS_DIR, 'democruit-career', careerSkill, 'trigger.json');
+
+    test(`${mcpSkill}: trigger.json has saved-document true queries and no-account false queries`, () => {
+      assert.ok(existsSync(mcpPath), `${mcpPath} is missing`);
+      const data = readJson(mcpPath);
+      assert.ok(Array.isArray(data), 'trigger.json must be an array');
+      for (const q of data) {
+        assert.ok(typeof q.query === 'string' && q.query.trim() !== '', 'query must be a non-empty string');
+        assert.equal(typeof q.should_trigger, 'boolean', `should_trigger must be boolean: ${q.query}`);
+      }
+      const yes = data.filter((q) => q.should_trigger);
+      const no = data.filter((q) => !q.should_trigger);
+      const saved = yes.filter((q) => /democruit|saved/i.test(q.query));
+      assert.ok(saved.length >= 4, `need at least 4 true queries mentioning Democruit or a saved document, found ${saved.length}`);
+      assert.ok(no.length >= 4, `need at least 4 false queries, found ${no.length}`);
+      const queries = data.map((q) => q.query.trim().toLowerCase());
+      assert.equal(new Set(queries).size, queries.length, 'duplicate queries');
+      const leaked = no.filter((q) => /democruit/i.test(q.query));
+      assert.deepEqual(leaked.map((q) => q.query), [], 'false queries must not mention Democruit');
+    });
+
+    test(`${mcpSkill}: every false query is a true query of ${careerSkill}`, (t) => {
+      if (!existsSync(careerPath)) {
+        t.skip(`${careerSkill} trigger.json does not exist yet; its task must include these queries`);
+        return;
+      }
+      assert.ok(existsSync(mcpPath), `${mcpPath} is missing`);
+      const careerTrue = new Set(readJson(careerPath).filter((q) => q.should_trigger).map((q) => q.query.trim().toLowerCase()));
+      const missing = readJson(mcpPath)
+        .filter((q) => !q.should_trigger)
+        .filter((q) => !careerTrue.has(q.query.trim().toLowerCase()))
+        .map((q) => q.query);
+      assert.deepEqual(missing, [], `${careerSkill} trigger.json must list these as true queries`);
+    });
+
+    test(`${mcpSkill}: description requires a saved Democruit document`, () => {
+      const raw = readFileSync(join(PLUGINS.democruit.dir, 'skills', mcpSkill, 'SKILL.md'), 'utf8');
+      const desc = raw.match(/^description:\s*(.+)$/m)[1];
+      const first = desc.split(/Use when/)[0];
+      assert.ok(/democruit/i.test(first), 'first clause must name Democruit');
+      const use = desc.slice(desc.indexOf('Use when'));
+      assert.ok(/democruit|saved/i.test(use), '"Use when" clause must require Democruit or a saved document');
+    });
+  }
+});

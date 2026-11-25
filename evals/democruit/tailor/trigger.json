@@ -1,0 +1,42 @@
+[
+  {
+    "query": "tailor my saved Democruit resume to this job posting",
+    "should_trigger": true
+  },
+  {
+    "query": "make an application kit in Democruit for this role",
+    "should_trigger": true
+  },
+  {
+    "query": "create a tailored copy of my saved resume for this Tailspin job and keep the original",
+    "should_trigger": true
+  },
+  {
+    "query": "tailor my Democruit resume and cover letter to this posting and save the job",
+    "should_trigger": true
+  },
+  {
+    "query": "customize my saved resume for this job description and run an ATS report",
+    "should_trigger": true
+  },
+  {
+    "query": "here's my resume text, can you tailor it to this posting",
+    "should_trigger": false
+  },
+  {
+    "query": "i'll paste my resume and the job description, adjust my resume to fit",
+    "should_trigger": false
+  },
+  {
+    "query": "rewrite my resume summary and bullets to match this Northwind job ad, text below",
+    "should_trigger": false
+  },
+  {
+    "query": "how should i change my resume for this job? posting and resume pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "customize this resume text for the data analyst job described below",
+    "should_trigger": false
+  }
+]

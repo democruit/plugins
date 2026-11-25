@@ -1,6 +1,6 @@
 ---
 name: ats
-description: Runs an ATS (applicant tracking system) check of a saved Democruit resume against a job description, explains the score and issues, and applies only fixes the report supports after the user confirms. Use when the user asks whether a resume or CV will pass ATS, wants an ATS score, keyword match or resume scan for a job.
+description: Runs an ATS (applicant tracking system) check of a saved Democruit resume against a job description, explains the score and issues, and applies only fixes the report supports after the user confirms. Use when the user wants an ATS score or keyword check for a resume saved in Democruit.
 ---
 
 # Check a resume against ATS

@@ -1,0 +1,46 @@
+[
+  {
+    "query": "summarize my saved Democruit resume",
+    "should_trigger": true
+  },
+  {
+    "query": "how many people viewed my shared resume in Democruit?",
+    "should_trigger": true
+  },
+  {
+    "query": "review the resume I saved in Democruit without changing it",
+    "should_trigger": true
+  },
+  {
+    "query": "what are the strengths of my Democruit resume?",
+    "should_trigger": true
+  },
+  {
+    "query": "show the view statistics for my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "give me a short overview of my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "here's my resume text, can you critique it and tell me what to fix",
+    "should_trigger": false
+  },
+  {
+    "query": "does this resume look good? [pasted resume text]",
+    "should_trigger": false
+  },
+  {
+    "query": "what are the biggest weaknesses in my resume? I'll paste it below",
+    "should_trigger": false
+  },
+  {
+    "query": "give me honest feedback on my CV, pasted here",
+    "should_trigger": false
+  },
+  {
+    "query": "is my resume too long? here is the full text",
+    "should_trigger": false
+  }
+]

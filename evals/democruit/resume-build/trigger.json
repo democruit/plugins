@@ -1,0 +1,46 @@
+[
+  {
+    "query": "create a new resume in Democruit for me",
+    "should_trigger": true
+  },
+  {
+    "query": "import my existing resume file into my Democruit account",
+    "should_trigger": true
+  },
+  {
+    "query": "add a certifications section to my saved Democruit resume",
+    "should_trigger": true
+  },
+  {
+    "query": "start a CV in Democruit with guided questions",
+    "should_trigger": true
+  },
+  {
+    "query": "convert this PDF resume into a Democruit resume I can edit later",
+    "should_trigger": true
+  },
+  {
+    "query": "add a projects section to the resume I saved in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "help me write a resume from scratch, I'll paste my job history here",
+    "should_trigger": false
+  },
+  {
+    "query": "can you draft a CV for me, here is my work history and education",
+    "should_trigger": false
+  },
+  {
+    "query": "i have no resume yet, what should i put on one for a marketing role?",
+    "should_trigger": false
+  },
+  {
+    "query": "turn these notes about my jobs into a resume: Fabrikam 2020-2023 support lead, Contoso 2017-2020 analyst",
+    "should_trigger": false
+  },
+  {
+    "query": "what sections should a resume for a recent graduate include?",
+    "should_trigger": false
+  }
+]

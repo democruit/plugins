@@ -1,6 +1,6 @@
 ---
 name: cover-letter
-description: Writes or edits a cover letter in Democruit from the user's saved resume and a job description, or creates a blank letter to fill in. Use when the user asks for a cover letter, motivation letter or application letter, or wants to change, regenerate or retarget an existing one.
+description: Writes or edits a cover letter in Democruit from the user's saved resume and a job description, or creates a blank letter to fill in. Use when the user wants a cover letter created or changed in their Democruit account, or built from a saved resume.
 ---
 
 # Write or edit a cover letter

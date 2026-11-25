@@ -1,6 +1,6 @@
 ---
 name: website
-description: Creates and edits the content of a Democruit personal website, including building one from a saved resume, rewriting sections and switching the design. Use when the user wants a personal website, portfolio site or online resume page, or wants to change its text or template.
+description: Creates and edits the content of a Democruit personal website, including building one from a saved resume, rewriting sections and switching the design. Use when the user wants a personal website or portfolio built or changed in their Democruit account.
 ---
 
 # Personal website

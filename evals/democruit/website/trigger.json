@@ -1,0 +1,42 @@
+[
+  {
+    "query": "build a personal website in Democruit from my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "change the design template of my Democruit website",
+    "should_trigger": true
+  },
+  {
+    "query": "rewrite the about section of my Democruit portfolio site",
+    "should_trigger": true
+  },
+  {
+    "query": "update my Democruit website with my new project",
+    "should_trigger": true
+  },
+  {
+    "query": "create an online resume page in Democruit from my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "write the text for my portfolio website, here's my background",
+    "should_trigger": false
+  },
+  {
+    "query": "what should go on a personal website for a freelance designer?",
+    "should_trigger": false
+  },
+  {
+    "query": "write a short about me section for my site, notes below",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i describe my projects on my portfolio page?",
+    "should_trigger": false
+  },
+  {
+    "query": "draft a homepage headline and tagline for my personal site",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "query": "start interview practice in Democruit for my saved job",
+    "should_trigger": true
+  },
+  {
+    "query": "practice interview questions based on my saved Democruit resume",
+    "should_trigger": true
+  },
+  {
+    "query": "run a written mock interview in Democruit for this job description and save my answers",
+    "should_trigger": true
+  },
+  {
+    "query": "give me feedback on my interview answers in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "do a focused review round of my Democruit interview practice",
+    "should_trigger": true
+  },
+  {
+    "query": "ask me interview questions for a project manager role, i'll answer here in chat",
+    "should_trigger": false
+  },
+  {
+    "query": "how should i answer tell me about yourself?",
+    "should_trigger": false
+  },
+  {
+    "query": "help me prepare for a behavioral interview at Contoso",
+    "should_trigger": false
+  },
+  {
+    "query": "what questions will they ask in a data analyst interview?",
+    "should_trigger": false
+  },
+  {
+    "query": "give me feedback on this interview answer: [pasted answer]",
+    "should_trigger": false
+  }
+]

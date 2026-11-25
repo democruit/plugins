@@ -1,0 +1,42 @@
+[
+  {
+    "query": "research Fabrikam in Democruit before my interview",
+    "should_trigger": true
+  },
+  {
+    "query": "run Democruit company research on this employer and export the report as a PDF",
+    "should_trigger": true
+  },
+  {
+    "query": "create a saved research report in Democruit for this job posting",
+    "should_trigger": true
+  },
+  {
+    "query": "use Democruit to look into Contoso's hiring signals and red flags",
+    "should_trigger": true
+  },
+  {
+    "query": "continue the company research report I started in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "what should i know about Northwind before my interview?",
+    "should_trigger": false
+  },
+  {
+    "query": "is Tailspin a good company to work for?",
+    "should_trigger": false
+  },
+  {
+    "query": "look up this company and tell me about recent news and culture",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i research a company before applying?",
+    "should_trigger": false
+  },
+  {
+    "query": "give me talking points about this employer for my interview",
+    "should_trigger": false
+  }
+]

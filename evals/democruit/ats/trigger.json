@@ -1,0 +1,42 @@
+[
+  {
+    "query": "run an ATS check on my saved Democruit resume for this job",
+    "should_trigger": true
+  },
+  {
+    "query": "what is the ATS score of my resume in Democruit?",
+    "should_trigger": true
+  },
+  {
+    "query": "will my saved resume pass ATS for this posting? check it in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "scan my Democruit resume against this job description and fix what the report supports",
+    "should_trigger": true
+  },
+  {
+    "query": "give me a keyword match report for my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "will this resume pass ATS? here's the text",
+    "should_trigger": false
+  },
+  {
+    "query": "what keywords is my resume missing for this posting? both pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "is my resume ATS friendly? i'll paste it",
+    "should_trigger": false
+  },
+  {
+    "query": "compare my resume text to this job description and list missing keywords",
+    "should_trigger": false
+  },
+  {
+    "query": "what formatting makes a resume fail an applicant tracking system?",
+    "should_trigger": false
+  }
+]

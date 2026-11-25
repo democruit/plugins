@@ -1,6 +1,6 @@
 ---
 name: drafts
-description: Drafts career emails with Democruit for the user to review and send (follow-ups, thank-you notes, interview scheduling, offer negotiation, acceptance or decline, resignation, networking and referral requests). Use when the user wants help writing a job search message. Nothing is sent.
+description: Drafts career emails with Democruit for the user to review and send, grounded in their saved jobs, contacts and resume (follow-ups, thank-you notes, interview scheduling, offer negotiation, acceptance or decline, resignation, networking and referral requests). Use when the user wants an email drafted from a job saved in Democruit. Nothing is sent.
 ---
 
 # Draft career emails

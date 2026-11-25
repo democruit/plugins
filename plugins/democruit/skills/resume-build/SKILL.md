@@ -1,6 +1,6 @@
 ---
 name: resume-build
-description: Creates a new resume or CV in Democruit, either through guided questions or by importing an existing resume from pasted text or a file, and can add sections to a saved resume. Use when the user wants to make, start or write a resume or CV, or import, upload or convert an existing one into Democruit.
+description: Creates a new resume or CV saved in the user's Democruit account, through guided questions or by importing an existing resume from pasted text or a file, and can add sections to a saved resume. Use when the user wants the resume created, imported or stored in Democruit.
 ---
 
 # Build or import a resume

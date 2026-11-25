@@ -1,0 +1,42 @@
+[
+  {
+    "query": "write a cover letter in Democruit from my saved resume for this job",
+    "should_trigger": true
+  },
+  {
+    "query": "create a blank cover letter in my Democruit account",
+    "should_trigger": true
+  },
+  {
+    "query": "regenerate the cover letter I saved in Democruit for this new posting",
+    "should_trigger": true
+  },
+  {
+    "query": "edit my saved Democruit cover letter to sound warmer",
+    "should_trigger": true
+  },
+  {
+    "query": "make a motivation letter from my saved resume and this job description",
+    "should_trigger": true
+  },
+  {
+    "query": "write me a cover letter for this job, my background is pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "can you draft an application letter for a Fabrikam sales role? here is my experience",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i start a cover letter when i have no experience?",
+    "should_trigger": false
+  },
+  {
+    "query": "improve this cover letter draft: [pasted letter]",
+    "should_trigger": false
+  },
+  {
+    "query": "write a motivation letter for a university program, details below",
+    "should_trigger": false
+  }
+]

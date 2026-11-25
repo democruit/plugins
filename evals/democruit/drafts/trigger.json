@@ -1,0 +1,42 @@
+[
+  {
+    "query": "draft a follow-up email in Democruit for the job I saved",
+    "should_trigger": true
+  },
+  {
+    "query": "write a thank-you note for my interview using my Democruit job tracker",
+    "should_trigger": true
+  },
+  {
+    "query": "draft an offer negotiation email for the saved Tailspin job",
+    "should_trigger": true
+  },
+  {
+    "query": "use Democruit to write a referral request to the contact I saved",
+    "should_trigger": true
+  },
+  {
+    "query": "draft a resignation email in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "write a thank-you email after my interview, details are below",
+    "should_trigger": false
+  },
+  {
+    "query": "help me write a follow-up email, it's been two weeks since i applied to Northwind",
+    "should_trigger": false
+  },
+  {
+    "query": "how do i negotiate a salary offer by email? the offer is 70k, i want 80k",
+    "should_trigger": false
+  },
+  {
+    "query": "draft a polite email declining a job offer",
+    "should_trigger": false
+  },
+  {
+    "query": "write a networking email to a former colleague asking for a referral",
+    "should_trigger": false
+  }
+]

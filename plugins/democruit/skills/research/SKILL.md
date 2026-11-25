@@ -1,6 +1,6 @@
 ---
 name: research
-description: Researches a company with Democruit, covering company news, hiring signals, red flags and interview preparation with sources, and exports the report as a PDF. Use when the user wants to research or look into a company or employer, for example before an interview.
+description: Researches a company with Democruit, covering company news, hiring signals, red flags and interview preparation with sources, and exports the report as a PDF. Use when the user wants a company researched in Democruit, saved as a report they can export or reuse.
 ---
 
 # Research a company

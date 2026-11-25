@@ -1,6 +1,6 @@
 ---
 name: interview
-description: Runs written interview practice in Democruit (creates questions tailored to a saved job, resume or job description, asks them one at a time, records the user's own answers and returns feedback, then offers a focused review round). Use when the user wants to practice, rehearse or prepare answers for a job interview.
+description: Runs written interview practice in Democruit (creates questions tailored to a saved job, resume or job description, asks them one at a time, records the user's own answers and returns feedback, then offers a focused review round). Use when the user wants to practice interview answers in Democruit for a saved job or resume.
 ---
 
 # Interview practice

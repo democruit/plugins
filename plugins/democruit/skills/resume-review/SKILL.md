@@ -1,6 +1,6 @@
 ---
 name: resume-review
-description: Reviews a saved Democruit resume without changing it (a short factual overview of its strengths and how often the shared resume has been viewed). Use when the user asks to summarize, review or assess a resume, or asks about resume views or statistics.
+description: Reviews a saved Democruit resume without changing it (a short factual overview of its strengths and how often the shared resume has been viewed). Use when the user asks to summarize, review or assess a resume saved in Democruit, or asks about views or statistics of a Democruit resume.
 ---
 
 # Review a saved resume
