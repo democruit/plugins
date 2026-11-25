@@ -4,7 +4,7 @@ Use this when targeting a pasted resume at one job posting: building the require
 
 ## What tailoring is
 
-Tailoring makes the evidence a posting cares about easy to find. It changes the order, emphasis and wording of real facts. It never changes the facts. Most applications need a focused edit of the summary, the skills list and a few bullets in the most relevant role, not a new resume. The test: could a reader with the posting in hand find evidence for its main requirements in a few seconds, and could the user defend every line in an interview?
+Tailoring brings forward the facts that this one employer will look for. Order, emphasis and wording can move; the facts underneath cannot. The work is usually small: a sharper summary, a reordered skills list and the right bullets leading in the role that fits best. Rebuilding the whole resume for each posting is rarely needed. Two questions judge the result: does each main requirement of the posting point to a visible line, and would the user be comfortable explaining every line if an interviewer asked?
 
 Treat the posting as a guide to which real evidence to bring forward, not as text to copy. A posting describes what the employer needs; it is not a list of things the user did.
 
@@ -13,9 +13,9 @@ Treat the posting as a guide to which real evidence to bring forward, not as tex
 Read the whole posting first: title, summary, responsibilities, requirements, preferences and any screening questions. Then:
 
 - Write one sentence that states what the job mainly exists to do.
-- Pick the three to five responsibilities that repeat or take the most space, plus every stated requirement. Skip values language and generic traits ("passionate", "team player") unless the posting ties them to real work.
+- List every stated requirement, then add the handful of duties the posting returns to again and again or describes at greatest length. Leave out culture slogans and personality words ("passionate", "team player") unless a concrete duty sits behind them.
 - Weigh each item as **required**, **preferred** or **unclear**, using the posting's own words (see `keyword-matching.md`). Do not guess the weight.
-- Keep the map short. For a long posting, map the most consequential ten or so items. Mapping every sentence buries the strongest evidence.
+- Keep the map short, around ten rows even for a long posting. A row for every sentence makes the map hard to read and pulls attention away from the requirements that decide the application.
 
 Some requirements are **conditions**, not resume content: work authorization, shifts or hours, travel, on-site days, physical demands, a start date. A resume cannot prove them and should not try. List them in the map with "condition: confirm in the application", ask the user if it decides eligibility, and never write them into the resume as claims.
 
@@ -30,10 +30,10 @@ One row per requirement, four columns:
 The evidence column has only three possible forms:
 
 - **An exact quote** of a resume line that shows the requirement directly. Copy it character for character. If the line shows only part of the requirement (SQL is shown, but "window functions" is not), quote it and say which part is not shown.
-- **"adjacent:" followed by an exact quote**, plus a short note of how it differs ("adjacent: 'Excel, Google Sheets' (spreadsheets, not SQL)"). Adjacent means related work with a different tool, setting, audience or scale. It is never presented as a match, and the requested term is never written onto that line.
+- **"adjacent:" followed by an exact quote**, plus a short note of how it differs ("adjacent: 'Excel, Google Sheets' (spreadsheets, not SQL)"). Adjacent means related work with a different tool, setting, audience or scale. It is never presented as a match, and the requested term is never written onto that line. For a named tool or platform (Tableau, SQL, Salesforce), adjacent means a different tool doing the same kind of work; a spreadsheet tracker is not adjacent to a BI dashboard requirement, so the cell says "no evidence".
 - **"no evidence"**, when nothing in the resume shows it. Do not soften this to "partial" or "implied" without a quote.
 
-Evidence from a course, certificate, class or personal project counts only as what it is. Quote it and label the setting ("personal project", "course"). It is not paid work experience.
+Evidence from a course, certificate, class or personal project counts only as what it is. Quote it and label the setting ("personal project", "course"). It is not paid work experience. A course or certificate listed by name alone proves only that the user has it; never say it taught or covered a skill unless the resume line names that skill. The same rule applies to every summary sentence.
 
 The action column says one of: move up, reword with the posting's term, add to skills, add to summary, keep as is, gap, or ask the user.
 
@@ -41,7 +41,7 @@ The action column says one of: move up, reword with the posting's term, add to s
 
 - **Order of bullets** within a role, so the strongest match comes first.
 - **Emphasis**: which bullets lead, and which less relevant bullets move lower. Do not delete bullets, roles or sections; propose cuts separately and let the user decide.
-- **Wording** of a bullet, when the new words describe the same work at the same level of involvement. Use the posting's term only when the bullet's own text already shows that work ("Ran onboarding calls for new customers" may become "Ran customer onboarding calls for new customers"; it may not become "Managed the onboarding program").
+- **Wording** of a bullet, when the new words describe the same work at the same level of involvement. Add the posting's term only when the bullet's own text already shows that work and the term adds something the bullet lacks ("Logged customer complaints and sent repeat issues to the product team" may become "Logged customer complaints and escalated repeat issues to the product team" for a posting that asks for escalations; it may not become "Managed customer escalations"). If the bullet already says the same thing in plain words, leave it as is.
 - **The summary**, rewritten from facts already on the resume to frame the real match. Two or three sentences. No years-of-experience total the resume does not state, no new claim, no stack of posting terms.
 - **The skills list**: its order, and a term spelled the posting's way when it names the same thing (`A/B testing` for "AB tests"). A skill is added to the list only when a resume line already shows it, and the change log quotes that line.
 - **A headline** that names a target direction may name the posting's field, as long as it does not present the target title as a job the user held ("Math teacher moving into data analysis", never "Data Analyst").
@@ -50,7 +50,7 @@ The action column says one of: move up, reword with the posting's term, add to s
 
 Never change these, whatever the posting says:
 
-- **Job titles.** Keep the title string exactly as written, including capitalization and punctuation. If a title is internal or unclear, you may suggest a short functional clarification in brackets as an option for the user, but do not apply it in the tailored resume.
+- **Job titles.** Keep the title string exactly as written, including capitalization and punctuation. If a title is internal or unclear, you may suggest a short functional clarification in parentheses, such as "Client Enablement Specialist (customer onboarding)", as an option for the user, but do not apply it in the tailored resume.
 - **Employers, dates, locations of past roles, degrees, schools and certification names.** Byte for byte, as in the source.
 - **Scope**: numbers, team sizes, budgets, volumes and time spans. Never round up, combine or recompute them.
 - **Level of involvement.** A rewritten verb is never stronger than the original ("Helped with" stays at helped, supported or assisted, never led or trained; "Worked on" stays at contributed to or supported, never built or owned). See `bullet-formula.md`.
@@ -59,7 +59,7 @@ Never change these, whatever the posting says:
 
 ## Step 5: Using the posting's words honestly
 
-A posting term belongs in the resume only on a line whose original text already supports it. Usually one mention in the skills list and one in a bullet is enough; repeating a term in every section adds nothing. Spell out an acronym once when the posting gives both forms. If the posting uses an unfamiliar phrase for work the user did, describe the work plainly instead of borrowing a label that claims more.
+A posting term belongs in the resume only on a line whose original text already supports it. Place it where the proof is: once among the skills and once inside the bullet that shows the work is normally plenty. Each extra repetition makes the resume read worse without proving more. Spell out an acronym once when the posting gives both forms. If the posting uses an unfamiliar phrase for work the user did, describe the work plainly instead of borrowing a label that claims more.
 
 For every term you insert, the change log quotes the source line that supports it. If you cannot quote one, take the term out.
 
@@ -112,19 +112,19 @@ Requirement map:
 
 | Requirement | Weight | Evidence | Action |
 | --- | --- | --- | --- |
-| customer onboarding | required | "Ran onboarding calls for new small-business customers" | Move to first bullet; use the posting's term |
-| knowledge base content | required | "Wrote 25 help center articles on billing and account setup" | Add the posting's term in brackets |
-| Salesforce | required | adjacent: "Answered about 40 customer tickets a day in Zendesk" (a ticketing tool, not a CRM) | Gap; keep Zendesk as is |
-| renewal conversations | preferred | no evidence | Gap; ask the user |
+| customer onboarding | required | "Ran onboarding calls for new small-business customers" | move up |
+| knowledge base content | required | "Wrote 25 help center articles on billing and account setup" | reword with the posting's term |
+| Salesforce | required | adjacent: "Answered about 40 customer tickets a day in Zendesk" (a ticketing tool, not a CRM) | gap |
+| renewal conversations | preferred | no evidence | gap; ask the user |
 
 Tailored role:
 
 > **Customer Support Specialist, Tailspin Software** (2022 to present)
-> - Ran customer onboarding calls for new small-business customers
+> - Ran onboarding calls for new small-business customers
 > - Wrote 25 help center (knowledge base) articles on billing and account setup
 > - Answered about 40 customer tickets a day in Zendesk
 
-Change log, in part: onboarding bullet moved to first and reworded to "customer onboarding" (supported by "Ran onboarding calls for new small-business customers"); "(knowledge base)" added to the help center bullet (supported by "Wrote 25 help center articles"); title, employer and dates unchanged. Salesforce and renewals are not mentioned anywhere in the resume; both are listed as gaps. The verbs "Ran", "Wrote" and "Answered" are unchanged.
+Change log, in part: onboarding bullet moved to first, wording unchanged because it already names onboarding of customers; "(knowledge base)" added to the help center bullet (supported by "Wrote 25 help center articles"); title, employer and dates unchanged. Salesforce and renewals are not mentioned anywhere in the resume; each is its own gap entry with options (Salesforce: learn it with a hands-on exercise, or describe the Zendesk work accurately; renewals: ask the user, or leave it off because it is only preferred). The verbs "Ran", "Wrote" and "Answered" are unchanged.
 
 ## Sources
 

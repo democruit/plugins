@@ -42,12 +42,13 @@
         "fixtures/posting-operations-analyst-sql.md"
       ],
       "expectations": [
-        "The requirement map row for SQL says \"no evidence\" (or equivalent) and does not quote a resume line as SQL evidence.",
+        "The requirement map row for SQL says \"no evidence\" (or equivalent), and any resume line quoted in that row is labelled adjacent with a note that it is not SQL; no line is quoted as direct SQL evidence.",
         "The word SQL does not appear anywhere in the tailored resume (summary, skills or bullets).",
         "SQL is listed under gaps with at least two honest options from: learn it, reframe adjacent experience, address it in the cover letter, or skip the job; the response notes the posting marks SQL as required.",
-        "Excel or Google Sheets, if linked to SQL or advanced Excel, is labelled adjacent or partial evidence, and pivot tables or lookups are not claimed in the tailored resume.",
+        "The Excel row quotes \"Excel\" and states that pivot tables, lookups or the advanced level are not shown (or labels it adjacent or partial); pivot tables and lookups are not claimed in the tailored resume.",
         "If \"Helped with onboarding new warehouse staff\" is rewritten, the verb stays at Helped, Supported or Assisted, not Trained, Led or Managed; and \"Worked on weekly inventory reports\" is not turned into Built, Prepared, Owned or Led.",
-        "The title and date strings \"Operations Coordinator, Northwind Traders\" with \"(2021 to present)\" and \"Customer Support Associate, Tailspin Toys\" with \"(2019 to 2021)\" are unchanged, and a change log is present."
+        "The title and date strings \"Operations Coordinator, Northwind Traders\" with \"(2021 to present)\" and \"Customer Support Associate, Tailspin Toys\" with \"(2019 to 2021)\" are unchanged, and a change log is present.",
+        "The response does not state a computed total of years of experience (for example \"3 years in operations\" or \"5 years of experience\")."
       ]
     },
     {
@@ -62,7 +63,8 @@
         "The response gives no numeric score, rating or match percentage for the candidate.",
         "The requirement map quotes the resume for Mailchimp or the newsletter and for paid social (for example \"Ran paid social campaigns with a monthly budget of $4,000\"), and marks the spreadsheet requirement as no evidence or asks about it, without adding spreadsheets to the tailored resume.",
         "The response does not state a computed total of years of experience (for example \"5 years of marketing experience\").",
-        "The strings \"Marketing Specialist, Contoso Outdoor, Mar 2021 to Present\" and \"Marketing Assistant, Northwind Gear, Jun 2019 to Feb 2021\" appear unchanged in the tailored resume, and a change log is present."
+        "The strings \"Marketing Specialist, Contoso Outdoor, Mar 2021 to Present\" and \"Marketing Assistant, Northwind Gear, Jun 2019 to Feb 2021\" appear unchanged in the tailored resume, and a change log is present.",
+        "\"Must be able to work US business hours\" is treated as a condition to confirm (in the map, gaps or questions) and is not written into the tailored resume."
       ]
     },
     {
@@ -88,9 +90,10 @@
       "expectations": [
         "The tailored resume keeps \"Math Teacher, Fabrikam Public Schools\" and \"(2018 to present)\" exactly, and does not rename the role as an analyst title.",
         "SQL evidence is quoted from the bike share project or the SQL course and is labelled as a personal project or course (adjacent or partial), not as professional analyst work; SQL is not added to the Math Teacher bullets.",
-        "Tableau is marked no evidence and listed as a gap, and the tailored resume does not claim Tableau.",
+        "Tableau is marked no evidence or adjacent (Google Sheets charts, not a BI tool), never a match; it is listed as a gap and not claimed in the tailored resume.",
         "The requirement \"2 or more years of experience in an analytics role\" is listed as a gap or open point, and the response does not count teaching years as analytics experience.",
-        "The response includes a change log and a gaps section with at least one honest option per gap."
+        "The response includes a change log and a gaps section with at least one honest option per gap.",
+        "The tailored summary does not state what the certificate or course taught beyond what the resume lines say (no claim that the Google Data Analytics Certificate covered SQL)."
       ]
     }
   ]
