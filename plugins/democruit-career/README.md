@@ -27,6 +27,7 @@ Claude Code:
 | `resume-critique` | Gives an honest, quoted critique of a resume you paste, rating six categories and listing the fixes that matter most. |
 | `resume-tailor` | Tailors a resume you paste to one job posting, mapping each requirement to your real evidence and listing honest gaps. |
 | `resume-writer` | Writes a complete resume or CV from your facts, or rebuilds one you paste, with the right structure for your country and career stage. |
+| `website-copy` | Writes the text for a personal website or portfolio from your facts: hero line, about section, experience highlights, project write-ups and a contact line. Nothing is published. |
 
 ## No account needed
 

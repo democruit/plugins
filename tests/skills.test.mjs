@@ -22,7 +22,7 @@ const DEMOCRUIT_SKILLS = [
   'export',
 ];
 
-const CAREER_SKILLS = ['ats-review', 'bullet-rewriter', 'company-research', 'cover-letter-writer', 'email-drafter', 'interview-coach', 'jd-decoder', 'job-search-planner', 'linkedin-profile', 'resume-critique', 'resume-tailor', 'resume-writer'];
+const CAREER_SKILLS = ['ats-review', 'bullet-rewriter', 'company-research', 'cover-letter-writer', 'email-drafter', 'interview-coach', 'jd-decoder', 'job-search-planner', 'linkedin-profile', 'resume-critique', 'resume-tailor', 'resume-writer', 'website-copy'];
 
 // Every career skill hands saved-document work to the MCP plugin in its own words, outside the shared block.
 const HANDOFF = 'the `democruit` plugin';
@@ -58,6 +58,7 @@ const CAREER_PHRASES = {
   'resume-critique': ['strong', 'adequate', 'weak', 'quote', 'references/rubric.md', HANDOFF],
   'resume-tailor': ['requirement map', 'no evidence', 'change log', 'never change', 'references/tailoring-method.md', HANDOFF],
   'resume-writer': ['[metric]', 'career stage', 'references/regional-formats.md', 'references/sections.md', HANDOFF],
+  'website-copy': ['Nothing is published', 'hero', 'references/site-sections.md', HANDOFF],
 };
 
 const EXCLUDED_TOOLS = [

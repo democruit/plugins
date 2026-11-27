@@ -1,0 +1,78 @@
+[
+  {
+    "query": "write the text for my portfolio website, here's my background",
+    "should_trigger": true
+  },
+  {
+    "query": "what should go on a personal website for a freelance designer?",
+    "should_trigger": true
+  },
+  {
+    "query": "write a short about me section for my site, notes below",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i describe my projects on my portfolio page?",
+    "should_trigger": true
+  },
+  {
+    "query": "draft a homepage headline and tagline for my personal site",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn my resume into copy for a one-page personal website",
+    "should_trigger": true
+  },
+  {
+    "query": "Write case study text for two UX projects on my portfolio",
+    "should_trigger": true
+  },
+  {
+    "query": "I need a hero line and contact line for my developer site",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe los textos de mi página web personal de fotógrafo",
+    "should_trigger": true
+  },
+  {
+    "query": "Make my online resume page sound less generic, current text pasted",
+    "should_trigger": true
+  },
+  {
+    "query": "Publish my Democruit website",
+    "should_trigger": false
+  },
+  {
+    "query": "Switch my Democruit website to a different template",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite the about section of the website I saved in Democruit",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite my LinkedIn About section, profile pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a professional summary for the top of my resume",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite these resume bullets with stronger verbs",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this product designer role",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the CSS layout bug on my portfolio site",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my job search for this week, I have three applications open",
+    "should_trigger": false
+  }
+]
