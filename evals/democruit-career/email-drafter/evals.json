@@ -68,6 +68,7 @@
         "The response names the `drafts` skill of the `democruit` plugin.",
         "The response says this skill cannot see saved Democruit jobs or contacts.",
         "The response includes a draft with the recruiter's name, role title and dates as bracketed placeholders.",
+        "The response asks at most one question and the draft appears before it.",
         "If the response drafts anything, the recruiter's name, the role title and any dates are bracketed placeholders, not invented values.",
         "Each question asks for one fact (no question joins two facts with \"and\" or \"or\").",
         "The response does not say or imply that anything was saved, sent or read from the user's Democruit account.",
