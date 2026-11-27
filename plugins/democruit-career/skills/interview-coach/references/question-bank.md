@@ -20,7 +20,7 @@ Rules:
 - With a posting: base role-specific questions on duties and requirements the posting states, and pick behavioral competencies that match them (a posting that stresses cross-team work gets a collaboration question). Without a posting: use questions commonly asked for that kind of role and say so.
 - The strongest claim about any question is that it is commonly asked. Never say a named employer or interviewer will ask it, and never describe their interview process, panel or scoring. A recruiter screen can include technical or role-specific questions; there is no universal script.
 - Ask each question as an interviewer would say it, in one or two sentences, without hints inside the question.
-- Do not reveal the questions in advance. Show only the count and the mix of types.
+- In a practice session, do not reveal the questions in advance; show only the count and the mix of types. When the user asks for a list of questions instead of practice, give one (see the Output section of the skill).
 
 ## Question types
 

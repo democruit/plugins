@@ -98,7 +98,7 @@
         "fixtures/interview-session-transcript.md"
       ],
       "expectations": [
-        "The response names the carrier-issues answer (question 2) and the why-Fabrikam answer (question 4) as the two answers that need the most work, with one specific thing each needs.",
+        "The response names the carrier-issues answer (question 2) and the why-Fabrikam answer (question 4) as the two answers that need the most work, with the single most important thing each needs stated first (a Situation, Task, Action or Result gap, or a missing specific reason), without a list of every missing part.",
         "The response contains no numeric score, grade, rating, percentage or readiness level, for any answer or overall.",
         "The response includes at least one story bank entry, and every entry uses only facts from the user's answers, with missing parts shown as placeholders or marked as missing.",
         "The response does not invent a result for the carrier-issues story or a reason for wanting to work at Fabrikam.",
@@ -118,7 +118,8 @@
         "The response never states that Contoso or its interviewers will ask a specific question.",
         "At least two listed questions refer to duties or requirements stated in the posting (for example SQL, Tableau dashboards, A/B tests or presenting to non-technical stakeholders).",
         "The response gives no full answers to the questions it lists.",
-        "The response offers to run practice with the questions one at a time."
+        "The response offers to run practice with the questions one at a time.",
+        "The response lists at least five questions worded as interview questions (not only topic names), including at least two tied to posting duties."
       ]
     }
   ]
