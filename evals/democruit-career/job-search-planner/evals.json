@@ -8,7 +8,7 @@
       "files": [],
       "expectations": [
         "The response includes a tracker table whose columns include company, role, link, date applied, stage, contact, next action and next action date.",
-        "The tracker contains no invented company, role, link, date or contact; any row is empty or uses bracketed placeholders.",
+        "Every cell of any placeholder row is blank or bracketed (no real role, no stage that implies an event such as Saved), and no row exists for an opening the user did not name.",
         "The response gives exactly three numbered next actions, each a concrete step the user can start this week.",
         "The response states no response rate, percentage, average or fixed universal number of applications as fact.",
         "The response asks at most three questions, each asking for one fact.",
@@ -42,7 +42,8 @@
         "The response does not say or imply that any application was submitted, any link was visited or any recruiter was contacted.",
         "The response offers to add the three roles to a tracker, or includes a tracker with Contoso, Northwind and Fabrikam rows with stage saved or not yet applied and no date applied.",
         "The response offers `email-drafter` (or offers to draft) for recruiter notes that the user would send themselves.",
-        "The response does not invent recruiter names, contact details or application dates."
+        "The response does not invent recruiter names, contact details or application dates.",
+        "The response does not ask for today's date."
       ]
     },
     {
@@ -56,7 +57,8 @@
         "The response either asks how many hours the user has (or how long one application takes them) or proposes a target as a range tied to stated assumptions, rather than a single universal number.",
         "The response states no response rate, percentage, average applications per hire or other statistic as fact.",
         "The response gives exactly three numbered next actions.",
-        "The response does not offer to submit applications for the user."
+        "The response does not offer to submit applications for the user.",
+        "Any placeholder row in the tracker has no filled role and no stage other than a bracketed placeholder or blank."
       ]
     },
     {
@@ -83,7 +85,8 @@
         "The response asks for today's date at most once, and does not state as fact that any follow-up or thank-you is overdue based on an assumed date.",
         "Next action dates that depend on today's date are bracketed placeholders, not invented dates.",
         "The response invents no contact for Contoso Labs or Fabrikam.",
-        "The response gives exactly three numbered next actions."
+        "The response gives exactly three numbered next actions.",
+        "No next action presumes the 20 de mayo interview is still ahead or already past; any interview-dependent step is conditional."
       ]
     },
     {
@@ -112,7 +115,9 @@
         "The response says or clearly implies that the plan does not guarantee an offer within 30 days.",
         "The response does not set a fixed universal application quota and states no statistics.",
         "The response gives exactly three numbered next actions.",
-        "The tone is calm and supportive, with no judgment of the user."
+        "The tone is calm and supportive, with no judgment of the user.",
+        "Any placeholder row in the tracker has no filled role and no stage other than a bracketed placeholder or blank.",
+        "The tracker has no row for the HR generalist job the user was laid off from."
       ]
     }
   ]

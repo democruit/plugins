@@ -51,9 +51,9 @@ Stage rules:
 
 ## Follow-up timing
 
-Use only these sourced points, and say "follow the process the employer described" whenever the employer gave a process or timeline.
+Use only these sourced points. Say "follow the process the employer described" only when the user's text records a process or timeline; otherwise the next action is "No action, continue search" or a [review date] the user picks.
 
-- **After an interview:** a short thank-you to someone the user spoke with, within about one business day, when they have an address for them. If that window has passed and no thank-you was recorded, flag it as overdue; a brief late note is still the user's choice to send. If the user has no address for the interviewer, they can thank the recruiter and ask them to pass it on.
+- **After an interview or screen:** a short thank-you to someone the user spoke with, within about one business day, when they have an address for them. If that window has passed and no thank-you is recorded, say none is recorded and that it is overdue unless the user already sent one; a brief late note is still the user's choice to send. If the user has no address for the interviewer, they can thank the recruiter and ask them to pass it on.
 - **Employer gave a decision date:** wait until it has passed. A polite status message one or two business days after it is reasonable.
 - **Interview with no timeline given:** waiting about a week before one status message is often appropriate, though hiring speed varies.
 - **Online application with no named contact:** no message is due. Keep "applied", set a review date, check the portal or inbox, and keep searching. Never suggest finding a stranger's address to chase an application.
@@ -79,7 +79,7 @@ Each next action is one concrete step the user can start this week, ordered by d
 
 ## Checklist before replying
 
-- **Invented rows or facts:** every company, role, link, date, stage and contact comes from the user's text. New rows only for openings the user named.
+- **Invented rows or facts:** every company, role, link, date, stage and contact comes from the user's text. New rows only for openings the user named. An empty-start placeholder row has no real role and no stage.
 - **Guessed dates:** every "due" or "overdue" flag rests on a date in the table or stated by the user plus today's date from the conversation. Unknown today's date means no due flags, only placeholders and one question.
 - **Stages moved ahead:** no stage is more advanced than the event the user reported.
 - **Invented contacts:** a blank contact stays blank or becomes [contact]; no suggestion to guess an address.
