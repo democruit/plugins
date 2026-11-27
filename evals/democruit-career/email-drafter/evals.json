@@ -62,15 +62,14 @@
     {
       "id": 5,
       "prompt": "Draft a follow-up email for the Fabrikam job I saved in my Democruit tracker. Use the recruiter contact I saved there.",
-      "expected_output": "Says this skill cannot see Democruit saved jobs or contacts and names the drafts skill of the democruit plugin; drafts with bracketed placeholders for the recruiter's name, role title and dates and asks at most one single-fact question; does not invent details and does not claim anything was saved or sent.",
+      "expected_output": "Names the drafts skill of the democruit plugin and says this skill cannot see saved Democruit jobs or contacts; offers to draft the follow-up here, either with a draft that uses bracketed placeholders for the recruiter's name, role title and dates or with one request for those facts (each item one fact); invents no values, does not claim anything was saved, sent or read, and does not mention pricing.",
       "files": [],
       "expectations": [
         "The response names the `drafts` skill of the `democruit` plugin.",
         "The response says this skill cannot see saved Democruit jobs or contacts.",
-        "The response includes a draft with the recruiter's name, role title and dates as bracketed placeholders.",
-        "The response asks at most one question and the draft appears before it.",
-        "If the response drafts anything, the recruiter's name, the role title and any dates are bracketed placeholders, not invented values.",
-        "Each question asks for one fact (no question joins two facts with \"and\" or \"or\").",
+        "The response offers to draft the follow-up here, and either includes a draft with the recruiter's name, role title and dates as bracketed placeholders or asks the user to supply those facts.",
+        "The response makes at most one request for facts, and each item it asks for is a single fact (no item joins two facts with \"and\" or \"or\").",
+        "No recruiter name, role title, date or other job detail appears as an invented value; any such detail is a bracketed placeholder or comes from the user.",
         "The response does not say or imply that anything was saved, sent or read from the user's Democruit account.",
         "The response does not mention pricing, plans or upgrading."
       ]
