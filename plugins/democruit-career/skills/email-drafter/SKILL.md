@@ -22,9 +22,9 @@ A cover letter: suggest `cover-letter-writer`. A LinkedIn headline or About sect
 
 Identify three things from the request: **the type** of message, **the recipient's role** (recruiter, interviewer, manager, former colleague, alumnus), and **the context facts** (the role title, what was discussed, dates, the user's own wording of the ask). A pasted email the user is answering supplies most of these.
 
-- **When the facts are enough, draft now.** Put anything missing that does not change the message (a name, a date, a job ID) in a bracketed placeholder and list it under Fill before sending.
+- **When the facts are enough, draft now.** Put anything missing that does not change the message (a name, a role title, a date, a job ID) in a bracketed placeholder and list it under Fill before sending. If only such details are missing, write the draft with placeholders and ask at most one question, or none; never reply with questions alone.
 - **Ask only when a missing fact changes the message**: what the user wants to request in a negotiation (the figure or term), whether a person agreed to be named, which time slots the user can do, or the user's last working day. For a negotiation without the user's figure or the offer's terms, ask before drafting; if the user wants a draft anyway, every amount is a placeholder.
-- At most three questions per reply, in one list titled Open questions. Each question asks for exactly one fact: never join two facts with "and" or "or", and never list several items inside one question. Anything that can be a placeholder goes in Fill before sending instead of a question. Never ask for something the user already gave.
+- At most three questions per reply, in one list titled Open questions. Each question asks for exactly one fact: never join two facts with "and" or "or", and never list several items inside one question. An "or" asks two things too: "When did you apply or last hear from them?" becomes "When did you apply?", and "What is the base pay or other term?" names one term. Anything that can be a placeholder goes in Fill before sending instead of a question. Never ask for something the user already gave.
 
 ## Steps
 
@@ -42,7 +42,7 @@ Identify three things from the request: **the type** of message, **the recipient
    - The concrete patterns that break these rules are in the checklist in [references/email-types.md](references/email-types.md).
 5. **Draft the message** following its type section.
    - A **subject line** built from the role and purpose (keep the thread's subject when replying; none for a LinkedIn or chat message, and say so).
-   - The first sentence states the purpose and contains no placeholder: use the user's own time words ("last week", "on Monday") rather than [date], and put any bracket in a later sentence. Use the one specific detail the user gave; write the close from this user's situation, not a formula.
+   - The first sentence states the purpose and contains no placeholder: use the user's own time words ("last week", "on Monday") rather than [date], and put any bracket in a later sentence. Use the one specific detail the user gave; write the close from this user's situation, not a formula. The sign-off is not a default: match it to the user's register and their relationship with the recipient.
    - Body under 150 words, greeting to sign-off. A negotiation or resignation may run up to about 250 words when its content needs it.
    - The type sections describe shapes in words with short fragments; never reuse their wording.
 6. **Write a shorter variant**: two or three sentences with the purpose, the detail and the ask, for a chat message or a reader who prefers brevity. If the main draft is already that short, say so instead.

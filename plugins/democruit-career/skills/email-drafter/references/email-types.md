@@ -10,7 +10,7 @@ Each type below is described in words. A fragment, when there is one, is a few w
 - **Context the reader needs to place the user**: the exact role title, and the date or channel of the last contact when the user gave it. A recruiter may handle many roles.
 - **One specific detail** that makes the message belong to this person and this situation: something discussed, the user's real evidence, or the reason they chose this recipient. Remove any sentence that could be sent unchanged to another employer, except a greeting and thanks.
 - **An easy next step for the reader**: a narrow question, a choice between options the reader gave, or no question at all when the message only closes a loop.
-- **Close and sign-off**: a short thanks inside a sentence is enough. Sign with the user's name or [Your Name]. Add a phone number only if the user gave one.
+- **Close and sign-off**: a short thanks inside a sentence is enough. The sign-off matches the user's register and how well they know the recipient; it is chosen for this message, not a default. Sign with the user's name or [Your Name]. Add a phone number only if the user gave one.
 - **Tone**: polite, direct and calm. No apologies for writing, no flattery, no pressure.
 - **Length**: under 150 words for the body (greeting to sign-off). A negotiation or resignation may run longer, up to about 250 words, only when its content needs it. A LinkedIn connection note is shorter still; keep it to two or three sentences and tell the user the platform may limit its length.
 - **Shorter variant**: two or three sentences with the purpose, the one specific detail and the ask. Useful for a chat message, a connection note or a reader who prefers brevity.
