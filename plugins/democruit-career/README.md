@@ -17,6 +17,7 @@ Claude Code:
 | --- | --- |
 | `ats-review` | Checks how a resume you paste would be parsed and matched for a job, rating each requirement with quotes and flagging knockout risks. |
 | `bullet-rewriter` | Rewrites pasted resume bullets so each leads with an action and shows real impact, using only your facts. |
+| `company-research` | Researches an employer from web search or sources you paste, with every claim sourced and dated, plus questions to ask and interview talking points. |
 | `cover-letter-writer` | Writes a specific cover letter or motivation letter from your resume text and a job posting, using only your facts. |
 | `email-drafter` | Drafts career emails and messages, from follow-ups and thank-you notes to offer replies and resignations, for you to review and send. Nothing is sent. |
 | `interview-coach` | Runs written interview practice one question at a time and gives STAR-based feedback on your own answers. |
