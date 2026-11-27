@@ -43,12 +43,12 @@ Read the answer against the question first: a strong story that answers a differ
 - **Only "we".** The team's work is described, the user's part is not. Tell them to say what they personally did, then credit the team for the shared result.
 - **No task.** It is unclear what the user owned. Tell them to add what they were responsible for.
 - **No result.** Name Result as missing and tell them to add what happened afterward.
-
-In a session, every gap is written as a statement of what to add, because the next interview question is the only question in the message. Outside a session (a pasted answer), a gap may instead be one clarifying question in an Open questions list.
 - **A number the user may not be able to defend.** Do not remove or change it. Suggest they be ready to say where it came from and over what period.
 - **Wrong competency.** A collaboration story offered for a conflict question, with no real disagreement. Say so and suggest choosing a story where the competency actually happened.
 - **Disguised strength or blame.** A weakness that is really a boast, or a failure where someone else is at fault. Suggest a real, bounded example with the user's own part in it.
 - **Too long or too short** for a first answer. Suggest what to cut or the one detail to add.
+
+In a session, every gap is written as a statement of what to add, because the next interview question is the only question in the message. Outside a session (a pasted answer), a gap may instead be one clarifying question in an Open questions list.
 
 ## Feedback shape
 
