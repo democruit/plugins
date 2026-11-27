@@ -22,6 +22,7 @@ Claude Code:
 | `email-drafter` | Drafts career emails and messages, from follow-ups and thank-you notes to offer replies and resignations, for you to review and send. Nothing is sent. |
 | `interview-coach` | Runs written interview practice one question at a time and gives STAR-based feedback on your own answers. |
 | `jd-decoder` | Decodes a pasted job posting into must-haves, nice-to-haves, likely ATS keywords, unclear points and questions to ask. |
+| `job-search-planner` | Plans your job search week by week: a realistic application target, a simple tracker table you keep, follow-ups and thank-you notes that are due, and your next three actions. |
 | `linkedin-profile` | Writes or rewrites a LinkedIn headline, About section and experience entries from your facts. Nothing is posted. |
 | `resume-critique` | Gives an honest, quoted critique of a resume you paste, rating six categories and listing the fixes that matter most. |
 | `resume-tailor` | Tailors a resume you paste to one job posting, mapping each requirement to your real evidence and listing honest gaps. |

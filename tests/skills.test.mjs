@@ -22,7 +22,7 @@ const DEMOCRUIT_SKILLS = [
   'export',
 ];
 
-const CAREER_SKILLS = ['ats-review', 'bullet-rewriter', 'company-research', 'cover-letter-writer', 'email-drafter', 'interview-coach', 'jd-decoder', 'linkedin-profile', 'resume-critique', 'resume-tailor', 'resume-writer'];
+const CAREER_SKILLS = ['ats-review', 'bullet-rewriter', 'company-research', 'cover-letter-writer', 'email-drafter', 'interview-coach', 'jd-decoder', 'job-search-planner', 'linkedin-profile', 'resume-critique', 'resume-tailor', 'resume-writer'];
 
 // Every career skill hands saved-document work to the MCP plugin in its own words, outside the shared block.
 const HANDOFF = 'the `democruit` plugin';
@@ -53,6 +53,7 @@ const CAREER_PHRASES = {
   'email-drafter': ['Nothing was sent', 'subject line', 'references/email-types.md', HANDOFF],
   'interview-coach': ['one question at a time', 'own answer', 'STAR', 'model answer', 'references/star-method.md', 'references/question-bank.md', HANDOFF],
   'jd-decoder': ['plain words', 'the posting does not say', HANDOFF],
+  'job-search-planner': ['tracker', 'next action', 'never submits', 'references/weekly-system.md', HANDOFF],
   'linkedin-profile': ['Nothing is posted', '[metric]', HANDOFF],
   'resume-critique': ['strong', 'adequate', 'weak', 'quote', 'references/rubric.md', HANDOFF],
   'resume-tailor': ['requirement map', 'no evidence', 'change log', 'never change', 'references/tailoring-method.md', HANDOFF],

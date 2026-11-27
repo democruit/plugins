@@ -1,0 +1,82 @@
+[
+  {
+    "query": "What should I do next in my job search this week?",
+    "should_trigger": true
+  },
+  {
+    "query": "Make me a job application tracker I can paste into a spreadsheet",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of my applications need a follow-up? Tracker pasted below",
+    "should_trigger": true
+  },
+  {
+    "query": "How many jobs should I apply to per week while working full-time?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan my job search for this week, I have three applications open",
+    "should_trigger": true
+  },
+  {
+    "query": "I had an interview on Monday, did I miss the window for a thank-you note? Here's my list",
+    "should_trigger": true
+  },
+  {
+    "query": "I got laid off yesterday, give me a 30-day job search plan",
+    "should_trigger": true
+  },
+  {
+    "query": "I want to send 50 applications a day, build a plan around it",
+    "should_trigger": true
+  },
+  {
+    "query": "Organiza mi búsqueda de empleo de esta semana, te pego mi lista de candidaturas",
+    "should_trigger": true
+  },
+  {
+    "query": "Review my job hunt spreadsheet and give me my next three actions",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the jobs in my Democruit tracker and tell me what to do next",
+    "should_trigger": false
+  },
+  {
+    "query": "Log this Northwind job as applied in my Democruit tracker",
+    "should_trigger": false
+  },
+  {
+    "query": "Move my saved Contoso job to the interview stage in Democruit",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a thank-you email to the Contoso recruiter after my interview",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a follow-up email to Marcus at Northwind about my application",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this job posting actually require? Pasting it below",
+    "should_trigger": false
+  },
+  {
+    "query": "Research Fabrikam before my interview next week",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me a mock interview for a project coordinator role",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my resume to this operations job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite these resume bullets so they show impact",
+    "should_trigger": false
+  }
+]
