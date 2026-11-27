@@ -69,12 +69,12 @@ Match the voice to how the user's field talks about work. These are tendencies t
 
 ## Before the user publishes
 
-Tell the user, briefly, to check these themselves before the site goes live:
+What the user should check before going live, as topics only. Pick the ones that apply to this user, name their specific items (a named employer's permission, a link they still owe, a figure to confirm) and say it in one or two sentences of your own.
 
-- Every placeholder is filled with a true value or removed.
-- Links open without a login, and shared samples are permitted.
-- Headings describe the content, text reads well on a phone, and images have short alternative text.
-- Dates, titles and contributions match the resume they send.
+- placeholders filled or removed
+- links public, samples permitted
+- phone reading, image text
+- titles and dates match the resume
 
 ## Checklist before replying
 
