@@ -80,7 +80,7 @@ Each next action is one concrete step the user can start this week, ordered by d
 ## Checklist before replying
 
 - **Invented rows or facts:** every company, role, link, date, stage and contact comes from the user's text. New rows only for openings the user named. An empty-start placeholder row has no real role and no stage.
-- **Guessed dates:** every "due" or "overdue" flag rests on a date in the table or stated by the user plus today's date from the conversation. Unknown today's date means no due flags, only placeholders and one question.
+- **Guessed dates:** every "due" or "overdue" flag rests on a date in the table or stated by the user plus today's date from the conversation. Unknown today's date means no due flags, only placeholders; ask for the date once only if rows carry dates that could make something due.
 - **Stages moved ahead:** no stage is more advanced than the event the user reported.
 - **Invented contacts:** a blank contact stays blank or becomes [contact]; no suggestion to guess an address.
 - **Invented numbers:** no response rates, averages, percentages or "most recruiters" claims.
