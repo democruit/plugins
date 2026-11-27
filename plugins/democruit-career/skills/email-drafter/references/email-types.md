@@ -46,7 +46,7 @@ Each type below is described in words. A fragment, when there is one, is a few w
 ## Status check after an interview
 
 - **Purpose**: ask whether the decision timeline has changed.
-- **Timing**: if the employer gave a decision date, wait until it has passed; a short note a business day or two later is reasonable. With no timeline given, waiting about a week is often appropriate, though hiring speed varies. One follow-up is usually enough.
+- **Timing**: if the employer gave a decision date, wait until it has passed; a short note a business day or two later is reasonable. With no timeline given, roughly a week is a common wait before writing, and some employers move faster or slower. One follow-up is usually enough.
 - **Structure**: thanks for the interview on the date the user gave; the timeline the user says they were given, in their words; one question; interest in a sentence.
 - **Subject line**: the role title and that it is a follow-up.
 - **Avoid**: guessing why there is no reply, guilt ("I have not heard anything"), daily reminders, a fake competing offer.
@@ -59,7 +59,7 @@ Each type below is described in words. A fragment, when there is one, is a few w
 - **Structure**: thanks; the option or options the user chose, copied exactly from the employer's message (date, time, time zone, format); anything the user needs that they told you (an accessibility need, a phone instead of video); a confirmation of the next step only if the employer described it. For a reschedule: the original time, a brief reason only if the user wants one, and the new times the user said they can do.
 - **Subject line**: keep the recruiter's thread subject when replying; otherwise the role and "interview time".
 - **Avoid**: offering times the user did not confirm, changing the time zone, accepting anything other than the meeting (salary, start date, terms), apologizing at length.
-- Fragment: "Thursday, March 12, 09:30 Central works for me."
+- Fragment: "The Monday slot, April 6 at 15:00 Pacific, suits me best."
 
 ## Recruiter outreach
 
@@ -68,7 +68,7 @@ Each type below is described in words. A fragment, when there is one, is a few w
 - **Structure** (four parts): context (the role, team or public post that prompted the note); fit (one or two true facts from the user's work); action already taken (that they applied, if they did); one small, easy question or an offer to send a short summary. When the user is unsure the recruiter handles the role, say so plainly.
 - **Subject line**: email only: the role title and the reason in a few words. No subject on LinkedIn.
 - **Avoid**: asking for a job outright, a full resume retelling, asking "am I a fit?", claiming a mutual connection without consent, a second message on another platform when the first went unanswered.
-- Fragment: "...I may have the wrong contact for this search..."
+- Fragment: "...if another recruiter covers this team, could you point me to them?"
 
 ## Networking outreach
 

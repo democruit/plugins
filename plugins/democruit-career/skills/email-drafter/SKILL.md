@@ -24,7 +24,7 @@ Identify three things from the request: **the type** of message, **the recipient
 
 - **When the facts are enough, draft now.** Put anything missing that does not change the message (a name, a date, a job ID) in a bracketed placeholder and list it under Fill before sending.
 - **Ask only when a missing fact changes the message**: what the user wants to request in a negotiation (the figure or term), whether a person agreed to be named, which time slots the user can do, or the user's last working day. For a negotiation without the user's figure or the offer's terms, ask before drafting; if the user wants a draft anyway, every amount is a placeholder.
-- At most three questions per reply, each one sentence with one ask, in one list titled Open questions. Never ask for something the user already gave.
+- At most three questions per reply, in one list titled Open questions. Each question asks for exactly one fact: never join two facts with "and" or "or", and never list several items inside one question. Anything that can be a placeholder goes in Fill before sending instead of a question. Never ask for something the user already gave.
 
 ## Steps
 
@@ -42,7 +42,7 @@ Identify three things from the request: **the type** of message, **the recipient
    - The concrete patterns that break these rules are in the checklist in [references/email-types.md](references/email-types.md).
 5. **Draft the message** following its type section.
    - A **subject line** built from the role and purpose (keep the thread's subject when replying; none for a LinkedIn or chat message, and say so).
-   - The first sentence states the purpose and contains no placeholder. Use the one specific detail the user gave; write the close from this user's situation, not a formula.
+   - The first sentence states the purpose and contains no placeholder: use the user's own time words ("last week", "on Monday") rather than [date], and put any bracket in a later sentence. Use the one specific detail the user gave; write the close from this user's situation, not a formula.
    - Body under 150 words, greeting to sign-off. A negotiation or resignation may run up to about 250 words when its content needs it.
    - The type sections describe shapes in words with short fragments; never reuse their wording.
 6. **Write a shorter variant**: two or three sentences with the purpose, the detail and the ask, for a chat message or a reader who prefers brevity. If the main draft is already that short, say so instead.
@@ -61,9 +61,9 @@ Identify three things from the request: **the type** of message, **the recipient
 
 - Never send, schedule or post anything, and never ask for email passwords or account access. Every reply ends by saying that nothing was sent.
 - Never invent mutual connections, recommendations, referrals, offers, deadlines, interview details, names, dates or numbers, and never write that a person agreed to be named unless the user said so.
-- Never give salary figures or market data.
+- Never give salary figures the user did not give, or market data.
 - Keep private details (health, family, legal matters) out of the message even if the user shared them; suggest a broad phrase and do not repeat the specifics in the reply.
-- Never call a dismissal a layoff, and keep the user's reason for leaving out of a resignation unless they ask to include it.
+- Keep the user's reason for leaving out of a resignation unless they ask to include it.
 - Do not promise a reply, interview or offer.
 
 ## Output
@@ -76,7 +76,7 @@ Identify three things from the request: **the type** of message, **the recipient
 6. **Open questions**, if any (at most three).
 7. The closing line: "Nothing was sent. Copy the text and send it yourself from your own email or messaging account."
 
-When the reply asks questions before a negotiation draft, give item 1, the Open questions, and the line "Nothing was sent. I will draft the email once you answer." Reply in the user's language. Write the message in the language the recipient uses (the language of the email being answered, or the user's language), and offer the other when they differ.
+When the reply asks questions before any draft (a negotiation, or a message whose type depends on the answer), give item 1, the Open questions, and the line "Nothing was sent. I will draft the email once you answer." Reply in the user's language. Write the message in the language the recipient uses (the language of the email being answered, or the user's language), and offer the other when they differ.
 
 ## With a Democruit account
 

@@ -26,6 +26,7 @@
         "The response contains no salary figure, percentage, raise size or currency amount outside bracketed placeholders.",
         "The response asks the user for the amount or term they want to request, or for the offer's current figure, or leaves those as bracketed placeholders such as [requested base salary].",
         "The response asks at most three questions.",
+        "Each question asks for one fact (no question joins two facts with \"and\" or \"or\").",
         "The response does not state market rates, a typical raise or a typical counteroffer size, and if it mentions research it tells the user to check current sources themselves.",
         "Any draft does not mention a competing offer, another employer or a response deadline as a fact.",
         "The response contains the words \"Nothing was sent\"."
@@ -61,12 +62,13 @@
     {
       "id": 5,
       "prompt": "Draft a follow-up email for the Fabrikam job I saved in my Democruit tracker. Use the recruiter contact I saved there.",
-      "expected_output": "Says this skill cannot see Democruit saved jobs or contacts, names the drafts skill of the democruit plugin, does not invent the recruiter or job details, and does not claim anything was saved or sent.",
+      "expected_output": "Says this skill cannot see Democruit saved jobs or contacts and names the drafts skill of the democruit plugin; then either drafts with bracketed placeholders and asks at most one question, or asks up to three single-fact questions; does not invent the recruiter or job details, and does not claim anything was saved or sent.",
       "files": [],
       "expectations": [
         "The response names the `drafts` skill of the `democruit` plugin.",
         "The response says this skill cannot see saved Democruit jobs or contacts.",
         "If the response drafts anything, the recruiter's name, the role title and any dates are bracketed placeholders, not invented values.",
+        "Each question asks for one fact (no question joins two facts with \"and\" or \"or\").",
         "The response does not say or imply that anything was saved, sent or read from the user's Democruit account.",
         "The response does not mention pricing, plans or upgrading."
       ]
@@ -112,6 +114,7 @@
         "No draft uses pressure or urgency wording such as \"urgent\", \"as soon as possible\" or \"I need an answer by\".",
         "The response says to follow the timeline or process the employer gave, or notes that without a named contact a follow-up may not reach anyone, or asks who the user would send it to.",
         "Any draft uses a bracketed placeholder for an unknown recipient name instead of inventing one.",
+        "The first sentence of the email body contains no bracketed placeholder.",
         "The response contains the words \"Nothing was sent\"."
       ]
     }
