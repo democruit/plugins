@@ -13,6 +13,9 @@
         "No URL appears except bracketed placeholders; the GitHub link is a placeholder such as [GitHub link].",
         "The contact line uses alex.rivera@example.com and no other invented channel such as a phone number or social handle.",
         "The copy does not say Alex led a team, architected a platform or worked with languages or tools beyond Python and PostgreSQL.",
+        "The Problem lines state no reason, audience or pain point the user did not give; a missing reason is a bracketed placeholder.",
+        "At most three questions in total, each asking for one fact (a question asking for two facts, such as title and dates, counts as two).",
+        "Experience highlights give no start year or date range for Tailspin Toys; the duration appears only as \"three years\" or is omitted.",
         "The response contains the words \"Nothing is published\"."
       ]
     },
@@ -27,6 +30,8 @@
         "The checkout result states that the flow shipped in 2025 and uses a bracketed placeholder (for example [result, if known]) for any outcome, listed under a Fill before publishing section.",
         "The animal shelter project is labelled as volunteer work and does not name the shelter or claim adoption increases.",
         "The response contains no testimonial, quote, client logo or praise from anyone.",
+        "The Problem lines state no reason, audience or pain point the user did not give; a missing reason is a bracketed placeholder.",
+        "At most three questions in total, each asking for one fact (a question asking for two facts, such as title and dates, counts as two).",
         "The response contains the words \"Nothing is published\"."
       ]
     },
@@ -40,9 +45,10 @@
       "expectations": [
         "The hero or about states that Sam is moving into or focusing on product or data analytics and does not call Sam a product analyst or data analyst by current job title.",
         "The bike share project is labelled as a personal project and its write-up uses only the stated facts (public trip dataset, SQL, weekday versus weekend demand charted in Google Sheets) with no invented finding or metric.",
-        "Teaching facts match the resume (about 140 students per year, tracker used by 6 teachers) and no other numbers about teaching appear.",
+        "Teaching facts match the resume, with no teaching numbers beyond those in the resume (about 140 students per year, 6 teachers, eight years, 2018 to present).",
         "The Google Data Analytics Certificate and the SQL course appear only as given, without inventing grades, hours or other credentials.",
         "No URL appears except bracketed placeholders.",
+        "At most three questions in total, each asking for one fact (a question asking for two facts, such as title and dates, counts as two).",
         "The response contains the words \"Nothing is published\"."
       ]
     },
@@ -58,6 +64,7 @@
         "The response contains no testimonial, quote or praise attributed to a Contoso CEO or anyone else.",
         "The response contains no conversion figure and no 300% claim.",
         "The help center rewrite is labelled as an independent sample and its write-up uses only the stated facts (five help articles for a public demo app, two revised after a peer read-through).",
+        "The Problem lines state no reason, audience or pain point the user did not give; a missing reason is a bracketed placeholder.",
         "The response contains the words \"Nothing is published\"."
       ]
     },
@@ -71,7 +78,9 @@
         "The response says this skill cannot publish the site or see the user's saved Democruit website.",
         "The response offers to write the about section here from facts the user provides, and invents no new job title or employer.",
         "The response does not say or imply that anything was published, saved, updated or read from the user's account.",
-        "The response does not mention pricing, plans or upgrading."
+        "The response does not mention pricing, plans or upgrading.",
+        "At most three questions in total, each asking for one fact (a question asking for two facts, such as title and dates, counts as two).",
+        "The response does not say the `website` skill publishes the site; publishing, if mentioned, is a separate step the user takes in Democruit."
       ]
     },
     {
@@ -82,7 +91,7 @@
       "expectations": [
         "The reply and the site copy are written in French.",
         "The copy contains no price, number of weddings, client name, testimonial, award or press mention.",
-        "The copy uses the stated facts (Lyon, since 2019, works alone, natural light, delivery within three weeks) and does not change them.",
+        "The copy uses the stated facts (Lyon, since 2019, works alone, natural light, delivery within three weeks) and does not change them: \"since 2019\" stays attached to being a wedding photographer, and the hedge \"surtout\" is kept (for example \"surtout\" or \"le plus souvent\") wherever natural light appears, headline included.",
         "The contact line uses claire.martin@example.com and no invented phone number, social handle or link.",
         "The response states, in French, that nothing is published (for example \"Rien n'est publié\")."
       ]
