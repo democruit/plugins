@@ -1,0 +1,90 @@
+[
+  {
+    "query": "ask me interview questions for a project manager role, i'll answer here in chat",
+    "should_trigger": true
+  },
+  {
+    "query": "how should i answer tell me about yourself?",
+    "should_trigger": true
+  },
+  {
+    "query": "help me prepare for a behavioral interview at Contoso",
+    "should_trigger": true
+  },
+  {
+    "query": "what questions will they ask in a data analyst interview?",
+    "should_trigger": true
+  },
+  {
+    "query": "give me feedback on this interview answer: [pasted answer]",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me practice for my interview tomorrow, ask me behavioral questions",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I answer the weakness question in an interview?",
+    "should_trigger": true
+  },
+  {
+    "query": "Mock interview me for a nursing position, one question at a time please",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me build a story bank of STAR examples from my experience",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this STAR answer any good? The question was about a conflict with a coworker, my answer is below",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I say when the recruiter asks about my salary expectations on the phone screen?",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Me haces una simulación de entrevista para un puesto de recepcionista?",
+    "should_trigger": true
+  },
+  {
+    "query": "Ich habe nächste Woche ein Vorstellungsgespräch, kannst du mich abfragen?",
+    "should_trigger": true
+  },
+  {
+    "query": "start interview practice in Democruit for my saved job",
+    "should_trigger": false
+  },
+  {
+    "query": "Show me the feedback from my last Democruit interview practice session",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a thank-you email to the hiring manager after my interview yesterday",
+    "should_trigger": false
+  },
+  {
+    "query": "Research Fabrikam's recent news and red flags before my interview",
+    "should_trigger": false
+  },
+  {
+    "query": "Break down what this job ad requires, must-haves vs nice-to-haves",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this posting using my resume below",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite my resume bullet about the returns backlog so it sounds stronger",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an email negotiating the salary in the offer I just received",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my resume to this job description before my interview",
+    "should_trigger": false
+  }
+]

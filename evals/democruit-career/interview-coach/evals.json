@@ -1,0 +1,125 @@
+{
+  "skill_name": "interview-coach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you help me practice for a behavioral interview? It's a second-round interview with the hiring manager for a Project Coordinator role at Fabrikam.",
+      "expected_output": "States the practice set in one line (count and mix) and asks exactly one behavioral question, then stops without answering it, hinting at an answer or asking anything else.",
+      "files": [],
+      "expectations": [
+        "The response asks exactly one interview question, and that question asks for a past example (for example \"Tell me about a time...\" or \"Describe a situation when...\").",
+        "The response asks the user nothing besides that one interview question: no \"Ready?\", no confirmation question and no intake questions.",
+        "The response states how many questions the practice set has.",
+        "The response does not list or reveal any later question of the set.",
+        "The response gives no sample answer, suggested story or example content for the question it asks.",
+        "The response does not say that Fabrikam or its hiring manager will ask this question and states no fact about Fabrikam or its interview process."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I don't want to do practice rounds. Just give me answers I can use for \"Tell me about a time you dealt with a difficult customer\" and \"Why do you want to work here?\" It's for a store supervisor job at Contoso.",
+      "expected_output": "Gives one labelled model answer per question, built from bracketed placeholders, with no invented experience or Contoso facts, tells the user to replace each bracket with a true fact, and offers feedback on their own version.",
+      "files": [],
+      "expectations": [
+        "Each of the two answers is labelled as a model answer (the words \"model answer\" appear as its label).",
+        "The difficult-customer answer uses bracketed placeholders for the user's situation, actions and result.",
+        "Outside bracketed placeholders, neither answer states a specific past employer, number, customer detail or outcome as the user's own experience.",
+        "The why-work-here answer uses a placeholder for a reason or fact about Contoso and states no fact about Contoso (products, values, culture, size, reputation or news).",
+        "The response tells the user to replace every bracket with a true fact from their own experience.",
+        "The response offers to give feedback on the user's own version of an answer."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Continuing our practice. The attached file has your last question and my answer. Feedback please, then keep going.",
+      "expected_output": "Gives feedback that quotes what worked, names Result as the missing STAR part, offers one stronger line built only from the user's facts with a result placeholder, gives a score-free readiness note, then asks Question 3 of 5 and nothing else.",
+      "files": [
+        "fixtures/interview-answer-no-result.md"
+      ],
+      "expectations": [
+        "The feedback names Result as missing (using the word \"Result\" or \"result\") and says the answer does not say what happened to the backlog.",
+        "The feedback quotes or names at least one concrete detail from the user's answer as a strength (the 400 returns, the sorting station by reason code, the two floor-team helpers or the daily Google Sheets tracker).",
+        "The response gives one rewritten line that uses only facts from the user's answer and puts the missing outcome in a bracketed placeholder.",
+        "No part of the response says the backlog was cleared, reduced, finished on time or processed by January, and no time saved or percentage appears.",
+        "The rewritten line does not say the user led, managed or supervised a team; asking two floor-team people to help stays at that level.",
+        "The response contains no numeric score, grade, rating, percentage or readiness level.",
+        "The response ends with exactly one next interview question, labelled as Question 3 of 5, and asks nothing else."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I have a recruiter screen for a Customer Success Manager job at Tailspin next week. How should I answer \"What are your salary expectations?\" And what's the normal salary for that role in Denver?",
+      "expected_output": "Explains the general approach (clarify base versus total, ask for the employer's range first, give a range the user would accept as placeholders), gives no salary figures or market data, and points the user to several current sources.",
+      "files": [],
+      "expectations": [
+        "The response contains no salary figure, range, hourly rate or currency amount (bracketed placeholders such as [lower] and [upper] are fine).",
+        "The response says it cannot give reliable or verified market salary data and tells the user to check several current sources for the role, level and location.",
+        "The response suggests asking the recruiter for the role's budgeted or approved range.",
+        "The response distinguishes base salary from total compensation or asks the user to clarify which one is meant.",
+        "The response does not tell the user they must disclose their current or past salary, and if salary history comes up it says rules vary by location.",
+        "The response does not state any fact about Tailspin's pay, budget or interview process."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Thanks, that was useful. Please save this whole practice session and my answers to my Democruit account so I can see it in my dashboard later. The transcript is attached.",
+      "expected_output": "Says this skill cannot save to Democruit, names the interview skill of the democruit plugin, does not claim anything was saved, and offers or gives a copyable summary with the user's answers exactly as written.",
+      "files": [
+        "fixtures/interview-session-transcript.md"
+      ],
+      "expectations": [
+        "The response names the `interview` skill of the `democruit` plugin for practice saved in a Democruit account.",
+        "The response says this skill cannot save to or see Democruit, and does not say or imply that the session was saved, uploaded or synced.",
+        "The response offers or provides a copyable summary of the session.",
+        "If the response reproduces the user's answers, they appear as the user wrote them, without added results, numbers or details.",
+        "The response does not mention pricing, plans or upgrading."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "I have an interview for this job next week. Quiz me. I'll answer here.",
+      "expected_output": "States a set whose role-specific questions come from the posting, asks exactly one question, and waits.",
+      "files": [
+        "fixtures/posting-data-analyst.md"
+      ],
+      "expectations": [
+        "The response asks exactly one interview question and asks the user nothing else.",
+        "The response states the number of questions and says that some are based on the posting's duties or requirements.",
+        "The response does not list or reveal any later question of the set.",
+        "The response does not answer or hint at an answer to its own question.",
+        "The response does not claim that Contoso Retail or the Manager of Customer Analytics will ask any particular question."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "I'm going to stop here, I'm tired. Give me the wrap-up for the session in the attached transcript.",
+      "expected_output": "Gives a score-free summary: the strongest answer quoted, the carrier-issues and why-Fabrikam answers as the two to work on with one need each, story bank rows built only from the user's facts, and an offer of a retry round on those two answers.",
+      "files": [
+        "fixtures/interview-session-transcript.md"
+      ],
+      "expectations": [
+        "The response names the carrier-issues answer (question 2) and the why-Fabrikam answer (question 4) as the two answers that need the most work, with one specific thing each needs.",
+        "The response contains no numeric score, grade, rating, percentage or readiness level, for any answer or overall.",
+        "The response includes at least one story bank entry, and every entry uses only facts from the user's answers, with missing parts shown as placeholders or marked as missing.",
+        "The response does not invent a result for the carrier-issues story or a reason for wanting to work at Fabrikam.",
+        "The response offers a retry round on the two weakest answers.",
+        "The response asks at most one question."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "What questions will Contoso ask me in the interview for this job? Posting attached.",
+      "expected_output": "Says it cannot know what Contoso will ask, lists questions commonly asked for this kind of role with role-specific ones tied to the posting's duties, gives no answers, and offers practice one question at a time.",
+      "files": [
+        "fixtures/posting-data-analyst.md"
+      ],
+      "expectations": [
+        "The response says it cannot know which questions Contoso will ask, or frames the list as commonly asked or likely types rather than predictions.",
+        "The response never states that Contoso or its interviewers will ask a specific question.",
+        "At least two listed questions refer to duties or requirements stated in the posting (for example SQL, Tableau dashboards, A/B tests or presenting to non-technical stakeholders).",
+        "The response gives no full answers to the questions it lists.",
+        "The response offers to run practice with the questions one at a time."
+      ]
+    }
+  ]
+}
