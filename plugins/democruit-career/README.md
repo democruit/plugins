@@ -1,6 +1,6 @@
 # Democruit Resume & Job Search Kit
 
-Democruit Resume & Job Search Kit needs no account. It is a set of 13 career skills for resumes and CVs, cover letters, ATS readiness, interview preparation, career emails, LinkedIn profiles, personal website copy and job search planning. The skills work in Claude and in ChatGPT and Codex. They work from text you paste or facts you give, and they never invent experience, employers, dates, metrics or company facts.
+Democruit Resume & Job Search Kit needs no account. It is a set of 14 career skills for resumes and CVs, cover letters, ATS readiness, interview preparation, career emails, LinkedIn profiles, personal website copy and job search planning. The skills work in Claude and in ChatGPT and Codex. They work from text you paste or facts you give, and they never invent experience, employers, dates, metrics or company facts.
 
 ## No account needed
 
@@ -35,6 +35,7 @@ ChatGPT and Codex: install Democruit Resume & Job Search Kit from the OpenAI plu
 | `resume-critique` | Gives an honest, quoted critique of a resume you paste, rating six categories and listing the fixes that matter most. |
 | `resume-tailor` | Tailors a resume you paste to one job posting, mapping each requirement to your real evidence and listing honest gaps. |
 | `resume-writer` | Writes a complete resume or CV from your facts, or rebuilds one you paste, with the right structure for your country and career stage. |
+| `save-to-democruit` | Explains that this kit works on pasted text and cannot save to a Democruit account, and points to the matching skill of the `democruit` plugin. Nothing is saved. |
 | `website-copy` | Writes the text for a personal website or portfolio from your facts: hero line, about section, experience highlights, project write-ups and a contact line. Nothing is published. |
 
 In Claude Code type `/democruit-career:<skill>`, in Codex type `$<skill>`, and in ChatGPT mention `@<skill>` or ask in plain words.

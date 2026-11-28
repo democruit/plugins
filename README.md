@@ -3,7 +3,7 @@
 This repository publishes two plugins to both Claude and OpenAI (ChatGPT and Codex):
 
 - `democruit` (Democruit Workspace) connects your AI client to your Democruit career workspace through the remote MCP server at `https://mcp.democruit.com/mcp` and adds 16 skills for resumes, cover letters, ATS checks, job tracking, company research, interview practice and personal websites. It needs a Democruit account. See [plugins/democruit/README.md](plugins/democruit/README.md).
-- `democruit-career` (Democruit Resume & Job Search Kit) adds 13 career skills that work on text you paste, with no account, server or sign-in: resume writing, critique and tailoring, ATS review, cover letters, interview coaching, career emails, company research, job posting decoding, bullet rewriting, LinkedIn profiles, website copy and job search planning. See [plugins/democruit-career/README.md](plugins/democruit-career/README.md).
+- `democruit-career` (Democruit Resume & Job Search Kit) adds 14 career skills that work on text you paste, with no account, server or sign-in: resume writing, critique and tailoring, ATS review, cover letters, interview coaching, career emails, company research, job posting decoding, bullet rewriting, LinkedIn profiles, website copy and job search planning, plus a pointer to the account plugin when you ask to save something in Democruit. See [plugins/democruit-career/README.md](plugins/democruit-career/README.md).
 
 The two plugins can be installed together. Their skill names never overlap, and most `democruit` skills are scoped to documents saved in Democruit while the `democruit-career` skills handle pasted text.
 
@@ -22,7 +22,7 @@ plugins/democruit/
 plugins/democruit-career/
   .claude-plugin/plugin.json           Claude manifest, no MCP server
   plugin.json                          Agent Plugins manifest + extensions["com.openai"]
-  skills/<13 skills>/SKILL.md          platform neutral, no tool calls
+  skills/<14 skills>/SKILL.md          platform neutral, no tool calls
   skills/<skill>/references/*.md       per-skill references and synced shared references
   assets/icon.png, README.md, LICENSE
 shared/ground-rules.md                 ground-rules block for democruit skills

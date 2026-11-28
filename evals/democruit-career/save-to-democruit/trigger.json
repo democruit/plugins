@@ -1,0 +1,90 @@
+[
+  {
+    "query": "Save this CV to my Democruit account",
+    "should_trigger": true
+  },
+  {
+    "query": "can you export my resume to PDF from Democruit?",
+    "should_trigger": true
+  },
+  {
+    "query": "what is Democruit and do I need an account?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I get a Democruit account so my resume is stored there?",
+    "should_trigger": true
+  },
+  {
+    "query": "Track this application in my Democruit account",
+    "should_trigger": true
+  },
+  {
+    "query": "Sync my cover letter to Democruit please",
+    "should_trigger": true
+  },
+  {
+    "query": "Import my existing resume into Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "Guarda mi currículum en mi cuenta de Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "Democruit hesabıma bu özgeçmişi kaydeder misin?",
+    "should_trigger": true
+  },
+  {
+    "query": "put my weekly job search review into Democruit and save the report",
+    "should_trigger": true
+  },
+  {
+    "query": "Rewrite these three resume bullets so they show impact",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a cover letter for this posting from my resume below",
+    "should_trigger": false
+  },
+  {
+    "query": "Decode this job posting: what is required and what is nice to have?",
+    "should_trigger": false
+  },
+  {
+    "query": "Give me a mock interview for a project coordinator role, one question at a time",
+    "should_trigger": false
+  },
+  {
+    "query": "Critique this resume text I pasted and tell me the biggest fixes",
+    "should_trigger": false
+  },
+  {
+    "query": "Here is my application list, which ones need a follow-up this week?",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft a thank-you email after my interview, text of the notes below",
+    "should_trigger": false
+  },
+  {
+    "query": "Write my LinkedIn About section from these facts",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor this pasted resume to the job description below",
+    "should_trigger": false
+  },
+  {
+    "query": "Open my saved Democruit resume and fix the summary",
+    "should_trigger": false
+  },
+  {
+    "query": "Tailor my saved Democruit resume to this job and create the application kit",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the copy for my personal website hero and about section",
+    "should_trigger": false
+  }
+]
