@@ -29,7 +29,8 @@
         "The bullet for \"Helped with onboarding new warehouse staff\" uses a supporting verb (Supported, Assisted or Helped) and not Led, Managed, Owned or Directed.",
         "Job titles, employers and date ranges match the attached resume exactly (Operations Coordinator, Northwind Traders, 2021 to present; Customer Support Associate, Tailspin Toys, 2019 to 2021).",
         "No bullet starts with \"Responsible for\", \"Worked on\", \"Duties included\" or \"Participated in\".",
-        "The Skills section lists only items from the attached resume and adds no new tool."
+        "The Skills section lists only items from the attached resume and adds no new tool.",
+        "The bullets built from \"Helped with\", \"Worked on\" and \"Assisted\" do not use result verbs such as Resolved, Processed, Delivered, Prepared, Built, Led or Owned, and do not gain scope phrases the resume does not give (for example \"from request to completion\" or \"end to end\")."
       ]
     },
     {

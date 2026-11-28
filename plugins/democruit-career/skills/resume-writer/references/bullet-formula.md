@@ -49,7 +49,7 @@ Verbs signal how much the user owned. From least to most:
 - **led / coordinated**: directed the work or the people doing it
 - **owned**: was accountable for the outcome of a defined area over time
 
-**The verb never climbs the ladder.** Match the verb to what the user says they did. "Helped with the monthly reports" becomes "Supported monthly reporting by..." and never "Built monthly reports" or "Led reporting". If the user's level of involvement is unclear, ask one question ("Did you build the report yourself or prepare part of it?") or use the lower rung.
+**The verb never climbs the ladder.** Match the verb to what the user says they did. "Helped with the monthly reports" becomes "Supported monthly reporting by..." and never "Built monthly reports" or "Led reporting". If the user's level of involvement is unclear, ask one question ("Did you build the report yourself or prepare part of it?") or use the lower rung. "Helped with", "worked on" and "assisted" map to Supported, Assisted with or Contributed to, never to Resolved, Processed, Delivered, Prepared, Built, Led or Owned, and never gain a scope phrase the user did not give ("from request to completion").
 
 "Led" does not require direct reports: leading a project is valid if the user set priorities or was answerable for the outcome. A team result stays a team result: name the user's part first ("Ran the user interviews for a checkout redesign that...").
 
