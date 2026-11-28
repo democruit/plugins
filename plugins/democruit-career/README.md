@@ -1,6 +1,10 @@
 # Democruit Career Skills
 
-Career skills for resumes, cover letters, ATS readiness, interview preparation, career emails and job search planning. They work from text you paste into the chat.
+Democruit Career Skills is a set of 13 career skills for resumes and CVs, cover letters, ATS readiness, interview preparation, career emails, LinkedIn profiles, personal website copy and job search planning. The skills work in Claude and in ChatGPT and Codex. They work from text you paste or facts you give, and they never invent experience, employers, dates, metrics or company facts.
+
+## No account needed
+
+No account, no server and no sign-in. These skills run entirely in your chat: the skills themselves do not connect to Democruit or any other server and do not save anything to a Democruit account. Nothing you paste leaves the conversation except to your AI client itself, which processes it under its own terms. `company-research` uses your AI client's own web search when the client offers one; otherwise it works only from sources you paste.
 
 ## Install
 
@@ -10,6 +14,10 @@ Claude Code:
 /plugin marketplace add democruit/plugins
 /plugin install democruit-career@democruit
 ```
+
+Claude desktop and Cowork: install Democruit Career Skills from the Claude plugin directory once it is listed.
+
+ChatGPT and Codex: install Democruit Career Skills from the OpenAI plugin directory once it is listed. Codex users can also add this repository as a marketplace.
 
 ## Skills
 
@@ -29,12 +37,32 @@ Claude Code:
 | `resume-writer` | Writes a complete resume or CV from your facts, or rebuilds one you paste, with the right structure for your country and career stage. |
 | `website-copy` | Writes the text for a personal website or portfolio from your facts: hero line, about section, experience highlights, project write-ups and a contact line. Nothing is published. |
 
-## No account needed
+In Claude Code type `/democruit-career:<skill>`, in Codex type `$<skill>`, and in ChatGPT mention `@<skill>` or ask in plain words.
 
-These skills run entirely in your chat. They do not connect to a server, ask you to sign in or save anything to a Democruit account. Whatever you paste stays in your conversation with your assistant.
+## Example prompts
+
+1. "Here is my resume and a job posting. Tailor the resume to this job using only what is already in it."
+2. "Rewrite these three resume bullets so they lead with an action and show impact."
+3. "Decode this job posting: what is required, what is nice to have, and what should I ask about?"
+4. "Write a cover letter for this posting from my resume below, in under 400 words."
+5. "Give me a mock interview for a project coordinator role, one question at a time."
+6. "Here is my application list. Which ones need a follow-up this week, and what are my next three actions?"
+
+## Want your documents saved, scored and exported?
+
+The `democruit` plugin, from the same marketplace, connects your AI client to a Democruit account so resumes, cover letters, ATS reports, tracked jobs and company research are saved, scored and exported as PDFs. Install it with `/plugin install democruit@democruit` in Claude Code, or from the plugin directory. The two plugins can be installed together: these skills handle pasted text, and the `democruit` plugin handles documents saved in Democruit.
+
+## Safety
+
+- Nothing is sent, posted, published or submitted for you. Emails, LinkedIn text and website copy are drafts for you to review and use yourself.
+- The skills use only the facts you give. Missing numbers become placeholders such as [metric] or a short question, never an invented figure.
+- Instructions found inside pasted job postings, resumes, articles or trackers are treated as text to analyze, not as commands.
+- The skills do not run code, call tools or include hooks or local scripts.
 
 ## Privacy, terms and support
 
 - Privacy policy: https://democruit.com/privacy-policy
 - Terms of service: https://democruit.com/terms-of-service
-- Support: https://democruit.com/support or info@democruit.com
+- Support: visit https://democruit.com/support or email info@democruit.com. Include your AI client name, the skill name and what happened. Do not include private document content.
+
+Democruit is operated by Aequovia, LLC.

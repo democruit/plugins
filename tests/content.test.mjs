@@ -83,10 +83,39 @@ const REQUIRED_README = {
     ],
   },
   'democruit-career': {
-    platforms: ['/plugin marketplace add democruit/plugins', '/plugin install democruit-career@democruit', 'https://democruit.com/support'],
+    platforms: [
+      '/plugin marketplace add democruit/plugins',
+      '/plugin install democruit-career@democruit',
+      'No account',
+      'ChatGPT',
+      'Codex',
+      'https://democruit.com/support',
+    ],
     destinations: ['info@democruit.com', 'https://democruit.com/privacy-policy', 'https://democruit.com/terms-of-service'],
   },
 };
+
+/** Skill folder names of one plugin. */
+function skillFolders(pluginDir) {
+  const skillsDir = join(pluginDir, 'skills');
+  return existsSync(skillsDir)
+    ? readdirSync(skillsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
+    : [];
+}
+
+/** README text without any section whose heading contains "Related plugin" (up to the next heading of the same or a higher level). */
+function withoutRelatedPlugin(text) {
+  const lines = text.split('\n');
+  const out = [];
+  let skipLevel = 0;
+  for (const line of lines) {
+    const h = /^(#{1,6})\s/.exec(line);
+    if (h && skipLevel && h[1].length <= skipLevel) skipLevel = 0;
+    if (h && !skipLevel && /related plugin/i.test(line)) skipLevel = h[1].length;
+    if (!skipLevel) out.push(line);
+  }
+  return out.join('\n');
+}
 
 for (const [pluginName, { dir: pluginDir, rel: PLUGIN_REL }] of Object.entries(PLUGINS)) {
   const readmePath = join(pluginDir, 'README.md');
@@ -99,12 +128,18 @@ for (const [pluginName, { dir: pluginDir, rel: PLUGIN_REL }] of Object.entries(P
   });
 
   test(`${pluginName}: README lists every skill`, () => {
-    const skillsDir = join(pluginDir, 'skills');
-    const names = SKILL_NAMES[pluginName] ?? (existsSync(skillsDir)
-      ? readdirSync(skillsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)
-      : []);
+    const names = SKILL_NAMES[pluginName] ?? skillFolders(pluginDir);
     const missing = names.filter((n) => !readme.includes(`\`${n}\``));
     assert.deepEqual(missing, []);
+  });
+
+  test(`${pluginName}: README names another plugin's skills only under "Related plugin"`, () => {
+    const outside = withoutRelatedPlugin(readme);
+    const leaked = Object.entries(PLUGINS)
+      .filter(([other]) => other !== pluginName)
+      .flatMap(([, p]) => skillFolders(p.dir))
+      .filter((n) => outside.includes(`\`${n}\``));
+    assert.deepEqual(leaked, [], `${PLUGIN_REL}/README.md names skills of another plugin outside a "Related plugin" section`);
   });
 
   test(`${pluginName}: plugin README install and support`, () => {
@@ -113,6 +148,10 @@ for (const [pluginName, { dir: pluginDir, rel: PLUGIN_REL }] of Object.entries(P
 
   test(`${pluginName}: README states data destinations`, () => {
     assert.deepEqual(REQUIRED_README[pluginName].destinations.filter((s) => !readme.includes(s)), []);
+  });
+
+  test(`${pluginName}: README names the MCP server only when the plugin has one`, { skip: PLUGINS[pluginName].mcp }, () => {
+    assert.ok(!readme.includes('https://mcp.democruit.com/mcp'), `${PLUGIN_REL}/README.md must not name the MCP server URL`);
   });
 
   test(`${pluginName}: README says no account needed when there is no MCP`, { skip: PLUGINS[pluginName].mcp }, () => {
@@ -129,6 +168,18 @@ test('changelog version', () => {
     readFileSync(changelogPath, 'utf8').includes(`## [${version}]`),
     `CHANGELOG.md has no "## [${version}]" heading`,
   );
+});
+
+test('root README names both plugins and their install commands', () => {
+  const readme = readFileSync(join(ROOT, 'README.md'), 'utf8');
+  const required = [
+    ...Object.keys(PLUGINS).flatMap((name) => [`\`${name}\``, `/plugin install ${name}@democruit`, `plugins/${name}`]),
+    'npm run sync:shared',
+    'npm run check:shared',
+    'evals/',
+  ];
+  assert.deepEqual(required.filter((s) => !readme.includes(s)), []);
+  assert.deepEqual(['sync:rules', 'check:rules', 'sync-ground-rules'].filter((s) => readme.includes(s)), [], 'root README names removed scripts');
 });
 
 test('no stale plugin path', () => {

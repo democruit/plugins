@@ -2,7 +2,7 @@
 
 Democruit is your career workspace for resumes and CVs, cover letters, ATS checks, job tracking, personal websites, company research and written interview practice. The plugin works in Claude and in ChatGPT and Codex. It connects your AI client to your Democruit account so it can read and update your own career documents and job search records, within your plan's allowances.
 
-The plugin adds 18 skills that guide your AI client through common job search tasks. Fifteen of them use the Democruit tools on the remote Democruit MCP server and need a Democruit account. Three work on pasted text without one, see [Works without a Democruit account](#works-without-a-democruit-account).
+The plugin adds 15 skills that guide your AI client through common job search tasks. They use the Democruit tools on the remote Democruit MCP server and need a Democruit account.
 
 ## What Democruit will not do
 
@@ -83,6 +83,10 @@ If you also added the Democruit connector to your AI client directly, remove one
 ## Plan allowances
 
 Your plan's allowances apply, and requests are limited to 500 per minute, the same as the Democruit app. When an allowance is used up or not included, the result states that fact. It does not link to a plans or checkout page. Company research and interview answer reviews need a paid Democruit plan; the Free plan does not include them.
+
+## Related plugin
+
+`democruit-career` (Democruit Career Skills) offers career skills that work on pasted text with no account or sign-in, such as resume writing, LinkedIn profile wording, rewriting bullets and decoding a job posting. Install it with `/plugin install democruit-career@democruit`. The two plugins can be installed together: the `democruit-career` skills handle pasted text, and this plugin handles documents saved in Democruit.
 
 ## For directory reviewers
 
