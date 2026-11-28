@@ -269,3 +269,34 @@ for (const name of folders) {
   });
 }
 }
+
+// Every skill name a career skill or reference mentions in backticks must resolve to a skill folder.
+// Only names from the known lists (plus retired names) are matched, so other backticked words never count.
+const RETIRED_SKILL_NAMES = ['linkedin'];
+const KNOWN_SKILL_NAMES = new Set([...DEMOCRUIT_SKILLS, ...CAREER_SKILLS, ...RETIRED_SKILL_NAMES]);
+
+describe('career skill cross-references', () => {
+  test('every backticked skill name in career skills resolves to a skill folder', () => {
+    const career = PLUGINS['democruit-career'];
+    const existing = new Set(
+      Object.values(PLUGINS).flatMap((p) => {
+        const dir = join(p.dir, 'skills');
+        return existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name) : [];
+      }),
+    );
+    const skillsDir = join(career.dir, 'skills');
+    const problems = [];
+    for (const skill of existsSync(skillsDir) ? readdirSync(skillsDir) : []) {
+      const refsDir = join(skillsDir, skill, 'references');
+      const files = ['SKILL.md', ...(existsSync(refsDir) ? readdirSync(refsDir).filter((f) => f.endsWith('.md')).map((f) => `references/${f}`) : [])];
+      for (const f of files) {
+        const path = join(skillsDir, skill, f);
+        if (!existsSync(path)) continue;
+        for (const m of readFileSync(path, 'utf8').matchAll(/`([a-z][a-z0-9-]*)`/g)) {
+          if (KNOWN_SKILL_NAMES.has(m[1]) && !existing.has(m[1])) problems.push(`${career.rel}/skills/${skill}/${f}: \`${m[1]}\` is not a skill folder`);
+        }
+      }
+    }
+    assert.deepEqual(problems, []);
+  });
+});

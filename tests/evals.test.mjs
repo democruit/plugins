@@ -96,7 +96,10 @@ test('the evals tree is scanned by the repo-wide content checks', () => {
   assert.ok(!excluded.has('evals'), 'evals must not be an excluded directory');
 });
 
-/** MCP skills whose descriptions were narrowed to saved Democruit documents, paired with the no-account career skill that owns the generic request. */
+/**
+ * MCP skills whose descriptions were narrowed to saved Democruit documents, paired with the no-account career skill that owns the generic request.
+ * Several MCP skills may share one career skill (agenda and track both pair with job-search-planner); each pair is checked on its own.
+ */
 const MCP_TO_CAREER = {
   'resume-build': 'resume-writer',
   'resume-review': 'resume-critique',
@@ -107,6 +110,8 @@ const MCP_TO_CAREER = {
   drafts: 'email-drafter',
   research: 'company-research',
   website: 'website-copy',
+  agenda: 'job-search-planner',
+  track: 'job-search-planner',
 };
 
 describe('MCP trigger sets', () => {

@@ -1,0 +1,38 @@
+[
+  {
+    "query": "Log the Northwind job I applied to in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "Move my saved Contoso application to the offer stage",
+    "should_trigger": true
+  },
+  {
+    "query": "Add the recruiter Alex Rivera as a contact on my saved Fabrikam job in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "Link my tailored resume to the Tailspin job in my Democruit tracker",
+    "should_trigger": true
+  },
+  {
+    "query": "I got rejected by Northwind, update it in Democruit",
+    "should_trigger": true
+  },
+  {
+    "query": "Make me a job application tracker I can paste into a spreadsheet",
+    "should_trigger": false
+  },
+  {
+    "query": "I applied to Contoso today, add it to my tracker table below",
+    "should_trigger": false
+  },
+  {
+    "query": "Update my spreadsheet, Fabrikam moved me to the interview stage, here's the table",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my job hunt spreadsheet and give me my next three actions",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "query": "What should I do next with the jobs in my Democruit tracker?",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me a weekly review of my Democruit job search",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of my saved applications need a follow-up?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check Democruit for my upcoming interviews this week",
+    "should_trigger": true
+  },
+  {
+    "query": "Am I on track with my weekly application goal in Democruit?",
+    "should_trigger": true
+  },
+  {
+    "query": "What should I do next in my job search this week?",
+    "should_trigger": false
+  },
+  {
+    "query": "Which of my applications need a follow-up? Tracker pasted below",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my job search for this week, I have three applications open",
+    "should_trigger": false
+  },
+  {
+    "query": "Here's my list of applications, which ones are going stale?",
+    "should_trigger": false
+  }
+]

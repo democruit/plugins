@@ -1,6 +1,6 @@
 ---
 name: track
-description: Saves and updates jobs in the user's Democruit job tracker (adds a job, moves it between stages, records contacts and interactions, and links resumes or cover letters). Use when the user applied somewhere, got an interview, offer or rejection, or wants to log or update a job application. It never submits applications.
+description: Saves and updates jobs in the user's Democruit job tracker (adds a job, moves it between stages, records contacts and interactions, and links saved resumes or cover letters). Use when the user wants a job logged or updated in Democruit, for example after applying, an interview, an offer or a rejection. It never submits applications.
 ---
 
 # Track a job application

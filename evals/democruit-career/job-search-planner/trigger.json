@@ -40,6 +40,18 @@
     "should_trigger": true
   },
   {
+    "query": "Here's my list of applications, which ones are going stale?",
+    "should_trigger": true
+  },
+  {
+    "query": "I applied to Contoso today, add it to my tracker table below",
+    "should_trigger": true
+  },
+  {
+    "query": "Update my spreadsheet, Fabrikam moved me to the interview stage, here's the table",
+    "should_trigger": true
+  },
+  {
     "query": "Review the jobs in my Democruit tracker and tell me what to do next",
     "should_trigger": false
   },

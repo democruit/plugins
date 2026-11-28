@@ -1,6 +1,6 @@
 ---
 name: agenda
-description: Reviews the user's Democruit job search and suggests what to do next (weekly applications against their goal, upcoming interviews, and applications that need a follow-up or thank-you note). Use when the user asks what to do next, wants a weekly job search review, or asks which applications need attention.
+description: Reviews the user's saved Democruit job tracker and suggests what to do next (weekly applications against their goal, upcoming interviews, and saved applications that need a follow-up or thank-you note). Use when the user asks what to do next with the jobs saved in Democruit, wants a weekly review of their Democruit job search, or asks which saved applications need attention.
 ---
 
 # Review the job search agenda
