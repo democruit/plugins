@@ -2,8 +2,8 @@
 
 This repository publishes two plugins to both Claude and OpenAI (ChatGPT and Codex):
 
-- `democruit` (Democruit) connects your AI client to your Democruit career workspace through the remote MCP server at `https://mcp.democruit.com/mcp` and adds 15 skills for resumes, cover letters, ATS checks, job tracking, company research, interview practice and personal websites. It needs a Democruit account. See [plugins/democruit/README.md](plugins/democruit/README.md).
-- `democruit-career` (Democruit Career Skills) adds 13 career skills that work on text you paste, with no account, server or sign-in: resume writing, critique and tailoring, ATS review, cover letters, interview coaching, career emails, company research, job posting decoding, bullet rewriting, LinkedIn profiles, website copy and job search planning. See [plugins/democruit-career/README.md](plugins/democruit-career/README.md).
+- `democruit` (Democruit Workspace) connects your AI client to your Democruit career workspace through the remote MCP server at `https://mcp.democruit.com/mcp` and adds 15 skills for resumes, cover letters, ATS checks, job tracking, company research, interview practice and personal websites. It needs a Democruit account. See [plugins/democruit/README.md](plugins/democruit/README.md).
+- `democruit-career` (Democruit Resume & Job Search Kit) adds 13 career skills that work on text you paste, with no account, server or sign-in: resume writing, critique and tailoring, ATS review, cover letters, interview coaching, career emails, company research, job posting decoding, bullet rewriting, LinkedIn profiles, website copy and job search planning. See [plugins/democruit-career/README.md](plugins/democruit-career/README.md).
 
 The two plugins can be installed together. Their skill names never overlap, and most `democruit` skills are scoped to documents saved in Democruit while the `democruit-career` skills handle pasted text.
 

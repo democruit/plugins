@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "democruit",
   "version": "1.0.0",
-  "description": "Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
+  "description": "Requires a Democruit account. Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
   "author": { "name": "Aequovia, LLC", "email": "info@democruit.com", "url": "https://democruit.com" },
   "homepage": "https://democruit.com/mcp",
   "repository": "https://github.com/democruit/plugins",
@@ -11,9 +11,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Democruit",
-        "shortDescription": "Resumes, cover letters, ATS checks and job tracking in your Democruit workspace",
-        "longDescription": "Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
+        "displayName": "Democruit Workspace",
+        "shortDescription": "Requires a Democruit account: resumes, cover letters, ATS checks and job tracking",
+        "longDescription": "Requires a Democruit account. Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
         "developerName": "Aequovia, LLC",
         "category": "Productivity",
         "websiteURL": "https://democruit.com",

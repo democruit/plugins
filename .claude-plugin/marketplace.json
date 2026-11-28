@@ -6,7 +6,7 @@
     {
       "name": "democruit",
       "source": "./plugins/democruit",
-      "description": "Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
+      "description": "Requires a Democruit account. Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.",
       "version": "1.0.0",
       "category": "productivity",
       "homepage": "https://democruit.com/mcp"
@@ -14,7 +14,7 @@
     {
       "name": "democruit-career",
       "source": "./plugins/democruit-career",
-      "description": "Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.",
+      "description": "No account needed. Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails, research employers and plan your job search from text you paste.",
       "version": "1.0.0",
       "category": "productivity",
       "homepage": "https://democruit.com"

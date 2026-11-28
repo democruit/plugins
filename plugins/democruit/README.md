@@ -1,6 +1,6 @@
-# Democruit
+# Democruit Workspace
 
-Democruit is your career workspace for resumes and CVs, cover letters, ATS checks, job tracking, personal websites, company research and written interview practice. The plugin works in Claude and in ChatGPT and Codex. It connects your AI client to your Democruit account so it can read and update your own career documents and job search records, within your plan's allowances.
+Democruit Workspace requires a Democruit account. It is your career workspace for resumes and CVs, cover letters, ATS checks, job tracking, personal websites, company research and written interview practice. The plugin works in Claude and in ChatGPT and Codex. It connects your AI client to your Democruit account so it can read and update your own career documents and job search records, within your plan's allowances.
 
 The plugin adds 15 skills that guide your AI client through common job search tasks. They use the Democruit tools on the remote Democruit MCP server and need a Democruit account.
 
@@ -17,9 +17,9 @@ Claude Code:
 /plugin install democruit@democruit
 ```
 
-Claude desktop and Cowork: install Democruit from the plugin directory once it is listed.
+Claude desktop and Cowork: install Democruit Workspace from the plugin directory once it is listed.
 
-ChatGPT and Codex: install Democruit from the OpenAI plugin directory once it is listed. Codex users can also add this repository as a marketplace.
+ChatGPT and Codex: install Democruit Workspace from the OpenAI plugin directory once it is listed. Codex users can also add this repository as a marketplace.
 
 ## Skills
 
@@ -86,7 +86,7 @@ Your plan's allowances apply, and requests are limited to 500 per minute, the sa
 
 ## Related plugin
 
-`democruit-career` (Democruit Career Skills) offers career skills that work on pasted text with no account or sign-in, such as resume writing, LinkedIn profile wording, rewriting bullets and decoding a job posting. Install it with `/plugin install democruit-career@democruit`. The two plugins can be installed together: the `democruit-career` skills handle pasted text, and this plugin handles documents saved in Democruit.
+`democruit-career` (Democruit Resume & Job Search Kit) offers career skills that work on pasted text with no account or sign-in, such as resume writing, LinkedIn profile wording, rewriting bullets and decoding a job posting. Install it with `/plugin install democruit-career@democruit`. The two plugins can be installed together: the `democruit-career` skills handle pasted text, and this plugin handles documents saved in Democruit.
 
 ## For directory reviewers
 

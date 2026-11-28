@@ -9,24 +9,24 @@ const market = () => readJson(join(REPO, '.claude-plugin/marketplace.json'));
 const openaiMarket = () => readJson(join(REPO, '.agents/plugins/marketplace.json'));
 
 const CAREER_DESCRIPTION =
-  'Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.';
+  'No account needed. Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails, research employers and plan your job search from text you paste.';
 const MCP_DESCRIPTION =
-  'Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.';
+  'Requires a Democruit account. Build and tailor resumes and cover letters, run ATS checks, track job applications, research companies, practice written interviews and edit personal websites in your Democruit career workspace.';
 
 const EXPECTED = {
   democruit: {
-    displayName: 'Democruit',
+    displayName: 'Democruit Workspace',
     description: MCP_DESCRIPTION,
     homepage: 'https://democruit.com/mcp',
     keywords: ['career', 'resume', 'cv', 'cover-letter', 'ats', 'job-search', 'interview', 'mcp'],
-    shortDescription: 'Resumes, cover letters, ATS checks and job tracking in your Democruit workspace',
+    shortDescription: 'Requires a Democruit account: resumes, cover letters, ATS checks and job tracking',
   },
   'democruit-career': {
-    displayName: 'Democruit Career Skills',
+    displayName: 'Democruit Resume & Job Search Kit',
     description: CAREER_DESCRIPTION,
     homepage: 'https://democruit.com',
     keywords: ['career', 'resume', 'cv', 'cover-letter', 'ats', 'job-search', 'interview', 'linkedin'],
-    shortDescription: 'Resume, cover letter, ATS and interview help with no account needed',
+    shortDescription: 'No account needed: resume, cover letter, ATS and interview help',
   },
 };
 

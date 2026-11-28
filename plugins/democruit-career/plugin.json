@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "democruit-career",
   "version": "1.0.0",
-  "description": "Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.",
+  "description": "No account needed. Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails, research employers and plan your job search from text you paste.",
   "author": {
     "name": "Aequovia, LLC",
     "email": "info@democruit.com",
@@ -24,9 +24,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Democruit Career Skills",
-        "shortDescription": "Resume, cover letter, ATS and interview help with no account needed",
-        "longDescription": "Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails and plan your job search from text you paste. No account or sign-in needed.",
+        "displayName": "Democruit Resume & Job Search Kit",
+        "shortDescription": "No account needed: resume, cover letter, ATS and interview help",
+        "longDescription": "No account needed. Write and tailor resumes and cover letters, review ATS readiness, prepare for interviews, draft career emails, research employers and plan your job search from text you paste.",
         "developerName": "Aequovia, LLC",
         "category": "Productivity",
         "websiteURL": "https://democruit.com",

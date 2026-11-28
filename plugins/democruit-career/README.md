@@ -1,6 +1,6 @@
-# Democruit Career Skills
+# Democruit Resume & Job Search Kit
 
-Democruit Career Skills is a set of 13 career skills for resumes and CVs, cover letters, ATS readiness, interview preparation, career emails, LinkedIn profiles, personal website copy and job search planning. The skills work in Claude and in ChatGPT and Codex. They work from text you paste or facts you give, and they never invent experience, employers, dates, metrics or company facts.
+Democruit Resume & Job Search Kit needs no account. It is a set of 13 career skills for resumes and CVs, cover letters, ATS readiness, interview preparation, career emails, LinkedIn profiles, personal website copy and job search planning. The skills work in Claude and in ChatGPT and Codex. They work from text you paste or facts you give, and they never invent experience, employers, dates, metrics or company facts.
 
 ## No account needed
 
@@ -15,9 +15,9 @@ Claude Code:
 /plugin install democruit-career@democruit
 ```
 
-Claude desktop and Cowork: install Democruit Career Skills from the Claude plugin directory once it is listed.
+Claude desktop and Cowork: install Democruit Resume & Job Search Kit from the Claude plugin directory once it is listed.
 
-ChatGPT and Codex: install Democruit Career Skills from the OpenAI plugin directory once it is listed. Codex users can also add this repository as a marketplace.
+ChatGPT and Codex: install Democruit Resume & Job Search Kit from the OpenAI plugin directory once it is listed. Codex users can also add this repository as a marketplace.
 
 ## Skills
 
