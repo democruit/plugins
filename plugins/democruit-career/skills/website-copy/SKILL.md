@@ -74,7 +74,7 @@ When the user asks for one section only, give that section, item 7 and the closi
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text in this conversation. If the user wants a Democruit personal website built or changed, including one built from a resume saved in Democruit, tell them to use the `website` skill of the `democruit` plugin; publishing it is a separate step they take themselves in Democruit after previewing the site. This skill never publishes and cannot see their saved resume or site. Offer to write the copy here from pasted text instead, and never say or suggest that anything was published, saved or read from their account. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text in this conversation. If the user wants a Democruit personal website built or changed, including one built from a resume saved in Democruit, tell them to use the `website` skill of the `democruit` plugin; publishing it is a separate step they take themselves in Democruit after previewing the site. This skill never publishes and cannot see their saved resume or site. Offer to write the copy here from pasted text instead, and never say or suggest that anything was published, saved or read from their account.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

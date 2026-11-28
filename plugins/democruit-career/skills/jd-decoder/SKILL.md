@@ -68,7 +68,7 @@ End with the offer from step 9, or with the comparison table if the user already
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text in this conversation. If the user wants to check or tailor a resume saved in Democruit against this posting, tell them to use the `tailor` or `ats` skill of the `democruit` plugin with the same posting text. Do not say or suggest that anything was saved or checked there. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text in this conversation. If the user wants to check or tailor a resume saved in Democruit against this posting, tell them to use the `tailor` or `ats` skill of the `democruit` plugin with the same posting text. Do not say or suggest that anything was saved or checked there.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

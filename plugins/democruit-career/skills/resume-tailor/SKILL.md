@@ -84,7 +84,7 @@ Reply in the user's language. Keep requirement map quotes in the resume's langua
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text pasted in this conversation. If the user wants to tailor a resume saved in Democruit, or save a tailored copy there, say that this skill cannot see or save Democruit documents, tell them to use the `tailor` skill of the `democruit` plugin, and offer to tailor here if they paste the resume and posting text. Do not map, quote or rewrite a saved resume you have not been shown. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text pasted in this conversation. If the user wants to tailor a resume saved in Democruit, or save a tailored copy there, say that this skill cannot see or save Democruit documents, tell them to use the `tailor` skill of the `democruit` plugin, and offer to tailor here if they paste the resume and posting text. Do not map, quote or rewrite a saved resume you have not been shown.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

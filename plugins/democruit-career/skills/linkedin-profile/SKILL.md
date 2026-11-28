@@ -70,7 +70,7 @@ End with one plain line: "Nothing is posted or saved. Copy what you like into Li
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text in this conversation. If the user has a resume saved in Democruit and wants to draft from it or keep it in sync with the profile, tell them to use the `resume-review` or `resume-edit` skill of the `democruit` plugin for the saved resume, then paste the text here. Do not say or suggest that anything was read from or saved to Democruit. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text in this conversation. If the user has a resume saved in Democruit and wants to draft from it or keep it in sync with the profile, tell them to use the `resume-review` or `resume-edit` skill of the `democruit` plugin for the saved resume, then paste the text here. Do not say or suggest that anything was read from or saved to Democruit.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

@@ -80,7 +80,7 @@ Fictional example:
 
 ## With a Democruit account
 
-This skill needs no account and works entirely on the text in this conversation. If the bullets come from a resume saved in Democruit and the user wants the new wording saved there, show the rewrite here, then tell them to use the `resume-edit` skill of the `democruit` plugin to apply it. Do not say or suggest that the saved resume was updated. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works entirely on the text in this conversation. If the bullets come from a resume saved in Democruit and the user wants the new wording saved there, show the rewrite here, then tell them to use the `resume-edit` skill of the `democruit` plugin to apply it. Do not say or suggest that the saved resume was updated.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

@@ -98,5 +98,9 @@
   {
     "query": "I am changing careers from nursing to health informatics, help me word my LinkedIn profile",
     "should_trigger": true
+  },
+  {
+    "query": "Draft a LinkedIn headline from my saved Democruit resume",
+    "should_trigger": false
   }
 ]

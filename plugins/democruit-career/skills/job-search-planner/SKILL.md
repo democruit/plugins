@@ -77,7 +77,7 @@ Reply in the user's language, and keep the tracker's column names in that langua
 
 ## With a Democruit account
 
-This skill needs no account and works only on the table or list in this conversation. If the user wants their saved Democruit job tracker reviewed, tell them to use the `agenda` skill of the `democruit` plugin; to add or update jobs there, the `track` skill. This skill cannot see saved Democruit jobs. Offer to plan here from a pasted table instead, and never say or suggest that anything was read from or saved to their account. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the table or list in this conversation. If the user wants their saved Democruit job tracker reviewed, tell them to use the `agenda` skill of the `democruit` plugin; to add or update jobs there, the `track` skill. This skill cannot see saved Democruit jobs. Offer to plan here from a pasted table instead, and never say or suggest that anything was read from or saved to their account.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

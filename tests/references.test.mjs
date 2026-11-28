@@ -40,7 +40,6 @@ function linkSources() {
 }
 
 for (const [pluginName, plugin] of Object.entries(PLUGINS)) {
-  if (plugin.mcp) continue;
   const skillsDir = join(plugin.dir, 'skills');
   const skills = readDirs(skillsDir).filter((e) => e.isDirectory()).map((e) => e.name).sort();
 

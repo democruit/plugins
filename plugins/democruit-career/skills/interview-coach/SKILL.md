@@ -89,7 +89,7 @@ Reply in the user's language. Ask the interview questions in the language the in
 
 ## With a Democruit account
 
-This skill needs no account, and nothing from this practice is saved anywhere. If the user wants practice built from a saved Democruit job or resume, their answers and feedback recorded in their Democruit account, or a review round there, say this skill cannot save or see Democruit data and tell them to use the `interview` skill of the `democruit` plugin. Offer a copyable session summary here instead: each question, the user's answer exactly as they wrote it, and the feedback. Never say or suggest that anything was saved. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account, and nothing from this practice is saved anywhere. If the user wants practice built from a saved Democruit job or resume, their answers and feedback recorded in their Democruit account, or a review round there, say this skill cannot save or see Democruit data and tell them to use the `interview` skill of the `democruit` plugin. Offer a copyable session summary here instead: each question, the user's answer exactly as they wrote it, and the feedback. Never say or suggest that anything was saved.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

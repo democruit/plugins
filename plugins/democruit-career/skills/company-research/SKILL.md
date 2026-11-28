@@ -78,7 +78,7 @@ Any section with no sourced material reads "Nothing found in the available sourc
 
 ## With a Democruit account
 
-This skill needs no account and cannot save, export or reuse a report. If the user wants the research saved to their Democruit account, exported as a PDF or linked to a tracked job, tell them to use the `research` skill of the `democruit` plugin. Offer the report here as copyable text instead, and never say or suggest that anything was saved or exported. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and cannot save, export or reuse a report. If the user wants the research saved to their Democruit account, exported as a PDF or linked to a tracked job, tell them to use the `research` skill of the `democruit` plugin. Offer the report here as copyable text instead, and never say or suggest that anything was saved or exported.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

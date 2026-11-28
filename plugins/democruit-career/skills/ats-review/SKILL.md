@@ -76,7 +76,7 @@ Reply in the user's language. Keep quotes in the language of the text they come 
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text pasted in this conversation. If the user wants to check a resume saved in Democruit, or wants a scored, saved ATS report, say that this skill cannot see or save Democruit documents, tell them that a scored, saved report is available with the `ats` skill of the `democruit` plugin, and offer to review here if they paste the resume and posting text. Do not rate, quote or score a saved resume you have not been shown. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text pasted in this conversation. If the user wants to check a resume saved in Democruit, or wants a scored, saved ATS report, say that this skill cannot see or save Democruit documents, tell them that a scored, saved report is available with the `ats` skill of the `democruit` plugin, and offer to review here if they paste the resume and posting text. Do not rate, quote or score a saved resume you have not been shown.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

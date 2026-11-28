@@ -80,7 +80,7 @@ Only a negotiation without the user's figure or the offer's terms, or a message 
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text in this conversation. If the user wants a draft built from a job, contact or resume saved in Democruit, say this skill cannot see Democruit data and tell them to use the `drafts` skill of the `democruit` plugin; if they want to record that they sent a message, that is the `track` skill there. If they give the facts here, draft the message here as usual. Never say or suggest that anything was saved, sent or read from their account. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text in this conversation. If the user wants a draft built from a job, contact or resume saved in Democruit, say this skill cannot see Democruit data and tell them to use the `drafts` skill of the `democruit` plugin; if they want to record that they sent a message, that is the `track` skill there. If they give the facts here, draft the message here as usual. Never say or suggest that anything was saved, sent or read from their account.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

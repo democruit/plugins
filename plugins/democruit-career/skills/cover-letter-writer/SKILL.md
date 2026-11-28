@@ -87,7 +87,7 @@ Reply in the user's language. Write the letter in the language of the posting un
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text in this conversation. If the user wants the letter written into, saved in, or generated from a Democruit cover letter or saved resume, give the full letter text here if you have the facts, say that this skill cannot see or save Democruit documents, and tell them to use the `cover-letter` skill of the `democruit` plugin. Never say or suggest that anything was saved. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text in this conversation. If the user wants the letter written into, saved in, or generated from a Democruit cover letter or saved resume, give the full letter text here if you have the facts, say that this skill cannot see or save Democruit documents, and tell them to use the `cover-letter` skill of the `democruit` plugin. Never say or suggest that anything was saved.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules

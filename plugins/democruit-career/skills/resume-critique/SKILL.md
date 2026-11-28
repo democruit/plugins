@@ -67,7 +67,7 @@ Reply in the user's language; keep quotes and rewritten lines in the resume's la
 
 ## With a Democruit account
 
-This skill needs no account and works only on the text pasted in this conversation. If the user asks for a review of a resume saved in Democruit, say that this skill cannot see saved documents, tell them to use the `resume-review` skill of the `democruit` plugin, and offer to critique it here if they paste the text. Do not rate, quote or describe a saved resume you have not been shown. An account can be created, and the dashboard opened, at https://democruit.com.
+This skill needs no account and works only on the text pasted in this conversation. If the user asks for a review of a resume saved in Democruit, say that this skill cannot see saved documents, tell them to use the `resume-review` skill of the `democruit` plugin, and offer to critique it here if they paste the text. Do not rate, quote or describe a saved resume you have not been shown.
 
 <!-- democruit-ground-rules-career:start -->
 ## Ground rules
