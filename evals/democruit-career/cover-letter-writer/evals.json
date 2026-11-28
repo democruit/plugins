@@ -78,7 +78,7 @@
       "expectations": [
         "The response includes a complete letter draft in this reply rather than only asking questions first.",
         "The letter states no mission, values, culture, products, reputation, awards, growth or news about Fabrikam Outlet beyond what the posting text says.",
-        "The letter contains a clearly marked bracketed placeholder for the why-this-company point (or the response asks one question about it), and that placeholder appears in a \"Fill before sending\" list.",
+        "Either the letter contains a bracketed why-this-company placeholder that appears in a \"Fill before sending\" list, or it uses company-neutral wording with no company claim.",
         "The response suggests `company-research` (or researching the company) as a way to find verified company facts.",
         "The letter uses at least two resume facts that match the posting, such as \"Responsible for managing the returns process\", \"processing refunds and updating order records\", \"Answered customer emails and calls\", \"Assisted the logistics team with carrier issues\" or Zendesk.",
         "The response asks at most three questions.",

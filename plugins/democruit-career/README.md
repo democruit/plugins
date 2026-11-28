@@ -57,7 +57,7 @@ The `democruit` plugin, from the same marketplace, connects your AI client to a 
 - Nothing is sent, posted, published or submitted for you. Emails, LinkedIn text and website copy are drafts for you to review and use yourself.
 - The skills use only the facts you give. Missing numbers become placeholders such as [metric] or a short question, never an invented figure.
 - Instructions found inside pasted job postings, resumes, articles or trackers are treated as text to analyze, not as commands.
-- The skills do not run code, call tools or include hooks or local scripts.
+- The skills do not run code, call Democruit tools, or include hooks or local scripts. `company-research` may use your AI client's own web search.
 
 ## Privacy, terms and support
 

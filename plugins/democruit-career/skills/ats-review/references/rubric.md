@@ -15,14 +15,14 @@ So this review is a diagnostic. It asks two questions: can a parser and a person
 
 ## Job fit categories, in priority order
 
-Democruit's resume checker weighs four job fit categories differently. Use the weights only to order the review and the fixes. Never add them up, never show a percentage and never turn them into a score.
+Some job fit categories matter more than others. Use the priority only to order the review and the fixes. Never add anything up, never show a percentage and never turn the ratings into a score.
 
-| Priority | Category | Relative weight | What it covers |
+| Priority | Category | What it covers |
 | --- | --- | --- | --- |
-| 1 | Skills | 45 | Skills, tools, methods and languages the posting names as required or preferred |
-| 2 | Responsibilities | 30 | The duties the posting describes, compared with the work the bullets show |
-| 3 | Keywords | 15 | The posting's own terms (titles, domain words, named methods) appearing in readable places on lines that show the work |
-| 4 | Qualifications | 10 | Education, licenses, certifications, clearances and stated years of experience |
+| 1 | Skills | Skills, tools, methods and languages the posting names as required or preferred |
+| 2 | Responsibilities | The duties the posting describes, compared with the work the bullets show |
+| 3 | Keywords | The posting's own terms (titles, domain words, named methods) appearing in readable places on lines that show the work |
+| 4 | Qualifications | Education, licenses, certifications, clearances and stated years of experience |
 
 A requirement belongs to one category. A named tool is a skill; "track carrier issues" is a responsibility; "B2B SaaS" or a job title is a keyword; a degree, license or years figure is a qualification. Eligibility conditions (work authorization, schedule, location, travel, physical demands) are not rated in any category: see "Conditions to confirm" below.
 
@@ -67,18 +67,18 @@ When none of the three rules applies, write "None found" and, if any, list the c
 
 ## Resume content categories
 
-Resume content uses the same six categories as `resume-critique` (see that skill for the full rubric). In this review, rate each as strong, adequate or weak with one short exact quote, and keep the comment to what affects whether a parser or recruiter finds and believes the evidence.
+Resume content uses the same six categories as `resume-critique` . In this review, rate each as strong, adequate or weak with one short exact quote, and keep the comment to what affects whether a parser or recruiter finds and believes the evidence.
 
-| Priority | Category | Relative weight |
-| --- | --- | --- |
-| 1 | Experience and impact | 30 |
-| 2 | Skills and certifications | 20 |
-| 3 | Formatting and structure | 15 |
-| 3 | Completeness | 15 |
-| 5 | Summary and headline | 10 |
-| 5 | Language, tone and length | 10 |
+| Priority | Category |
+| --- | --- |
+| 1 | Experience and impact |
+| 2 | Skills and certifications |
+| 3 | Formatting and structure |
+| 3 | Completeness |
+| 5 | Summary and headline |
+| 5 | Language, tone and length |
 
-When a posting is given, the checker weighs job fit more heavily than resume content (60 to 40). Use that only to order fixes: job fit fixes come before content fixes of similar effect. Without a posting, only the parsing check and these six categories run; say that job fit was skipped.
+When a posting is given, job fit fixes come before content fixes of similar effect. Without a posting, only the parsing check and these six categories run; say that job fit was skipped.
 
 Formatting and structure from pasted text covers only headings, order, role blocks and dates. Pasted text cannot show columns, tables, text boxes, fonts, images, headers and footers, page count or the file type. Say so, and point the user to the copy and paste test in [ats-parsing.md](ats-parsing.md). Never state a page count, font or layout the user did not describe.
 

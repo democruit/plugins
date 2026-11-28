@@ -1,6 +1,6 @@
 ---
 name: export
-description: Exports a saved Democruit resume, cover letter, ATS report or company research report as a PDF download link. Use when the user asks to download, export, print or get a PDF of one of these documents.
+description: Exports a saved Democruit resume, cover letter, ATS report or company research report as a PDF download link. Use when the user asks to download, export, print or get a PDF of a document saved in their Democruit account.
 ---
 
 # Export a PDF

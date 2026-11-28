@@ -61,7 +61,10 @@ const mapPath = join(refsDir, 'map.json');
 const map = existsSync(mapPath) ? JSON.parse(readFileSync(mapPath, 'utf8')) : {};
 const allSkills = new Map();
 for (const plugin of Object.values(PLUGINS)) {
-  for (const [name, dir] of skillDirs(plugin)) allSkills.set(name, dir);
+  for (const [name, dir] of skillDirs(plugin)) {
+    if (allSkills.has(name)) errors.push(`duplicate skill name "${name}" across plugins`);
+    allSkills.set(name, dir);
+  }
 }
 
 const wanted = new Set();
@@ -95,15 +98,17 @@ for (const [file, skills] of Object.entries(map)) {
 }
 
 // Synced copies the map no longer lists.
-for (const dir of allSkills.values()) {
-  const refs = join(dir, 'references');
-  if (!existsSync(refs)) continue;
-  for (const name of readdirSync(refs)) {
-    const target = join(refs, name);
-    if (wanted.has(target) || !name.endsWith('.md')) continue;
-    if (!readFileSync(target, 'utf8').startsWith('<!-- synced from shared/references/')) continue;
-    stale.push(`${rel(target)} (not in map.json)`);
-    if (!check) rmSync(target);
+if (errors.length === 0) {
+  for (const dir of allSkills.values()) {
+    const refs = join(dir, 'references');
+    if (!existsSync(refs)) continue;
+    for (const name of readdirSync(refs)) {
+      const target = join(refs, name);
+      if (wanted.has(target) || !name.endsWith('.md')) continue;
+      if (!readFileSync(target, 'utf8').startsWith('<!-- synced from shared/references/')) continue;
+      stale.push(`${rel(target)} (not in map.json)`);
+      if (!check) rmSync(target);
+    }
   }
 }
 

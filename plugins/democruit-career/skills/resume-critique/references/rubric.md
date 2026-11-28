@@ -4,18 +4,18 @@ Use this when rating a pasted resume or CV category by category, choosing which 
 
 ## The six categories, in priority order
 
-Democruit's resume checker reviews resume content in six categories and gives some more weight than others. Use that weight only to order the critique and the fixes. Never turn it into a score.
+Democruit's resume checker reviews resume content in six categories and some matter more than others. Use the priority only to order the critique and the fixes. Never turn it into a score.
 
-| Priority | Category | Relative weight | What it covers |
+| Priority | Category | What it covers |
 | --- | --- | --- | --- |
-| 1 | Experience and impact | 30 | What the bullets show the person did, at what scope, with what result |
-| 2 | Skills and certifications | 20 | Relevant skills, tools and credentials, and whether the experience backs them up |
-| 3 | Formatting and structure | 15 | Headings, order, role blocks, dates, layout and how cleanly a parser and a person can read it |
-| 3 | Completeness | 15 | Whether the sections and details the target role needs are present |
-| 5 | Summary and headline | 10 | Whether the top of the page says who the person is and what they offer, with support below |
-| 5 | Language, tone and length | 10 | Clarity, consistency, grammar, filler, first person and overall length |
+| 1 | Experience and impact | What the bullets show the person did, at what scope, with what result |
+| 2 | Skills and certifications | Relevant skills, tools and credentials, and whether the experience backs them up |
+| 3 | Formatting and structure | Headings, order, role blocks, dates, layout and how cleanly a parser and a person can read it |
+| 3 | Completeness | Whether the sections and details the target role needs are present |
+| 5 | Summary and headline | Whether the top of the page says who the person is and what they offer, with support below |
+| 5 | Language, tone and length | Clarity, consistency, grammar, filler, first person and overall length |
 
-When two fixes come from categories of equal weight, put first the one that changes more of what a reader learns about the person. When a weak category has nothing practical the user can fix today, move to the next one.
+When two fixes come from categories of equal priority, put first the one that changes more of what a reader learns about the person. When a weak category has nothing practical the user can fix today, move to the next one.
 
 ## Ratings
 
@@ -27,7 +27,7 @@ Use exactly three ratings. Each needs one short quote from the resume as evidenc
 
 Rate against the target role and career stage. A student with one internship and a strong capstone can have strong experience evidence for an entry-level role.
 
-## 1. Experience and impact (30)
+## 1. Experience and impact
 
 - **strong**: most bullets lead with a precise verb and show scope or a result (numbers, before and after, who used the work, what was adopted). The most relevant bullet comes first in each role. The level of involvement is clear.
 - **adequate**: actions are clear but results or scope appear in only some bullets, or the strongest evidence sits low in a role.
@@ -37,7 +37,7 @@ Red flags: duty-only bullets; vague verbs (helped, handled, worked on) with no o
 
 The fix for this category follows [the bullet formula](bullet-formula.md): action, scope, method, result. A rewrite keeps the user's level of involvement and uses a placeholder for anything missing.
 
-## 2. Skills and certifications (20)
+## 2. Skills and certifications
 
 - **strong**: skills relevant to the target are listed with standard names, and the experience or projects show most of them in use. Credentials name the issuer and year or status.
 - **adequate**: the right skills are present but some are unsupported by any bullet, or the list mixes tools with vague traits.
@@ -47,7 +47,7 @@ Red flags: skills that appear nowhere in the experience; self-rating bars or per
 
 Never suggest adding a skill the resume does not show. Suggest moving a skill the bullets already prove into the skills list, or ask whether the user has it.
 
-## 3. Formatting and structure (15)
+## 3. Formatting and structure
 
 - **strong**: single column, standard headings (Experience, Education, Skills), each role's title, employer and dates together, one date format, reverse-chronological order, contact details at the top of the body.
 - **adequate**: readable but with an inconsistency: mixed date styles, years only where months would help, a creative heading, an order that buries the most relevant evidence.
@@ -57,7 +57,7 @@ Red flags and why they matter: a two-column layout can extract with lines from e
 
 **What pasted text cannot show.** From pasted text you cannot see columns, fonts, colors, spacing, page count, page breaks, headers and footers, images or the file type. When the user describes the layout, judge it from their description and say so. When they do not, say that this part of the rating covers only headings, order and dates, and suggest the copy and paste test from [ATS parsing](ats-parsing.md): open the exported file, copy all text into a plain editor and check that each role reads in order. A parsing problem is a risk, not proof the resume was rejected.
 
-## 4. Completeness (15)
+## 4. Completeness
 
 - **strong**: contact details (name, email, phone or city, relevant links), every role with title, employer and dates, education or credentials as the role expects, and the sections the career stage calls for (projects for a student or career changer, certifications where the field requires them).
 - **adequate**: one useful element is missing, such as a location, a link the role expects, or end dates.
@@ -67,7 +67,7 @@ Red flags: "References available upon request" (usually unnecessary: employers a
 
 Hobbies and interests are optional. Flag them only when they crowd out relevant evidence or are vague ("reading", "travel"). A specific, sustained activity can stay.
 
-## 5. Summary and headline (10)
+## 5. Summary and headline
 
 - **strong**: two to four lines with no first person that name the role or honest direction and two proof points that appear in the experience below. Or no summary, when the career stage does not need one and the headline or first role already says who the person is.
 - **adequate**: the summary names the role but its claims are generic, or it repeats the experience without a focus.
@@ -77,11 +77,11 @@ The fix rewrites the summary from facts already in the resume. Never add a years
 
 For a career changer, the honest alternative to "Aspiring" or an unheld title is the real role plus the direction. Fictional example: a headline of "Aspiring Data Analyst" over a teaching history becomes "Math teacher moving into product analytics", and the summary names proof already in the resume (a course, a personal project, a tracker the person built), labeled as what it is.
 
-## 6. Language, tone and length (10)
+## 6. Language, tone and length
 
 - **strong**: concise, consistent tense (present for the current role, past for earlier ones), no first person, no typos, and a length that fits the experience.
 - **adequate**: occasional first person, mixed tense, filler words or one or two long bullets.
-- **weak**: dense paragraphs, frequent errors, heavy first person, or length clearly wrong for the career stage (several pages for an early-career resume, or a senior history squeezed into tiny type).
+- **weak**: dense paragraphs, frequent errors, heavy first person, or length clearly wrong for the career stage (far more content than the career stage needs, or a long senior history compressed into a few lines).
 
 Length is a judgment, not a rule. Pasted text does not show how many pages the file has, so judge length from the amount of content and never state a page count the user did not give. A second page is fine when it holds relevant, distinct evidence. Removing repetition comes before shrinking text. Country norms differ (a CV in some countries runs longer); when they matter, tell the user to check local expectations.
 
@@ -95,7 +95,7 @@ Each fix names the problem, quotes the line it applies to, and shows one rewritt
 
 > **Resume line:** "Worked on supplier onboarding."
 > **Fix:** Lead with the action and show scope. "Supported supplier onboarding by [what you did] for [number] suppliers."
-> **Why it comes first:** Experience and impact carries the most weight and every bullet in this role reads as a duty.
+> **Why it comes first:** Experience and impact is the first priority and every bullet in this role reads as a duty.
 
 The rewrite keeps "supported" because "worked on" states no higher level of involvement, and the missing scope is a placeholder, not a guess.
 

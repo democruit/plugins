@@ -2,7 +2,7 @@ import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { REPO, PLUGINS } from './lib.mjs';
+import { REPO, PLUGINS, repoFiles } from './lib.mjs';
 
 const EVALS_DIR = join(REPO, 'evals');
 
@@ -16,7 +16,6 @@ for (const [pluginName, plugin] of EVAL_PLUGINS) {
   const skills = existsSync(skillsDir)
     ? readdirSync(skillsDir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort()
     : [];
-  const triggerByskill = {};
 
   describe(`${pluginName} evals`, () => {
     for (const skill of skills) {
@@ -67,7 +66,6 @@ for (const [pluginName, plugin] of EVAL_PLUGINS) {
         assert.equal(new Set(queries).size, queries.length, 'duplicate queries');
         const saved = no.filter((q) => q.query.includes('Democruit'));
         assert.ok(saved.length >= 2, `false set needs at least 2 saved Democruit document queries, found ${saved.length}`);
-        triggerByskill[skill] = data;
       });
     }
 
@@ -89,11 +87,8 @@ for (const [pluginName, plugin] of EVAL_PLUGINS) {
 }
 
 test('the evals tree is scanned by the repo-wide content checks', () => {
-  // content.test.mjs walks every file via repoFiles, which excludes only tooling and scratch folders.
-  const files = readdirSync(REPO);
-  assert.ok(files.includes('evals') || !existsSync(EVALS_DIR), 'evals folder must exist when it has content');
-  const excluded = new Set(['.git', 'node_modules', '.plans', '.superpowers']);
-  assert.ok(!excluded.has('evals'), 'evals must not be an excluded directory');
+  const files = repoFiles(REPO);
+  assert.ok(files.some((f) => f.startsWith('evals/democruit-career/')), 'repoFiles must include evals/democruit-career/');
 });
 
 /**

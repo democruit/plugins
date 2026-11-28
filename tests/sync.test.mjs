@@ -82,3 +82,24 @@ test('sync-shared fails when the map names a missing skill folder', () => {
     assert.ok(!existsSync(join(root, 'plugins/democruit-career/skills/no-such-skill')), 'sync must not create skill folders');
   });
 });
+
+test('a map typo does not delete existing synced copies', () => {
+  withTree((root, run) => {
+    const mapPath = join(root, 'shared/references/map.json');
+    writeFileSync(mapPath, JSON.stringify({ [refFile]: ['no-such-skill'] }));
+    assert.ok(existsSync(copyPath(root)), 'precondition: synced copy exists');
+    const r = run();
+    assert.equal(r.status, 1, r.stdout + r.stderr);
+    assert.ok(existsSync(copyPath(root)), 'sync must not delete synced copies while the map has errors');
+  });
+});
+
+test('sync-shared fails on a duplicate skill name across plugins', () => {
+  withTree((root, run) => {
+    const dup = 'resume-critique';
+    cpSync(join(root, 'plugins/democruit-career/skills', dup), join(root, 'plugins/democruit/skills', dup), { recursive: true });
+    const r = run('--check');
+    assert.equal(r.status, 1, r.stdout + r.stderr);
+    assert.match(r.stderr, /duplicate skill name "resume-critique" across plugins/);
+  });
+});
