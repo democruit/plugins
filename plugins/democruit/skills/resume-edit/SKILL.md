@@ -5,7 +5,7 @@ description: Edits a saved Democruit resume or CV (changes a field, rewrites or 
 
 # Edit a saved resume
 
-Change a resume the user already has in Democruit: a single field, experience bullets, an experience or education entry, the design template, or a copy of the whole resume.
+Change a resume the user already has in Democruit: a single field, experience bullets, an experience or education entry, the design template, or a copy of the whole resume. Bullet rewriting follows the formula in the reference.
 
 ## What to ask
 
@@ -19,7 +19,7 @@ Ask what the user wants to change and the new wording or value. If several resum
    - A field: `update_item(operation=resume_field)` with the exact `path` and a typed `value`.
    - An experience entry: `update_item(operation=resume_experience)` with `experienceId` for a saved role. Bullets go in `bulletPoints` and append by default. Set `replaceBullets` only when the user wants to replace the existing ones.
    - An education entry: `update_item(operation=resume_education)` with `educationId` for a saved entry.
-   - Rewording bullets: call `draft_text(operation=resume_bullets)` with the `resumeId`, `experienceId` and the user's `bullet` or `targetRole`. Show the draft and, only after the user approves the wording, save it with `update_item(operation=resume_experience)` using `experienceId` and `bulletPoints` (plus `replaceBullets` when the new bullets replace the old ones), or with `update_item(operation=resume_field)` and the exact bullet `path` for a single bullet.
+   - Rewording bullets: rewrite with [references/bullet-formula.md](references/bullet-formula.md) when the user pastes bullets or wants a saved resume's bullets improved. Use only facts the user gave or the resume holds, use placeholders such as [metric] for missing impact, and never climb above the user's level of involvement. Show the exact path with the old and new wording and wait for the user's yes before saving through the update flow below. To start from a Democruit draft, call `draft_text(operation=resume_bullets)` with the `resumeId`, `experienceId` and the user's `bullet` or `targetRole`. Show the draft and, only after the user approves the wording, save it with `update_item(operation=resume_experience)` using `experienceId` and `bulletPoints` (plus `replaceBullets` when the new bullets replace the old ones), or with `update_item(operation=resume_field)` and the exact bullet `path` for a single bullet.
    - A template: browse designs with `list_document_templates(operation=resume)`, let the user pick one, then call `update_item(operation=resume_template)` with the chosen `template`.
    - A copy: `create_item(operation=duplicate_resume)` with the `resumeId`.
    - AI generation of a section: `update_item(operation=resume_generate)` with the `section`, which is `summary` or `headline` (omit it for the default `summary`). It is preview plus confirm: call it with `confirm: false`, describe the effect, wait for the user's explicit yes, then repeat the identical call with `confirm: true` after that yes, passing the returned `confirmationToken`.

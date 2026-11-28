@@ -9,6 +9,7 @@
     "bullet-rewriter",
     "linkedin-profile",
     "resume-critique",
+    "resume-edit",
     "resume-tailor",
     "resume-writer"
   ],
@@ -17,6 +18,9 @@
     "cover-letter-writer",
     "jd-decoder",
     "resume-tailor"
+  ],
+  "posting-decode.md": [
+    "tailor"
   ],
   "profile-sections.md": [
     "linkedin",

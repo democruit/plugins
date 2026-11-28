@@ -13,12 +13,13 @@ Ask which saved resume to tailor (if several exist, ask the user to choose by di
 
 ## Steps
 
-1. Start guided entry with `guided_turn(operation=start, entity=application_kit)`, passing the pasted job description as `pastedText`. Ask only the returned questions and answer with `guided_turn(operation=answer)`.
-2. Direct alternative when you already have the resume and the full job description: `create_item(operation=application_kit)` with `resumeId`, `jobDescription` and one stable `idempotencyKey`. Use a new key for each kit you create.
-3. Reuse a key only to retry that same request after a timeout or dropped connection, with identical inputs. A completed request returns its saved result and original ids for 24 hours, so a retry never duplicates the kit.
-4. If the retry answers that the earlier attempt is uncertain and asks you to review saved documents, call `list_items(operation=resumes)`, `list_items(operation=cover_letters)` and `list_items(operation=ats_reports)` to see whether the kit was saved. Tell the user what you found and ask before starting over with a new key.
-5. Read the ATS report with `get_item(operation=ats_report)` and pick the top 3 gaps from it.
-6. Offer to save the job: ask for the company and role if the user has not said them. After the user agrees, call `create_item(operation=track_kit)` with the company, role and the ids of the tailored resume and cover letter. This links both documents to the job.
+1. Optional, before the kit: when the user asks what the posting wants, or wants a summary first, summarize the pasted posting with [references/posting-decode.md](references/posting-decode.md): must-haves, nice-to-haves, "unclear" where weight is not stated, likely keywords exactly as worded, and neutral questions. State only what the posting says. Then continue.
+2. Start guided entry with `guided_turn(operation=start, entity=application_kit)`, passing the pasted job description as `pastedText`. Ask only the returned questions and answer with `guided_turn(operation=answer)`.
+3. Direct alternative when you already have the resume and the full job description: `create_item(operation=application_kit)` with `resumeId`, `jobDescription` and one stable `idempotencyKey`. Use a new key for each kit you create.
+4. Reuse a key only to retry that same request after a timeout or dropped connection, with identical inputs. A completed request returns its saved result and original ids for 24 hours, so a retry never duplicates the kit.
+5. If the retry answers that the earlier attempt is uncertain and asks you to review saved documents, call `list_items(operation=resumes)`, `list_items(operation=cover_letters)` and `list_items(operation=ats_reports)` to see whether the kit was saved. Tell the user what you found and ask before starting over with a new key.
+6. Read the ATS report with `get_item(operation=ats_report)` and pick the top 3 gaps from it.
+7. Offer to save the job: ask for the company and role if the user has not said them. After the user agrees, call `create_item(operation=track_kit)` with the company, role and the ids of the tailored resume and cover letter. This links both documents to the job.
 
 ## Safety
 
