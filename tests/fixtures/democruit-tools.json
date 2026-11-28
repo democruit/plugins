@@ -17,10 +17,6 @@
       "operations": [],
       "approval": "none"
     },
-    "reactivate_annual_pass": {
-      "operations": [],
-      "approval": "conversation"
-    },
     "list_document_templates": {
       "operations": [
         "resume",
@@ -54,23 +50,6 @@
         "all"
       ],
       "approval": "none"
-    },
-    "update_account": {
-      "operations": [
-        "profile",
-        "picture",
-        "view",
-        "language",
-        "weekly_goal",
-        "appearance"
-      ],
-      "approval": "none"
-    },
-    "update_consents": {
-      "operations": [
-        "consents"
-      ],
-      "approval": "conversation"
     },
     "list_items": {
       "operations": [
