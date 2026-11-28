@@ -2,7 +2,7 @@
 
 Democruit Workspace requires a Democruit account. It is your career workspace for resumes and CVs, cover letters, ATS checks, job tracking, personal websites, company research and written interview practice. The plugin works in Claude and in ChatGPT and Codex. It connects your AI client to your Democruit account so it can read and update your own career documents and job search records, within your plan's allowances.
 
-The plugin adds 15 skills that guide your AI client through common job search tasks. They use the Democruit tools on the remote Democruit MCP server and need a Democruit account.
+The plugin adds 16 skills that guide your AI client through common job search tasks. They use the Democruit tools on the remote Democruit MCP server and need a Democruit account.
 
 ## What Democruit will not do
 
@@ -36,6 +36,7 @@ In Claude Code type `/democruit:<skill>`, in Codex type `$<skill>`, and in ChatG
 | `cover-letter` | Writes or edits a cover letter from your saved resume and a job description, or creates a blank letter. |
 | `track` | Saves and updates jobs in your tracker: stages, contacts, interactions and linked documents. It never submits applications. |
 | `drafts` | Drafts job search emails for you to review and send. Nothing is sent. |
+| `linkedin` | Drafts a LinkedIn headline, About section or experience wording from a saved resume or pasted text. Nothing is posted. |
 | `agenda` | Reviews weekly progress, upcoming interviews and applications that need a follow-up, and suggests what to do next. |
 | `research` | Researches a company with sources and interview preparation, and exports the report as a PDF. |
 | `interview` | Runs written interview practice: tailored questions, your own answers, feedback and a focused review round. |

@@ -20,6 +20,7 @@ const DEMOCRUIT_SKILLS = [
   'interview',
   'website',
   'export',
+  'linkedin',
 ];
 
 const CAREER_SKILLS = ['ats-review', 'bullet-rewriter', 'company-research', 'cover-letter-writer', 'email-drafter', 'interview-coach', 'jd-decoder', 'job-search-planner', 'linkedin-profile', 'resume-critique', 'resume-tailor', 'resume-writer', 'website-copy'];
@@ -43,6 +44,7 @@ const DEMOCRUIT_PHRASES = {
   'interview': ['own answer', 'idempotencyKey', 'new key for each'],
   'website': ['never publishes'],
   'export': ['choose by displayed title'],
+  'linkedin': ['Nothing is posted', 'draft_text'],
 };
 
 const CAREER_PHRASES = {

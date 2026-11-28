@@ -1,0 +1,42 @@
+[
+  {
+    "query": "draft a linkedin headline in Democruit from my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "use Democruit to write my LinkedIn About section from the resume I saved",
+    "should_trigger": true
+  },
+  {
+    "query": "write my LinkedIn headline from my saved Democruit resume, targeting data analyst roles",
+    "should_trigger": true
+  },
+  {
+    "query": "turn my saved resume in Democruit into a LinkedIn About section",
+    "should_trigger": true
+  },
+  {
+    "query": "I have a Democruit account, draft LinkedIn headline options based on my saved resume",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you write me a LinkedIn headline? I do UX research at a bank",
+    "should_trigger": false
+  },
+  {
+    "query": "my linkedin about section is cringe, can you rewrite it, text is below",
+    "should_trigger": false
+  },
+  {
+    "query": "Here is my current LinkedIn experience entry, can you make the bullets stronger",
+    "should_trigger": false
+  },
+  {
+    "query": "give me three headline options for someone in supply chain who wants to move into analytics",
+    "should_trigger": false
+  },
+  {
+    "query": "I am changing careers from nursing to health informatics, help me word my LinkedIn profile",
+    "should_trigger": false
+  }
+]

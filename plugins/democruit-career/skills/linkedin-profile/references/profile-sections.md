@@ -1,3 +1,4 @@
+<!-- synced from shared/references/profile-sections.md, edit the source and run npm run sync:shared -->
 # LinkedIn profile sections
 
 Use this when drafting or rewriting a LinkedIn headline, About section, experience entry or skills list, so each part has a clear job and every claim matches the user's real history.

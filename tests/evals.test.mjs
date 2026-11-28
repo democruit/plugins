@@ -107,6 +107,7 @@ const MCP_TO_CAREER = {
   website: 'website-copy',
   agenda: 'job-search-planner',
   track: 'job-search-planner',
+  linkedin: 'linkedin-profile',
 };
 
 describe('MCP trigger sets', () => {

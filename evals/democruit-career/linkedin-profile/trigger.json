@@ -86,5 +86,17 @@
   {
     "query": "Fix the dates in my Democruit resume, they are off by one year",
     "should_trigger": false
+  },
+  {
+    "query": "my linkedin about section is cringe, can you rewrite it, text is below",
+    "should_trigger": true
+  },
+  {
+    "query": "Here is my current LinkedIn experience entry, can you make the bullets stronger",
+    "should_trigger": true
+  },
+  {
+    "query": "I am changing careers from nursing to health informatics, help me word my LinkedIn profile",
+    "should_trigger": true
   }
 ]
