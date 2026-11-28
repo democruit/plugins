@@ -4,7 +4,7 @@ Use this when rating a pasted resume or CV category by category, choosing which 
 
 ## The six categories, in priority order
 
-Democruit's resume checker reviews resume content in six categories and some matter more than others. Use the priority only to order the critique and the fixes. Never turn it into a score.
+This review covers six resume content categories, and some matter more than others. Use the priority only to order the critique and the fixes. Never turn it into a score.
 
 | Priority | Category | What it covers |
 | --- | --- | --- | --- |

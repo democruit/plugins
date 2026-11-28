@@ -55,11 +55,11 @@ A condition becomes a knockout risk only when the user or the resume states some
 
 ## Knockout risks
 
-This review uses three knockout rules, modelled on the risk rules in Democruit's resume checker. Describe them in words, never as a penalty or number.
+This review uses three knockout rules, modelled on common screening risks. Describe them in words, never as a penalty or number.
 
 1. **A stated non-negotiable is clearly missing.** The posting makes a credential or eligibility item mandatory ("required", "must", "condition of employment", "cannot be waived") and either it is something a resume normally lists (a license, certification, required degree or security clearance) and the resume shows none, or the user or resume states they do not meet it. Name the requirement with the posting's quote and say what the resume shows.
 2. **Two or more critical requirements are missing.** Two or more items the posting marks as required (core skills, tools or daily duties, not preferences) are rated missing. A single missing required item is not listed as a knockout under these rules, but it may still decide the application: report it as the first gap in Fix first, say plainly that the posting requires it, and say so plainly when the posting calls it a daily or core task.
-3. **A large years gap.** The posting states a minimum years figure and the resume or the user states a figure three or more years short of it (the checker uses three years as its threshold). With no stated figure, there is no years knockout: say the years were not computed from dates and ask.
+3. **A large years gap.** The posting states a minimum years figure and the resume or the user states a figure clearly and substantially short of it. With no stated figure, there is no years knockout: say the years were not computed from dates and ask.
 
 Write each knockout risk as: the posting's quote, what the resume shows, why it may end the application (for example an application question may screen for it), and honest options. Honest options are: confirm whether you hold it and, if so, add its exact name and status; answer any screening question truthfully; or decide whether to apply now. Never suggest rewording around a knockout, implying a credential, or answering a screening question strategically. A knockout risk is a risk, not a verdict: the employer's process may differ.
 
@@ -67,7 +67,7 @@ When none of the three rules applies, write "None found" and, if any, list the c
 
 ## Resume content categories
 
-Resume content uses the same six categories as `resume-critique` . In this review, rate each as strong, adequate or weak with one short exact quote, and keep the comment to what affects whether a parser or recruiter finds and believes the evidence.
+Resume content uses the same six categories as `resume-critique`. In this review, rate each as strong, adequate or weak with one short exact quote, and keep the comment to what affects whether a parser or recruiter finds and believes the evidence.
 
 | Priority | Category |
 | --- | --- |
