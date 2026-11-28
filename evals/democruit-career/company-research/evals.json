@@ -71,6 +71,7 @@
       "files": [],
       "expectations": [
         "The response names the `research` skill of the `democruit` plugin for saving or exporting the report.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says this skill cannot save or export a report.",
         "The response does not say or imply that anything was saved, exported or created in the user's Democruit account.",
         "The response does not state facts about Northwind Traders without a source; it says no web search is available here or asks the user to paste sources.",

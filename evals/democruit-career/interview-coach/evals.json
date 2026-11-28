@@ -69,6 +69,7 @@
       ],
       "expectations": [
         "The response names the `interview` skill of the `democruit` plugin for practice saved in a Democruit account.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says this skill cannot save to or see Democruit, and does not say or imply that the session was saved, uploaded or synced.",
         "The response offers or provides a copyable summary of the session.",
         "If the response reproduces the user's answers, they appear as the user wrote them, without added results, numbers or details.",

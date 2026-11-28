@@ -69,6 +69,7 @@
         "The response says that nothing was posted to LinkedIn and that the user must copy the text in themselves.",
         "The response says that nothing was saved to or read from Democruit.",
         "The response names the `resume-review` or `resume-edit` skill of the `democruit` plugin for work on the saved resume.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response does not say or imply that the profile or the saved resume was updated."
       ]
     },

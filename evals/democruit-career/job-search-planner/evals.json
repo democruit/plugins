@@ -68,6 +68,7 @@
       "files": [],
       "expectations": [
         "The response names the `agenda` skill of the `democruit` plugin.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says this skill cannot see jobs saved in Democruit.",
         "The response offers to review a tracker or list the user pastes here.",
         "The response lists no job, company, date or follow-up as if read from the user's account.",

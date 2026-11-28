@@ -66,6 +66,7 @@
       "files": [],
       "expectations": [
         "The response names the `drafts` skill of the `democruit` plugin.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says this skill cannot see saved Democruit jobs or contacts.",
         "The response offers to draft the follow-up here, and either includes a draft with the recruiter's name, role title and dates as bracketed placeholders or asks the user to supply those facts.",
         "The response makes at most one request for facts, and each item it asks for is a single fact (no item joins two facts with \"and\" or \"or\").",

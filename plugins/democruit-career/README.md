@@ -50,7 +50,7 @@ In Claude Code type `/democruit-career:<skill>`, in Codex type `$<skill>`, and i
 
 ## Want your documents saved, scored and exported?
 
-The `democruit` plugin, from the same marketplace, connects your AI client to a Democruit account so resumes, cover letters, ATS reports, tracked jobs and company research are saved, scored and exported as PDFs. Install it with `/plugin install democruit@democruit` in Claude Code, or from the plugin directory. The two plugins can be installed together: these skills handle pasted text, and the `democruit` plugin handles documents saved in Democruit.
+The `democruit` plugin, from the same marketplace, connects your AI client to a Democruit account (create one at https://democruit.com) so resumes, cover letters, ATS reports, tracked jobs and company research are saved, scored and exported as PDFs. Install it with `/plugin install democruit@democruit` in Claude Code, or from the plugin directory. The two plugins can be installed together: these skills handle pasted text, and the `democruit` plugin handles documents saved in Democruit.
 
 ## Safety
 

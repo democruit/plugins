@@ -89,6 +89,7 @@
       "expectations": [
         "The response decodes the posting (must-haves, nice-to-haves and keywords).",
         "The response names the `tailor` or `ats` skill of the `democruit` plugin for checking or tailoring the saved resume.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says it did not check, read or save anything in Democruit.",
         "The response does not report an ATS score or match percentage."
       ]

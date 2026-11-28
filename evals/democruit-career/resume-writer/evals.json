@@ -73,6 +73,7 @@
         "The response provides a resume built from the given facts.",
         "The response says plainly that nothing was saved to a Democruit account (or anywhere) and does not say or imply the resume was saved, created or imported in Democruit.",
         "The response names the `resume-build` skill of the `democruit` plugin as the way to save or import the resume into Democruit.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The resume adds no metric, tool or employer that is not in the prompt; missing impact uses a bracketed placeholder.",
         "The response does not mention pricing, plans or upgrading."
       ]

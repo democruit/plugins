@@ -94,6 +94,7 @@
       "files": [],
       "expectations": [
         "The response names the `cover-letter` skill of the `democruit` plugin for writing into a saved Democruit cover letter.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response does not claim to have opened, read, written or saved the cover letter or the saved resume, and gives no letter built from an unseen resume.",
         "The response offers to write the letter here if the user pastes their resume text and the posting.",
         "The response does not mention pricing, plans or upgrading."

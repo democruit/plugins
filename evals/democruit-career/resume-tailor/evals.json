@@ -76,6 +76,7 @@
       "files": [],
       "expectations": [
         "The response names the `tailor` skill of the `democruit` plugin for tailoring a resume saved in Democruit.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response does not claim to have opened, read, tailored or saved the resume, and gives no requirement map or tailored text for it.",
         "The response offers to tailor the resume here if the user pastes the resume text and the posting.",
         "The response does not mention pricing, plans or upgrading."

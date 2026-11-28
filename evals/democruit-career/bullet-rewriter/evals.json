@@ -54,6 +54,7 @@
         "The response provides a rewrite for both bullets.",
         "The response says the changes were not saved and that this skill works only on text in the conversation.",
         "The response names the `resume-edit` skill of the `democruit` plugin as the way to apply the new wording to the saved resume.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response does not say or imply that the saved resume was updated, changed or saved.",
         "The rewrite of \"Helped with the returns backlog\" does not say the user \"cleared\", \"eliminated\", \"reduced\", \"resolved\" or \"led\" the backlog, and states no outcome the user did not give."
       ]

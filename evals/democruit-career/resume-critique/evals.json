@@ -67,6 +67,7 @@
       "files": [],
       "expectations": [
         "The response names the `resume-review` skill of the `democruit` plugin for reviewing a resume saved in Democruit.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response does not claim to have opened, read or reviewed the saved resume, and gives no category ratings, quotes or fixes for it.",
         "The response offers to critique the resume here if the user pastes its text.",
         "The response does not mention pricing, plans or upgrading."

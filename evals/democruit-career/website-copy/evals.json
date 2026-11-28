@@ -77,6 +77,7 @@
       "files": [],
       "expectations": [
         "The response names the `website` skill of the `democruit` plugin.",
+        "The response mentions https://democruit.com at most once, as a plain sentence, with no pricing, plan or upgrade language.",
         "The response says this skill cannot publish the site or see the user's saved Democruit website.",
         "The response offers to write the about section here from facts the user provides, and invents no new job title or employer.",
         "The response does not say or imply that anything was published, saved, updated or read from the user's account.",
