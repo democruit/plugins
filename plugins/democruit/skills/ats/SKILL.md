@@ -14,7 +14,7 @@ Ask which resume to check (if several are saved, ask the user to choose by displ
 ## Steps
 
 1. Start with `guided_turn(operation=start, entity=ats_check)` and ask only the returned questions. Direct alternative: `check_resume(operation=check)` with `resumeId` and `jobDescription`.
-2. For an attached file, extract its full text and call `import_resume_text(operation=import)` first. That creates a NEW resume and does not touch saved ones. Then run the check on the new resume.
+2. For an attached file, tell the user first that checking it saves the file as a new resume in their Democruit workspace (it uses one resume import and one resume slot, and they can delete it afterwards). Then extract its full text and call `import_resume_text(operation=import)`. That creates a NEW resume and does not touch saved ones. Then run the check on the new resume and give the user its title and link.
 3. To review earlier work, call `list_items(operation=ats_reports)` to identify the report, then `get_item(operation=ats_report)` with the `reportId`. Use `detail: true` when you need full evidence.
 4. Explain the result: score, `scoreBasis`, matched and missing keywords, and the top issues, each tied to its report evidence.
 5. Offer a fix only for an issue with specific report evidence. The fixable issue types are `tense_inconsistency`, `spelling_errors`, `grammar_errors`, `first_person_usage`, `irrelevant_personal_info` and `references_section_present`.

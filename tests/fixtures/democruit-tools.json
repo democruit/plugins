@@ -85,6 +85,7 @@
         "website_from_resume",
         "application",
         "applications",
+        "tailored_resume",
         "application_kit",
         "track_kit",
         "duplicate_resume",
@@ -236,6 +237,7 @@
   },
   "guidedEntities": [
     "application_kit",
+    "tailored_resume",
     "ats_check",
     "interview_review",
     "linkedin_headline",

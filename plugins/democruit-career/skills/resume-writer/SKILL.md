@@ -33,7 +33,7 @@ Collect four things. Take everything the user already gave and ask only for what
 
 Rules for asking:
 
-- At most two question rounds in total, at most three questions per reply, one sentence each, in one list titled Open questions. Every sentence ending in a question mark counts as one question. Each question asks for one thing: a sentence that asks for several separate items (for example start dates for three roles) counts as one question per item. When the language or role question is already open, ask only the month and year for the current role.
+- At most two question rounds in total, at most three questions per reply, one sentence each, in one list titled Open questions. Every sentence ending in a question mark counts as one question. Each question asks for one thing: a sentence that asks for several separate items (for example start dates for three roles) counts as one question per item. When the language or role question is already open, ask only for the current role's start month, and only when the source dates already carry months.
 - Ask the questions that change the draft most: missing target role, unclear document language, missing dates.
 - If the posting's language differs from the user's language, or the posting is in a country where several languages are plausible, ask which language the CV should be in (for example "German or English?") before drafting, because it changes every line. In that same reply, say in one line how you will handle the photo and personal details for that country (optional, left off unless the user chooses them), following [references/regional-formats.md](references/regional-formats.md).
 - If the user says to skip questions, or the facts are enough to draft, draft now with placeholders for missing items instead of asking.
@@ -59,7 +59,7 @@ Rules for asking:
 - Verbs and outcomes never climb above the user's stated involvement. No result, role, team size or purpose the user did not give. "Helped with problems" never becomes "Resolved problems"; "Worked on returns" never becomes "Processed returns"; a verb with no stated involvement gets the weakest accurate verb, and Check says so.
 - The summary is 2 to 4 lines, names the role, and has two proof points supported below. Years only when the user stated them.
 - No first person ("I", "my") in bullets or summary.
-- One date format throughout, current role marked "Present", consistent tense per role.
+- One date format throughout, current role marked "Present", consistent tense per role. Keep the precision the user gave: when the source dates are years only, write years only for every role (for example "2021 to Present") and add no month placeholders; when some roles carry months, ask once for the missing months and use month and year throughout once you have them.
 - Skills list contains only evidenced or stated skills.
 - No bullet opens with "Responsible for", "Worked on", "Duties included" or "Participated in". No "results-driven", "passionate", "hardworking" or objective statements.
 - The order and length fit the career stage and country, and the one-line reason says why.

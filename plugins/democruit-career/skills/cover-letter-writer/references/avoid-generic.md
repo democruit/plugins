@@ -83,7 +83,7 @@ The after version keeps the resume's role, number and tool, adds no outcome ("fa
 3. Does every claim trace to a resume line, the user's own words or the posting text? Run the honesty checklist above and remove anything that fails.
 4. Does each evidence paragraph tell one example with context, action and stated result, tied to a priority? Is any resume line described twice?
 5. Is the letter 250 to 400 words (placeholders excluded)? If shorter, is there an unused resume line that answers a priority? Add it before accepting a short letter.
-6. Does the body point back at the posting more than twice, or reuse a tie frame? Does each tie name a specific posting duty without repeating lines? Is the close a formula, a near copy of a structure.md fragment, or a replay of the opening? Does the first sentence contain a placeholder?
+6. Does the body point back at the posting more than twice, or reuse a tie frame? Does each tie name a specific posting duty without repeating lines? Is the close a formula, a near copy of a structure.md fragment, a replay of the opening's example, or built on the frame "[duty] is the work I..." (when drafting several letters, does any close share a frame with another)? Does any tie or close repeat a resume line already used, or group a course or certificate under a skill its resume line does not connect? Does the first sentence contain a placeholder?
 7. Does any sentence confess a gap or undermine the user's evidence? Move it to the reply.
 8. Read it aloud. Would the user say each sentence in an interview? Rewrite the ones they would not.
 

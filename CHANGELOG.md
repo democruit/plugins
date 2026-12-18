@@ -2,6 +2,17 @@
 
 All notable changes to the plugins in this repository are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each plugin version is independent of the Democruit server version.
 
+## [1.0.1] - 2026-12-14
+
+`democruit` 1.0.1. `democruit-career` is unchanged at 1.0.0.
+
+### Changed
+
+- `democruit` `tailor` skill: tailoring a resume now creates only a tailored resume copy, through `guided_turn(entity=tailored_resume)` or `create_item(operation=tailored_resume)`. It creates no cover letter or ATS report unless the user asks. The full application kit (tailored resume, cover letter and ATS report) is used only when the user explicitly asks for the whole package. Updated the skill description, steps and output, and the plugin README.
+- `democruit` `ats` skill: for an attached resume file, tell the user first that the check saves the file as a new resume in their workspace (one resume import and one resume slot), then share the new resume's title and link.
+- `democruit` `tailor` skill: a tailored resume keeps the source resume's language, whatever the posting language; only cover letters follow the posting language.
+- Refreshed the Democruit tool fixture for the new `tailored_resume` operation and guided entity.
+
 ## [1.0.0] - 2026-11-25
 
 Initial release of two plugins, published together from one repository: `democruit` and `democruit-career`, both at version 1.0.0.

@@ -99,11 +99,11 @@ and suggest `company-research` for finding verified facts. When the user says wh
 - The close does not replay the opening's example. It may name one posting need; it adds no new claim, assumes no interview, and does not describe how the employer's team works.
 - Sign off ("Kind regards," or "Sincerely,") with the user's name or [Your Name].
 
-Close types in words, each with one fragment varied in grammar; never reuse the wording:
+Close types in words. Closes get copied more than any other part of a letter, so they have no sentence fragments here: build each close from this letter's own evidence, and give every letter a different sentence frame.
 
-- **The duty the user wants to work on**: name one posting duty, tied to the strongest evidence in this letter, as a statement. Fragment: "Reconciling invoices for three warehouses is the experience I would bring to this role."
-- **Something the user said they can send or show**: only when the user said they have it and may share it. Fragment: "...two unit plans, if you would like to see how I break a topic into steps."
-- **Plain contact details**: a short statement of how to reach the user, after a last line of evidence. Fragment: "You can reach me at [Phone] or [Email]."
+- **The duty the user wants to work on**: name one posting duty that this letter's strongest evidence answers, in a sentence whose shape is not "[duty] is the work I...". Vary the subject, the verb and the order from letter to letter. It points forward to the work; it does not replay the opening's example.
+- **Something the user said they can send or show**: only when the user said they have it and may share it. Name the thing itself in the user's terms.
+- **Plain contact details**: only when the header lacks the user's contact details or the user asked for them in the close. State how to reach the user in words that fit this letter, after a last line of evidence. This is the close type that gets copied from letter to letter, so it has no fragment here: never use a stock "You can reach me at..." line, and never end two letters the same way.
 
 ## Sources
 

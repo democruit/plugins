@@ -31,7 +31,7 @@ In Claude Code type `/democruit:<skill>`, in Codex type `$<skill>`, and in ChatG
 | `resume-build` | Creates a new resume or CV through guided questions, or imports an existing one from pasted text or a file. |
 | `resume-edit` | Changes a saved resume: fields, experience bullets, entries, design template, or a copy. |
 | `resume-review` | Gives a short factual overview of a saved resume and its view statistics, without changing it. |
-| `tailor` | Creates a tailored resume copy, a matching cover letter and an ATS report for a job, and can save the job to the tracker. |
+| `tailor` | Creates a tailored copy of a saved resume for a job. Builds the full application kit (tailored resume, cover letter and ATS report) and can save the job to the tracker only when you ask for the whole package. |
 | `ats` | Checks a saved resume against a job description, explains the results, and applies only supported fixes after you confirm. |
 | `cover-letter` | Writes or edits a cover letter from your saved resume and a job description, or creates a blank letter. |
 | `track` | Saves and updates jobs in your tracker: stages, contacts, interactions and linked documents. It never submits applications. |
@@ -47,7 +47,7 @@ In Claude Code type `/democruit:<skill>`, in Codex type `$<skill>`, and in ChatG
 ## Example prompts
 
 1. "List my resumes and summarize the one I choose."
-2. "Use my selected resume and this job description to create a tailored resume, cover letter, and ATS report using only my existing facts."
+2. "Use my selected resume and this job description to create a tailored resume using only my existing facts."
 3. "Show my tracked jobs and update the stage of the job I select."
 4. "Draft a follow-up email for this tracked job so I can review the wording."
 5. "Start a written interview practice session for this role and ask me the questions."

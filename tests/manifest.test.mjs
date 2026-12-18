@@ -15,6 +15,7 @@ const MCP_DESCRIPTION =
 
 const EXPECTED = {
   democruit: {
+    version: '1.0.1',
     displayName: 'Democruit Workspace',
     description: MCP_DESCRIPTION,
     homepage: 'https://democruit.com/mcp',
@@ -22,6 +23,7 @@ const EXPECTED = {
     shortDescription: 'Requires a Democruit account: resumes, cover letters, ATS checks and job tracking',
   },
   'democruit-career': {
+    version: '1.0.0',
     displayName: 'Democruit Resume & Job Search Kit',
     description: CAREER_DESCRIPTION,
     homepage: 'https://democruit.com',
@@ -43,7 +45,7 @@ for (const [name, p] of Object.entries(PLUGINS)) {
       const c = claude();
       assert.equal(c.name, name);
       assert.equal(c.displayName, exp.displayName);
-      assert.equal(c.version, '1.0.0');
+      assert.equal(c.version, exp.version);
       assert.deepEqual(c.author, { name: 'Aequovia, LLC', email: 'info@democruit.com', url: 'https://democruit.com' });
       assert.equal(c.homepage, exp.homepage);
       assert.equal(c.repository, 'https://github.com/democruit/plugins');
@@ -140,7 +142,7 @@ for (const [name, p] of Object.entries(PLUGINS)) {
         name,
         source: `./${p.rel}`,
         description: exp.description,
-        version: '1.0.0',
+        version: exp.version,
         category: 'productivity',
         homepage: exp.homepage,
       });
@@ -156,9 +158,9 @@ for (const [name, p] of Object.entries(PLUGINS)) {
       assert.ok(existsSync(join(REPO, e.source.path, 'plugin.json')));
     });
 
-    test('plugin version equals its marketplace entry version and is 1.0.0', () => {
+    test('plugin version equals its marketplace entry version and the expected release', () => {
       assert.equal(claude().version, marketEntry(name).version);
-      assert.equal(marketEntry(name).version, '1.0.0');
+      assert.equal(marketEntry(name).version, exp.version);
     });
   });
 }
